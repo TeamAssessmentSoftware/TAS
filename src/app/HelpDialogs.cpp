@@ -185,6 +185,12 @@ void showShortcutsDialog(QWidget* parent, const QList<QAction*>& actions) {
         seen.insert(name + keys);
         rows.emplace_back(name, keys);
     }
+    for (const auto& [name, keys] : std::initializer_list<std::pair<const char*, const char*>>{
+             {"Move the map", "Arrows"}, {"Move the map a little", "Ctrl+Arrows"}, {"Turn and tilt the map", "Shift+Arrows"},
+             {"Zoom the map", "Page Up, Page Down"}, {"North up, straight down", "Home"},
+             {"Click the middle of the map", "Space"}, {"Right-click the middle of the map", "Menu, Shift+F10"}}) {
+        rows.emplace_back(QString::fromLatin1(name), QString::fromLatin1(keys));
+    }
     std::sort(rows.begin(), rows.end(), [](const auto& a, const auto& b) { return QString::compare(a.first, b.first, Qt::CaseInsensitive) < 0; });
     for (const auto& [name, keys] : rows) {
         list->addTopLevelItem(new QTreeWidgetItem({name, keys}));

@@ -64,7 +64,7 @@ QToolButton* rowTool(const QString& icon, const QString& tip, const QColor& ink 
     b->setFixedSize(30, 30);
     b->setToolTip(tip);
     b->setCursor(Qt::PointingHandCursor);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     return b;
 }
 

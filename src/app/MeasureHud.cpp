@@ -24,7 +24,7 @@ QPushButton* pillButton(const QString& text, bool accent) {
     auto* b = new QPushButton(text);
     b->setFont(theme::ui(12, QFont::DemiBold));
     b->setCursor(Qt::PointingHandCursor);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     const QString ink = (accent ? theme::kAccent : theme::kText).name();
     b->setStyleSheet(QStringLiteral("QPushButton { color:%1; background:%2; border:1px solid %3; padding:3px 10px; }"
                                     "QPushButton:hover { background:%4; }"
@@ -88,7 +88,7 @@ ReadoutCard::ReadoutCard(QWidget* parent) : QFrame(parent) {
     close_ = new QToolButton;
     close_->setText(QStringLiteral("×"));
     close_->setToolTip(QStringLiteral("Dismiss the measurement"));
-    close_->setFocusPolicy(Qt::NoFocus);
+    close_->setFocusPolicy(Qt::TabFocus);
     close_->setCursor(Qt::PointingHandCursor);
     close_->setStyleSheet(QStringLiteral("QToolButton { color:%1; background:%2; border:none; padding:0px 7px;"
                                          " font-size:16px; }"

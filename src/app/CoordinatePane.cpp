@@ -28,7 +28,7 @@ QToolButton* copyButton(QLabel* source) {
     b->setIcon(icons::icon(QStringLiteral("content_copy")));
     b->setIconSize(QSize(theme::kIcon, theme::kIcon));
     b->setToolTip(QStringLiteral("Copy"));
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     QObject::connect(b, &QToolButton::clicked, source, [source] { QGuiApplication::clipboard()->setText(source->text()); });
     return b;
 }

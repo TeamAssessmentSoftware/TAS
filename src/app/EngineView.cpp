@@ -4,6 +4,11 @@
 #include <QDateTime>
 #include <QMessageBox>
 #include <QMouseEvent>
+#include <QKeyEvent>
+#include <QLabel>
+#include <QPainter>
+#include <QPixmap>
+#include <QFocusEvent>
 #include <QNativeGestureEvent>
 #include <QOpenGLContext>
 #include <QSurfaceFormat>
@@ -321,6 +326,9 @@ void EngineView::mouseDoubleClickEvent(QMouseEvent* e) {
 }
 
 void EngineView::mouseMoveEvent(QMouseEvent* e) {
+    if (cross_ != nullptr) {
+        cross_->hide();
+    }
     forward(fromMouse(map::PointerEvent::Kind::Move, e));
 
     const auto ground = engine_->screenToGround(e->position().x(), e->position().y());
@@ -547,6 +555,93 @@ bool EngineView::touch(QTouchEvent* e) {
         }
     }
     return true;
+}
+
+// Marks the middle of the map, where the keyboard clicks.
+void EngineView::aim() {
+    constexpr int kSize = 36;
+    if (cross_ == nullptr) {
+        QPixmap mark(kSize, kSize);
+        mark.fill(Qt::transparent);
+        QPainter p(&mark);
+        for (const QPen& pen : {QPen(Qt::black, 4.0), QPen(Qt::white, 2.0)}) {
+            p.setPen(pen);
+            p.drawLine(2, 18, 13, 18);
+            p.drawLine(23, 18, 34, 18);
+            p.drawLine(18, 2, 18, 13);
+            p.drawLine(18, 23, 18, 34);
+        }
+        p.end();
+        auto* label = new QLabel(this);
+        label->setAttribute(Qt::WA_TransparentForMouseEvents);
+        label->setPixmap(mark);
+        label->setFixedSize(kSize, kSize);
+        cross_ = label;
+    }
+    cross_->move((width() - kSize) / 2, (height() - kSize) / 2);
+    cross_->show();
+}
+
+void EngineView::focusOutEvent(QFocusEvent* e) {
+    if (cross_ != nullptr) {
+        cross_->hide();
+    }
+    QOpenGLWidget::focusOutEvent(e);
+}
+
+void EngineView::keyPressEvent(QKeyEvent* e) {
+    const bool shift = (e->modifiers() & Qt::ShiftModifier) != 0;
+    const bool fine = (e->modifiers() & Qt::ControlModifier) != 0;
+    const QPointF centre(width() / 2, height() / 2);
+    const auto click = [&](Qt::MouseButton button) {
+        aim();
+        sendMouse(QEvent::MouseButtonPress, centre, button, button);
+        sendMouse(QEvent::MouseButtonRelease, centre, button, Qt::NoButton);
+    };
+    if (e->key() == Qt::Key_Space || e->key() == Qt::Key_Select) {
+        click(Qt::LeftButton);
+        return;
+    }
+    if (e->key() == Qt::Key_Menu || (shift && e->key() == Qt::Key_F10)) {
+        click(Qt::RightButton);
+        return;
+    }
+    int right = 0;
+    int up = 0;
+    map::CameraState next = engine_->camera();
+    switch (e->key()) {
+        case Qt::Key_Left: right = -1; break;
+        case Qt::Key_Right: right = 1; break;
+        case Qt::Key_Up: up = 1; break;
+        case Qt::Key_Down: up = -1; break;
+        case Qt::Key_PageUp: next.rangeM = std::max(next.rangeM * 0.6, 50.0); break;
+        case Qt::Key_PageDown: next.rangeM = std::min(next.rangeM / 0.6, 2.0e7); break;
+        case Qt::Key_Home:
+            next.headingDeg = 0.0;
+            next.pitchDeg = -90.0;
+            break;
+        default: QOpenGLWidget::keyPressEvent(e); return;
+    }
+    if (navigationLocked_) {
+        return;
+    }
+    if (shift) {
+        next.headingDeg = std::fmod(next.headingDeg + 10.0 * right + 360.0, 360.0);
+        next.pitchDeg = std::clamp(next.pitchDeg + 5.0 * up, -90.0, -10.0);
+    } else if (right != 0 || up != 0) {
+        constexpr double kDeg = 57.29577951308232;
+        const double turn = next.headingDeg / kDeg;
+        const double step = next.rangeM * (fine ? 0.01 : 0.1) / 6371000.0 * kDeg;
+        const double north = step * (up * std::cos(turn) - right * std::sin(turn));
+        const double east = step * (up * std::sin(turn) + right * std::cos(turn));
+        next.focus.lon += east / std::max(std::cos(next.focus.lat / kDeg), 0.05);
+        next.focus.lon = std::remainder(next.focus.lon, 360.0);
+        next.focus.lat = std::clamp(next.focus.lat + north, -89.0, 89.0);
+        next.focus.altM.reset();
+    }
+    aim();
+    engine_->setCamera(next, map::CameraMotion::Ease);
+    update();
 }
 
 bool EngineView::nativeGesture(QNativeGestureEvent* e) {

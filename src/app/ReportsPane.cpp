@@ -58,7 +58,7 @@ QToolButton* rowButton(const QString& icon, const QString& tip) {
     b->setIconSize(QSize(18, 18));
     b->setFixedSize(26, 26);
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }
@@ -82,7 +82,7 @@ QToolButton* reportTool(const QString& icon, const QString& tip) {
     b->setIconSize(QSize(24, 24));
     b->setFixedSize(34, 34);
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }

@@ -30,7 +30,7 @@ QToolButton* headerButton(const QString& icon, const QString& tip) {
     b->setIconSize(QSize(14, 14));
     b->setFixedSize(18, 18);
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }
@@ -118,7 +118,7 @@ SidePanel::SidePanel(const QString& side, QWidget* parent) : QWidget(parent) {
     tabs_->setDrawBase(false);
     tabs_->setExpanding(false);
     tabs_->setFont(theme::ui(12));
-    tabs_->setFocusPolicy(Qt::NoFocus);
+    tabs_->setFocusPolicy(Qt::TabFocus);
     tabs_->hide();
     connect(tabs_, &QTabBar::currentChanged, this, [this](int tab) {
         if (tab >= 0) {

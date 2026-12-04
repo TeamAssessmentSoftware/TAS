@@ -68,7 +68,7 @@ QToolButton* smallButton(const QString& icon, const QString& tip) {
     b->setIconSize(QSize(18, 18));
     b->setFixedSize(28, 28);
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }

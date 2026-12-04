@@ -24,7 +24,7 @@ constexpr int kRepeatMs = 30000;
 SlideSwitch::SlideSwitch(QString onText, QWidget* parent) : QAbstractButton(parent), onText_(std::move(onText)) {
     setCheckable(true);
     setCursor(Qt::PointingHandCursor);
-    setFocusPolicy(Qt::NoFocus);
+    setFocusPolicy(Qt::TabFocus);
 }
 
 QSize SlideSwitch::sizeHint() const { return {114, 34}; }

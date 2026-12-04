@@ -39,7 +39,7 @@ QToolButton* paneTool(const QString& icon, const QString& tip, const QColor& ink
     b->setIconSize(QSize(24, 24));
     b->setFixedSize(34, 34);
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }

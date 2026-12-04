@@ -38,7 +38,7 @@ QToolButton* barButton(const QString& icon, const QString& text, const QString& 
     b->setToolTip(tip);
     b->setFont(theme::ui(12));
     b->setFixedHeight(26);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }

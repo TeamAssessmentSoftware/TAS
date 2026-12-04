@@ -37,7 +37,7 @@ QToolButton* controlButton(const QString& icon, const QString& tip) {
     b->setIconSize(QSize(theme::kIconLg, theme::kIconLg));
     b->setFixedSize(kButton, kButton);
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }

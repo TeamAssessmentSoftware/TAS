@@ -52,7 +52,7 @@ QWidget* CasevacPane::section(QVBoxLayout* column, int line, const QString& titl
     auto* button = new QPushButton(title);
     button->setObjectName(QStringLiteral("CasevacLine"));
     button->setCheckable(body != nullptr);
-    button->setFocusPolicy(Qt::NoFocus);
+    button->setFocusPolicy(Qt::TabFocus);
     r->addWidget(number);
     r->addWidget(button, 1);
     column->addWidget(row);
@@ -238,7 +238,7 @@ CasevacPane::CasevacPane(QWidget* parent) : QWidget(parent) {
     auto* zTitle = new QPushButton(QStringLiteral("ZMIST"));
     zTitle->setObjectName(QStringLiteral("CasevacSection"));
     zTitle->setCheckable(true);
-    zTitle->setFocusPolicy(Qt::NoFocus);
+    zTitle->setFocusPolicy(Qt::TabFocus);
     zmistCount_ = gold(QStringLiteral("(0)"));
     auto* addZ = new QPushButton(QStringLiteral("Add"));
     addZ->setFixedWidth(52);
@@ -264,7 +264,7 @@ CasevacPane::CasevacPane(QWidget* parent) : QWidget(parent) {
     auto* hTitle = new QPushButton(QStringLiteral("HLZ Brief"));
     hTitle->setObjectName(QStringLiteral("CasevacSection"));
     hTitle->setCheckable(true);
-    hTitle->setFocusPolicy(Qt::NoFocus);
+    hTitle->setFocusPolicy(Qt::TabFocus);
     column->addWidget(hTitle);
     auto* hlz = new QWidget;
     auto* hf = new QFormLayout(hlz);

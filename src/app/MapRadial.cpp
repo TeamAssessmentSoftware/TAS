@@ -58,7 +58,7 @@ QDialog* mapDialog(QWidget* window, const QString& title, QVBoxLayout*& body) {
     close->setObjectName(QStringLiteral("MapDialogClose"));
     close->setIcon(icons::icon(QStringLiteral("close"), theme::kText, theme::kText, theme::kText));
     close->setIconSize(QSize(22, 22));
-    close->setFocusPolicy(Qt::NoFocus);
+    close->setFocusPolicy(Qt::TabFocus);
     QObject::connect(close, &QToolButton::clicked, dialog, &QDialog::reject);
     row->addWidget(heading, 1);
     row->addWidget(close, 0, Qt::AlignTop);
@@ -244,6 +244,27 @@ void MapRadial::keyPressEvent(QKeyEvent* e) {
         dismiss();
         return;
     }
+    const int count = static_cast<int>(items_.size());
+    if (count > 0 && (e->key() == Qt::Key_Right || e->key() == Qt::Key_Down)) {
+        hover_ = (hover_ + 1) % count;
+        update();
+        return;
+    }
+    if (count > 0 && (e->key() == Qt::Key_Left || e->key() == Qt::Key_Up)) {
+        hover_ = hover_ <= 0 ? count - 1 : hover_ - 1;
+        update();
+        return;
+    }
+    if (hover_ >= 0 && hover_ < count && (e->key() == Qt::Key_Return || e->key() == Qt::Key_Enter || e->key() == Qt::Key_Space)) {
+        const RadialItem item = items_[static_cast<std::size_t>(hover_)];
+        if (item.enabled) {
+            dismiss();
+            if (item.run) {
+                item.run();
+            }
+        }
+        return;
+    }
     QWidget::keyPressEvent(e);
 }
 
@@ -381,7 +402,7 @@ int chooseFrom(QWidget* window, const QString& title, const std::vector<ChoiceRo
         row->setIconSize(QSize(30, 30));
         row->setFont(theme::ui(13));
         row->setCursor(Qt::PointingHandCursor);
-        row->setFocusPolicy(Qt::NoFocus);
+        row->setFocusPolicy(Qt::TabFocus);
         QObject::connect(row, &QPushButton::clicked, dialog, [dialog, &chosen, i] {
             chosen = i;
             dialog->accept();

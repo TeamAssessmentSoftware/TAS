@@ -1,3 +1,4 @@
+#include <functional>
 #include <QAction>
 #include <QActionGroup>
 #include <QClipboard>
@@ -19,6 +20,7 @@
 #include <utility>
 #include <vector>
 
+#include "KeyboardNav.h"
 #include "CommandBar.h"
 #include "Product.h"
 #include "GnssLink.h"
@@ -208,6 +210,25 @@ void MainWindow::buildActions() {
     connect(fullScreen, &QAction::triggered, this, &MainWindow::toggleFullScreen);
     addAction(fullScreen);
     addAction(actPan_);
+    new KeyboardNav(this);
+    const auto regions = [this] {
+        std::vector<QWidget*> all{canvas_, ribbon_->tabStrip(), ribbon_};
+        for (SidePanel* panel : findChildren<SidePanel*>()) {
+            all.push_back(panel);
+        }
+        return all;
+    };
+    const auto navigate = [this](const QString& text, const QKeySequence& keys, std::function<void()> run) {
+        auto* a = new QAction(text, this);
+        a->setShortcut(keys);
+        connect(a, &QAction::triggered, this, std::move(run));
+        addAction(a);
+    };
+    navigate(QStringLiteral("Next Part of the Window"), QKeySequence(Qt::Key_F6), [regions] { KeyboardNav::cycle(regions(), 1); });
+    navigate(QStringLiteral("Previous Part of the Window"), QKeySequence(Qt::SHIFT | Qt::Key_F6),
+             [regions] { KeyboardNav::cycle(regions(), -1); });
+    navigate(QStringLiteral("Ribbon"), QKeySequence(Qt::Key_F10), [this] { KeyboardNav::enter(ribbon_->tabStrip()); });
+    canvas_->setFocus(Qt::OtherFocusReason);
     connect(canvas_->mapControls(), &MapControls::fullScreenRequested, this, &MainWindow::toggleFullScreen);
 
     actNorthUp_ = new QAction(QStringLiteral("&North Up"), this);

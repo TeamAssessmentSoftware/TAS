@@ -88,7 +88,7 @@ void LayersPanel::addGroup(const QString& title, QAction* addAction) {
         plus->setIcon(icons::icon(QStringLiteral("add")));
         plus->setIconSize(QSize(theme::kIcon, theme::kIcon));
         plus->setToolTip(addAction->toolTip());
-        plus->setFocusPolicy(Qt::NoFocus);
+        plus->setFocusPolicy(Qt::TabFocus);
         connect(plus, &QToolButton::clicked, addAction, &QAction::trigger);
     }
     add(kit::sectionHeading(title, plus));
@@ -101,7 +101,7 @@ void LayersPanel::addLayer(const QString& label, QAction* action, const QString&
     row->setChecked(action->isChecked());
     row->setToolTip(tooltip);
     row->setCursor(Qt::PointingHandCursor);
-    row->setFocusPolicy(Qt::NoFocus);
+    row->setFocusPolicy(Qt::TabFocus);
     row->setMinimumHeight(40);
     auto* line = new QHBoxLayout(row);
     line->setContentsMargins(8, 0, 8, 0);
@@ -235,7 +235,7 @@ void LayersPanel::addArchive(const QString& path, const QString& basemapId, cons
     remove->setIcon(icons::icon(QStringLiteral("close")));
     remove->setIconSize(QSize(theme::kIcon, theme::kIcon));
     remove->setToolTip(QStringLiteral("Remove from the list — the file stays where it is"));
-    remove->setFocusPolicy(Qt::NoFocus);
+    remove->setFocusPolicy(Qt::TabFocus);
     connect(remove, &QToolButton::clicked, this, [this, path] { emit archiveRemoveRequested(path); });
     line->addWidget(remove, 0, Qt::AlignTop);
     rows->addWidget(row);
@@ -265,7 +265,7 @@ void LayersPanel::addTileset(const QString& uri, const QString& label) {
     remove->setIcon(icons::icon(QStringLiteral("close")));
     remove->setIconSize(QSize(theme::kIcon, theme::kIcon));
     remove->setToolTip(QStringLiteral("Take this tileset off the globe"));
-    remove->setFocusPolicy(Qt::NoFocus);
+    remove->setFocusPolicy(Qt::TabFocus);
     connect(remove, &QToolButton::clicked, this, [this, uri] { emit archiveRemoveRequested(uri); });
     line->addWidget(remove, 0, Qt::AlignTop);
     tilesets_->addWidget(row);

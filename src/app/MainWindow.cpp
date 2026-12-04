@@ -532,7 +532,7 @@ void MainWindow::buildShell() {
     hide->setIcon(icons::icon(QStringLiteral("close")));
     hide->setIconSize(QSize(theme::kIcon, theme::kIcon));
     hide->setToolTip(QStringLiteral("Close"));
-    hide->setFocusPolicy(Qt::NoFocus);
+    hide->setFocusPolicy(Qt::TabFocus);
     connect(hide, &QToolButton::clicked, this, [this] {
 #ifdef SA_HAS_ENGINE
         if (replay_ != nullptr && bottom_->currentWidget() == replay_->timeline()) {

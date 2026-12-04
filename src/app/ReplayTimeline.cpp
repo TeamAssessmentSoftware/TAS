@@ -44,7 +44,7 @@ QToolButton* roundButton(const QString& icon, const QString& tip) {
     b->setIconSize(QSize(24, 24));
     b->setFixedSize(40, 40);
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }

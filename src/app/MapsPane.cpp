@@ -26,7 +26,7 @@ MapsPane::MapsPane(QWidget* parent) : QWidget(parent) {
     tabs_->setExpanding(true);
     tabs_->setDrawBase(false);
     tabs_->setFont(theme::ui(14));
-    tabs_->setFocusPolicy(Qt::NoFocus);
+    tabs_->setFocusPolicy(Qt::TabFocus);
     pages_ = new QStackedWidget;
     connect(tabs_, &QTabBar::currentChanged, this, [this](int index) {
         pages_->setCurrentIndex(index);
@@ -55,7 +55,7 @@ void MapsPane::addTab(const QString& title, QMenu* source, const QList<QAction*>
             b->setToolButtonStyle(Qt::ToolButtonIconOnly);
             b->setIconSize(QSize(24, 24));
             b->setFixedSize(34, 34);
-            b->setFocusPolicy(Qt::NoFocus);
+            b->setFocusPolicy(Qt::TabFocus);
             bar->addWidget(b);
         }
         bar->addStretch(1);
@@ -113,7 +113,7 @@ void MapsPane::fill(const Tab& tab) {
         row->setProperty("role", "mapRow");
         row->setFont(theme::ui(15));
         row->setCursor(Qt::PointingHandCursor);
-        row->setFocusPolicy(Qt::NoFocus);
+        row->setFocusPolicy(Qt::TabFocus);
         row->setEnabled(a->isEnabled());
         row->setToolTip(a->toolTip());
         if (QMenu* sub = a->menu()) {

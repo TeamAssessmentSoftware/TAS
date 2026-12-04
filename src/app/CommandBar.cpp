@@ -33,7 +33,7 @@ QToolButton* windowButton(const char* name, const char* glyph, const QString& ti
     b->setIconSize(QSize(18, 18));
     b->setFixedSize(44, kRow);
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     return b;
 }
 
@@ -72,7 +72,7 @@ CommandBar::CommandBar(QMenu* mainMenu, QWidget* parent) : QWidget(parent) {
     title_->setPopupMode(QToolButton::InstantPopup);
     title_->setMenu(windowMenu);
     title_->setFixedHeight(kRow);
-    title_->setFocusPolicy(Qt::NoFocus);
+    title_->setFocusPolicy(Qt::TabFocus);
     titleLine_->addWidget(title_);
     titleLine_->addStretch(1);
 
@@ -112,7 +112,7 @@ CommandBar::CommandBar(QMenu* mainMenu, QWidget* parent) : QWidget(parent) {
     menuButton->setMenu(mainMenu);
     menuButton->setToolTip(QStringLiteral("Menu"));
     menuButton->setFixedHeight(kRow);
-    menuButton->setFocusPolicy(Qt::NoFocus);
+    menuButton->setFocusPolicy(Qt::TabFocus);
     tabLine_->addWidget(menuButton);
     tabLine_->addSpacing(14);
     tabLine_->addStretch(1);
@@ -121,7 +121,7 @@ CommandBar::CommandBar(QMenu* mainMenu, QWidget* parent) : QWidget(parent) {
     collapse_->setObjectName(QStringLiteral("RibbonCollapse"));
     collapse_->setIconSize(QSize(18, 18));
     collapse_->setFixedSize(28, kRow);
-    collapse_->setFocusPolicy(Qt::NoFocus);
+    collapse_->setFocusPolicy(Qt::TabFocus);
     collapse_->hide();
     tabLine_->addWidget(collapse_);
 
@@ -161,7 +161,7 @@ CommandBar::CommandBar(QMenu* mainMenu, QWidget* parent) : QWidget(parent) {
     connected_->setLayoutDirection(Qt::RightToLeft);
     connected_->setIconSize(QSize(18, 18));
     connected_->setText(QStringLiteral("TAK Network Status"));
-    connected_->setFocusPolicy(Qt::NoFocus);
+    connected_->setFocusPolicy(Qt::TabFocus);
     connect(connected_, &QToolButton::clicked, this, &CommandBar::connectedClicked);
     setConnected(0);
 
@@ -171,7 +171,7 @@ CommandBar::CommandBar(QMenu* mainMenu, QWidget* parent) : QWidget(parent) {
     bell_->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
     bell_->setFont(theme::ui(12));
     bell_->setCursor(Qt::PointingHandCursor);
-    bell_->setFocusPolicy(Qt::NoFocus);
+    bell_->setFocusPolicy(Qt::TabFocus);
     bell_->setFixedHeight(kRow - 4);
     connect(bell_, &QToolButton::clicked, this, &CommandBar::bellClicked);
     titleLine_->insertWidget(titleLine_->indexOf(windowButtons_), bell_);
@@ -185,7 +185,7 @@ CommandBar::CommandBar(QMenu* mainMenu, QWidget* parent) : QWidget(parent) {
     messages_->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
     messages_->setFont(theme::ui(12));
     messages_->setCursor(Qt::PointingHandCursor);
-    messages_->setFocusPolicy(Qt::NoFocus);
+    messages_->setFocusPolicy(Qt::TabFocus);
     messages_->setToolTip(QStringLiteral("Messages: what the program has said"));
     connect(messages_, &QToolButton::clicked, this, &CommandBar::messagesClicked);
     setMessages(0);

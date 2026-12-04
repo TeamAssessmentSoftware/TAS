@@ -61,7 +61,7 @@ public:
         setToolButtonStyle(Qt::ToolButtonTextUnderIcon);
         setIconSize(QSize(kIconPx, kIconPx));
         setFont(theme::ui(12));
-        setFocusPolicy(Qt::NoFocus);
+        setFocusPolicy(Qt::TabFocus);
         setCursor(Qt::PointingHandCursor);
         setMinimumWidth(kButtonMinWidth);
         setMaximumWidth(kButtonMaxWidth);
@@ -152,7 +152,7 @@ Ribbon::Ribbon(QWidget* parent) : QWidget(parent) {
         arrow->setIconSize(QSize(theme::kIcon, theme::kIcon));
         arrow->setFixedSize(20, kPageHeight - 8);
         arrow->setAutoRepeat(true);
-        arrow->setFocusPolicy(Qt::NoFocus);
+        arrow->setFocusPolicy(Qt::TabFocus);
         arrow->hide();
         connect(arrow, &QToolButton::clicked, this, [this, side] { scrollBy(side == 0 ? -120 : 120); });
         (side == 0 ? left_ : right_) = arrow;
@@ -254,7 +254,7 @@ void Ribbon::addTab(const QString& title) {
     tab->setCheckable(true);
     tab->setFont(theme::ui(12));
     tab->setCursor(Qt::PointingHandCursor);
-    tab->setFocusPolicy(Qt::NoFocus);
+    tab->setFocusPolicy(Qt::TabFocus);
     tab->installEventFilter(this);
     tabs_->addButton(tab, index);
 
@@ -289,7 +289,7 @@ void Ribbon::showContext(const QString& title, QWidget* content) {
         contextTab_->setProperty("role", "ribbonTab");
         contextTab_->setCheckable(true);
         contextTab_->setFont(theme::ui(12));
-        contextTab_->setFocusPolicy(Qt::NoFocus);
+        contextTab_->setFocusPolicy(Qt::TabFocus);
         contextTab_->setFixedHeight(strip_->height() > 0 ? strip_->height() : 26);
         tabs_->addButton(contextTab_, contextIndex_);
         stripRow_->addWidget(contextTab_);

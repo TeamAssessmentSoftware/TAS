@@ -57,6 +57,8 @@ protected:
     void wheelEvent(QWheelEvent* e) override;
     void leaveEvent(QEvent* e) override;
     bool event(QEvent* e) override;
+    void keyPressEvent(QKeyEvent* e) override;
+    void focusOutEvent(QFocusEvent* e) override;
 
 private:
     enum class Touch { None, Pending, Panning, Pinching, Spent };
@@ -67,6 +69,7 @@ private:
     void sendMouse(QEvent::Type type, const QPointF& at, Qt::MouseButton button, Qt::MouseButtons held);
     void forwardGesture(map::PointerEvent::Kind kind, const QPointF& at);
     void holdExpired();
+    void aim();
     void applyNightFilter();
 
     std::unique_ptr<map::MapFacade> engine_;
@@ -81,6 +84,7 @@ private:
     std::unique_ptr<QOpenGLShaderProgram> filter_;
     std::unique_ptr<QOpenGLVertexArrayObject> quad_;
 
+    QWidget* cross_ = nullptr;
     QTimer* hold_ = nullptr;
     Touch touch_ = Touch::None;
     QPointF touchStart_;

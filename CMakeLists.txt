@@ -1,11 +1,11 @@
 cmake_minimum_required(VERSION 3.24)
 
 project(sa-desktop
-    VERSION 0.1.9
+    VERSION 0.1.10
     DESCRIPTION "Desktop situational-awareness client"
     LANGUAGES CXX)
 
-set(SA_BUILD 10)
+set(SA_BUILD 11)
 set(SA_PRODUCT_NAME "TAS")
 set(SA_PRODUCT_SHORT "TAS")
 set(SA_EXECUTABLE "tas")

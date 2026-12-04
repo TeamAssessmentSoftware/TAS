@@ -24,7 +24,7 @@ QToolButton* rowButton(const QString& icon, const QString& tip, const QColor& in
     b->setIcon(icons::icon(icon, ink, ink, ink));
     b->setIconSize(QSize(20, 20));
     b->setToolTip(tip);
-    b->setFocusPolicy(Qt::NoFocus);
+    b->setFocusPolicy(Qt::TabFocus);
     b->setCursor(Qt::PointingHandCursor);
     return b;
 }
@@ -74,7 +74,7 @@ PointDropperPane::PointDropperPane(QWidget* parent) : QWidget(parent) {
         b->setMinimumSize(64, 42);
         b->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Fixed);
         b->setToolTip(QStringLiteral("%1 — click the map to place").arg(tactical::label(a)));
-        b->setFocusPolicy(Qt::NoFocus);
+        b->setFocusPolicy(Qt::TabFocus);
         palette_->addButton(b, static_cast<int>(a));
         swatches->addWidget(b);
     }
@@ -89,7 +89,7 @@ PointDropperPane::PointDropperPane(QWidget* parent) : QWidget(parent) {
     expand_->setCheckable(true);
     expand_->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
     expand_->setIcon(icons::icon(QStringLiteral("chevron_right"), theme::kText, theme::kText, theme::kText));
-    expand_->setFocusPolicy(Qt::NoFocus);
+    expand_->setFocusPolicy(Qt::TabFocus);
     column->addWidget(expand_);
 
     location_ = new QWidget;

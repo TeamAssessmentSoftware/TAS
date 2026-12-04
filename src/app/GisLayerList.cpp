@@ -120,7 +120,7 @@ void GisLayerList::rebuild() {
         line->setSpacing(8);
         auto* box = new QCheckBox;
         box->setChecked(layer->visible);
-        box->setFocusPolicy(Qt::NoFocus);
+        box->setFocusPolicy(Qt::TabFocus);
         box->setToolTip(QStringLiteral("Draw this layer"));
         connect(box, &QCheckBox::toggled, this, [this, id](bool on) { document_->setVisible(id, on); });
         line->addWidget(box);
@@ -160,7 +160,7 @@ void GisLayerList::rebuild() {
         more->setIcon(icons::icon(QStringLiteral("tune")));
         more->setIconSize(QSize(theme::kIcon, theme::kIcon));
         more->setToolTip(QStringLiteral("Layer options"));
-        more->setFocusPolicy(Qt::NoFocus);
+        more->setFocusPolicy(Qt::TabFocus);
         connect(more, &QToolButton::clicked, this, [this, id, more] {
             document_->setActive(id);
             if (onContextMenu) {

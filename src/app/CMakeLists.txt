@@ -32,6 +32,7 @@ qt_add_executable(sa_desktop
     QrCode.cpp
     QrDialog.cpp
     ReceiverPanel.cpp
+    KeyboardNav.cpp
     Ribbon.cpp
     SidePanel.cpp
     TileFetcher.cpp

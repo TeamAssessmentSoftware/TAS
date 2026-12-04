@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="88" viewBox="0 0 72 88" role="img" aria-label="Alert marker, high visibility">
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="none" stroke="#0A0A0A" stroke-width="8.0" stroke-linejoin="round"/>
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linejoin="round"/>
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="#0A0A0A"/>
+  <g><line x1="36" y1="21" x2="36" y2="39" stroke="white" stroke-width="5.52" stroke-linecap="round"/><circle cx="36" cy="48" r="2.8" fill="white"/></g>
+</svg>

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "sa-desktop",
+  "version": "0.1.0",
+  "description": "Desktop situational-awareness client - Qt 6 + Cesium Native",
+  "builtin-baseline": "ec48c11eae9448c8c6e7739d93e06fa2433aa95f",
+  "dependencies": [
+    "catch2",
+    "quickjs-ng",
+    "nlohmann-json",
+    {
+      "name": "glad",
+      "features": [
+        "gl-api-41"
+      ]
+    },
+    "zlib",
+    "asyncplusplus",
+    "curl",
+    "doctest",
+    "expected-lite",
+    "glm",
+    "ms-gsl",
+    "rapidjson",
+    "spdlog",
+    "stb",
+    "ada-url",
+    "draco",
+    {
+      "name": "ktx",
+      "default-features": false
+    },
+    "modp-base64",
+    "nayuki-qr-code-generator",
+    "meshoptimizer",
+    "openssl",
+    "s2geometry",
+    "libjpeg-turbo",
+    "sqlite3",
+    "tinyxml2",
+    "libwebp",
+    "zlib-ng",
+    "picosha2",
+    "earcut-hpp",
+    {
+      "name": "cpp-httplib",
+      "default-features": false
+    },
+    "libmorton",
+    "zstd",
+    {
+      "name": "blend2d",
+      "default-features": false,
+      "features": [
+        "jit"
+      ]
+    },
+    "asmjit",
+    "spz",
+    {
+      "name": "gdal",
+      "default-features": false,
+      "features": [
+        "geos",
+        "sqlite3",
+        "expat",
+        "png",
+        "jpeg",
+        "lerc",
+        "zstd",
+        "webp",
+        "curl",
+        "qhull"
+      ]
+    }
+  ],
+  "overrides": [
+    {
+      "name": "openssl",
+      "version": "3.6.5"
+    }
+  ]
+}

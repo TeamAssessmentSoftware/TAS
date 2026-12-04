@@ -1,0 +1,121 @@
+{
+  "_generator": "scripts/extract-vectors.mjs (scripts/vectors/cache-policy.mjs)",
+  "_source": "app/service-worker.js:TILE_HOSTS,API_NO_CACHE_HOSTS,hostMatches",
+  "_note": "Hosts outside `cacheable` must never be written to disk by any client.",
+  "_counts": {
+    "tile": 31,
+    "apiNoCache": 11,
+    "cacheable": 31
+  },
+  "tileHosts": [
+    "tile.openstreetmap.org",
+    "tile.openstreetmap.fr",
+    "tile-cyclosm.openstreetmap.fr",
+    "tile.opentopomap.org",
+    "server.arcgisonline.com",
+    "services.arcgisonline.com",
+    "basemap.nationalmap.gov",
+    "elevation.nationalmap.gov",
+    "carto.nationalmap.gov",
+    "hydro.nationalmap.gov",
+    "imagery.nationalmap.gov",
+    "fwspublicservices.wim.usgs.gov",
+    "basemaps.cartocdn.com",
+    "gis.blm.gov",
+    "tile.waymarkedtrails.org",
+    "tiles.openseamap.org",
+    "tiles.mapterhorn.com",
+    "tiles.openfreemap.org",
+    "tiles.versatiles.org",
+    "tiles.emodnet-bathymetry.eu",
+    "gis.charttools.noaa.gov",
+    "maritimeboundaries.noaa.gov",
+    "tigerweb.geo.census.gov",
+    "fly.maptiles.arcgis.com",
+    "tiles.arcgis.com",
+    "tiles.maps.eox.at",
+    "tiles.opensnowmap.org",
+    "tiles.openrailwaymap.org",
+    "openinframap.org",
+    "apps.fs.usda.gov",
+    "wmflabs.org"
+  ],
+  "apiNoCacheHosts": [
+    "tas-services.pages.dev",
+    "api.open-meteo.com",
+    "marine-api.open-meteo.com",
+    "api.met.no",
+    "api.opentopodata.org",
+    "api.open-elevation.com",
+    "nominatim.openstreetmap.org",
+    "brouter.de",
+    "mesonet.agron.iastate.edu",
+    "services3.arcgis.com",
+    "api.avalanche.org"
+  ],
+  "cacheable": [
+    "tile.openstreetmap.org",
+    "tile.openstreetmap.fr",
+    "tile-cyclosm.openstreetmap.fr",
+    "tile.opentopomap.org",
+    "server.arcgisonline.com",
+    "services.arcgisonline.com",
+    "basemap.nationalmap.gov",
+    "elevation.nationalmap.gov",
+    "carto.nationalmap.gov",
+    "hydro.nationalmap.gov",
+    "imagery.nationalmap.gov",
+    "fwspublicservices.wim.usgs.gov",
+    "basemaps.cartocdn.com",
+    "gis.blm.gov",
+    "tile.waymarkedtrails.org",
+    "tiles.openseamap.org",
+    "tiles.mapterhorn.com",
+    "tiles.openfreemap.org",
+    "tiles.versatiles.org",
+    "tiles.emodnet-bathymetry.eu",
+    "gis.charttools.noaa.gov",
+    "maritimeboundaries.noaa.gov",
+    "tigerweb.geo.census.gov",
+    "fly.maptiles.arcgis.com",
+    "tiles.arcgis.com",
+    "tiles.maps.eox.at",
+    "tiles.opensnowmap.org",
+    "tiles.openrailwaymap.org",
+    "openinframap.org",
+    "apps.fs.usda.gov",
+    "wmflabs.org"
+  ],
+  "matchCases": [
+    {
+      "hostname": "tile.openstreetmap.org",
+      "host": "tile.openstreetmap.org",
+      "matches": true
+    },
+    {
+      "hostname": "a.tile.openstreetmap.org",
+      "host": "tile.openstreetmap.org",
+      "matches": true
+    },
+    {
+      "hostname": "nottile.openstreetmap.org.evil.com",
+      "host": "tile.openstreetmap.org",
+      "matches": false
+    },
+    {
+      "hostname": "eviltile.openstreetmap.org",
+      "host": "tile.openstreetmap.org",
+      "matches": false
+    },
+    {
+      "hostname": "openstreetmap.org",
+      "host": "tile.openstreetmap.org",
+      "matches": false
+    },
+    {
+      "hostname": "TILE.OPENSTREETMAP.ORG",
+      "host": "tile.openstreetmap.org",
+      "matches": false
+    }
+  ]
+}

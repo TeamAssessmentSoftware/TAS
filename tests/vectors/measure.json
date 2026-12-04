@@ -1,0 +1,1214 @@
+{
+  "_generator": "scripts/extract-vectors.mjs (scripts/vectors/measure.mjs)",
+  "_source": "app/src/app.js — calcBearing, calcArea, calcDeclination, formatDist, formatArea, formatAreaBoth, handleMeasureClick, _refreshMeasureReadout, finishMeasure and updateDrawStatusBar, lifted and RUN",
+  "_note": "Points are {lat, lng}. A bearing readout takes its declination at its first point and a leg at its last, as the web app does. _lifted records what ran: an upstream edit changes a hash, and --check then reports this fixture stale. Do not hand-edit.",
+  "_lifted": [
+    {
+      "name": "calcBearing",
+      "sha256_16": "511e2d51bc8660be"
+    },
+    {
+      "name": "calcArea",
+      "sha256_16": "f2d5ac173e6d3b89"
+    },
+    {
+      "name": "calcDeclination",
+      "sha256_16": "8cc46d170a6eda4c"
+    },
+    {
+      "name": "formatDist",
+      "sha256_16": "9b14914811c4f2a4"
+    },
+    {
+      "name": "formatArea",
+      "sha256_16": "e2664226f9bb2145"
+    },
+    {
+      "name": "formatAreaBoth",
+      "sha256_16": "7925d9baecd491ed"
+    },
+    {
+      "name": "handleMeasureClick",
+      "sha256_16": "fc4d4939d5213dd0"
+    },
+    {
+      "name": "_refreshMeasureReadout",
+      "sha256_16": "9958c2b59115afd9"
+    },
+    {
+      "name": "finishMeasure",
+      "sha256_16": "f267f8e71b472f57"
+    },
+    {
+      "name": "updateDrawStatusBar",
+      "sha256_16": "08663be379a8c987"
+    }
+  ],
+  "bearings": [
+    {
+      "from": {
+        "lat": 39.7392,
+        "lng": -104.9903
+      },
+      "to": {
+        "lat": 40.015,
+        "lng": -105.2705
+      },
+      "deg": 322.1474615378895
+    },
+    {
+      "from": {
+        "lat": 40.015,
+        "lng": -105.2705
+      },
+      "to": {
+        "lat": 39.7392,
+        "lng": -104.9903
+      },
+      "deg": 141.9678125494549
+    },
+    {
+      "from": {
+        "lat": 45.52,
+        "lng": -122.68
+      },
+      "to": {
+        "lat": 45.3736,
+        "lng": -121.696
+      },
+      "deg": 101.62229757180171
+    },
+    {
+      "from": {
+        "lat": -33.86,
+        "lng": 151.21
+      },
+      "to": {
+        "lat": -33.7125,
+        "lng": 150.3119
+      },
+      "deg": 280.92815045819094
+    },
+    {
+      "from": {
+        "lat": 64.15,
+        "lng": -21.94
+      },
+      "to": {
+        "lat": 64.2559,
+        "lng": -21.1299
+      },
+      "deg": 72.91590399062966
+    },
+    {
+      "from": {
+        "lat": -17.8,
+        "lng": 179.9
+      },
+      "to": {
+        "lat": -17.8,
+        "lng": -179.9
+      },
+      "deg": 90.03056955863542
+    },
+    {
+      "from": {
+        "lat": -17.8,
+        "lng": -179.9
+      },
+      "to": {
+        "lat": -17.8,
+        "lng": 179.9
+      },
+      "deg": 269.9694304413646
+    },
+    {
+      "from": {
+        "lat": 0,
+        "lng": 0
+      },
+      "to": {
+        "lat": -33.86,
+        "lng": 151.21
+      },
+      "deg": 144.32999281059244
+    },
+    {
+      "from": {
+        "lat": 39.7392,
+        "lng": -104.9903
+      },
+      "to": {
+        "lat": 35.6762,
+        "lng": 139.6503
+      },
+      "deg": 312.42564129307715
+    },
+    {
+      "from": {
+        "lat": -33.9249,
+        "lng": 18.4241
+      },
+      "to": {
+        "lat": 51.5,
+        "lng": -0.13
+      },
+      "deg": 348.5588074073692
+    },
+    {
+      "from": {
+        "lat": 45,
+        "lng": -100
+      },
+      "to": {
+        "lat": 45.01,
+        "lng": -100
+      },
+      "deg": 0
+    },
+    {
+      "from": {
+        "lat": 45,
+        "lng": -100
+      },
+      "to": {
+        "lat": 45,
+        "lng": -99.99
+      },
+      "deg": 89.99646446610188
+    },
+    {
+      "from": {
+        "lat": 45,
+        "lng": -100
+      },
+      "to": {
+        "lat": 44.99,
+        "lng": -100
+      },
+      "deg": 180
+    },
+    {
+      "from": {
+        "lat": 45,
+        "lng": -100
+      },
+      "to": {
+        "lat": 45,
+        "lng": -100.01
+      },
+      "deg": 270.0035355338981
+    },
+    {
+      "from": {
+        "lat": 45,
+        "lng": -100
+      },
+      "to": {
+        "lat": 45,
+        "lng": -100
+      },
+      "deg": 0
+    }
+  ],
+  "areas": [
+    {
+      "name": "a triangle in Denver",
+      "ring": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        },
+        {
+          "lat": 39.75,
+          "lng": -104.9903
+        },
+        {
+          "lat": 39.75,
+          "lng": -104.975
+        }
+      ],
+      "m2": 787211.2360106062
+    },
+    {
+      "name": "about a square kilometre at 45 north",
+      "ring": [
+        {
+          "lat": 45,
+          "lng": -100
+        },
+        {
+          "lat": 45.009,
+          "lng": -100
+        },
+        {
+          "lat": 45.009,
+          "lng": -99.98727
+        },
+        {
+          "lat": 45,
+          "lng": -99.98727
+        }
+      ],
+      "m2": 1003848.555736312
+    },
+    {
+      "name": "the same square the other way round",
+      "ring": [
+        {
+          "lat": 45,
+          "lng": -100
+        },
+        {
+          "lat": 45,
+          "lng": -99.98727
+        },
+        {
+          "lat": 45.009,
+          "lng": -99.98727
+        },
+        {
+          "lat": 45.009,
+          "lng": -100
+        }
+      ],
+      "m2": 1003848.5557363116
+    },
+    {
+      "name": "a square at the equator",
+      "ring": [
+        {
+          "lat": 0,
+          "lng": 0
+        },
+        {
+          "lat": 0.01,
+          "lng": 0
+        },
+        {
+          "lat": 0.01,
+          "lng": 0.01
+        },
+        {
+          "lat": 0,
+          "lng": 0.01
+        }
+      ],
+      "m2": 1239214.235281422
+    },
+    {
+      "name": "a search area in Yellowstone",
+      "ring": [
+        {
+          "lat": 44.43,
+          "lng": -110.6
+        },
+        {
+          "lat": 44.46,
+          "lng": -110.58
+        },
+        {
+          "lat": 44.45,
+          "lng": -110.53
+        },
+        {
+          "lat": 44.41,
+          "lng": -110.55
+        },
+        {
+          "lat": 44.4,
+          "lng": -110.59
+        }
+      ],
+      "m2": 23893126.74126231
+    },
+    {
+      "name": "a sliver at sixty north",
+      "ring": [
+        {
+          "lat": 60,
+          "lng": 10
+        },
+        {
+          "lat": 60.0001,
+          "lng": 10.2
+        },
+        {
+          "lat": 60,
+          "lng": 10.4
+        }
+      ],
+      "m2": 123921.29912384316
+    }
+  ],
+  "declinations": [
+    {
+      "name": "denver",
+      "lat": 39.7392,
+      "lng": -104.9903,
+      "deg": 7.6
+    },
+    {
+      "name": "boulder",
+      "lat": 40.015,
+      "lng": -105.2705,
+      "deg": 7.7
+    },
+    {
+      "name": "portland",
+      "lat": 45.52,
+      "lng": -122.68,
+      "deg": 14.6
+    },
+    {
+      "name": "mtHood",
+      "lat": 45.3736,
+      "lng": -121.696,
+      "deg": 14.4
+    },
+    {
+      "name": "sydney",
+      "lat": -33.86,
+      "lng": 151.21,
+      "deg": 12.8
+    },
+    {
+      "name": "katoomba",
+      "lat": -33.7125,
+      "lng": 150.3119,
+      "deg": 12.4
+    },
+    {
+      "name": "reykjavik",
+      "lat": 64.15,
+      "lng": -21.94,
+      "deg": -11.3
+    },
+    {
+      "name": "thingvellir",
+      "lat": 64.2559,
+      "lng": -21.1299,
+      "deg": -10.9
+    },
+    {
+      "name": "london",
+      "lat": 51.5,
+      "lng": -0.13,
+      "deg": 1.1
+    },
+    {
+      "name": "anchorage",
+      "lat": 61.22,
+      "lng": -149.9,
+      "deg": 14.2
+    },
+    {
+      "name": "yellowstone",
+      "lat": 44.428,
+      "lng": -110.5885,
+      "deg": 10.8
+    },
+    {
+      "name": "tokyo",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "deg": -7.9
+    },
+    {
+      "name": "capeTown",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "deg": -26.6
+    },
+    {
+      "name": "nullIsland",
+      "lat": 0,
+      "lng": 0,
+      "deg": -3.9
+    },
+    {
+      "name": "fijiEast",
+      "lat": -17.8,
+      "lng": 179.9,
+      "deg": 12.9
+    },
+    {
+      "name": "fijiWest",
+      "lat": -17.8,
+      "lng": -179.9,
+      "deg": 12.9
+    },
+    {
+      "name": "southPole",
+      "lat": -90,
+      "lng": 0,
+      "deg": -31.7
+    },
+    {
+      "name": "dipoleAxis",
+      "lat": 80.65,
+      "lng": -72.68,
+      "deg": -41.7
+    }
+  ],
+  "distances": [
+    {
+      "metres": 0,
+      "metric": true,
+      "text": "0 m"
+    },
+    {
+      "metres": 0.4,
+      "metric": true,
+      "text": "0 m"
+    },
+    {
+      "metres": 0.5,
+      "metric": true,
+      "text": "1 m"
+    },
+    {
+      "metres": 1.5,
+      "metric": true,
+      "text": "2 m"
+    },
+    {
+      "metres": 2.5,
+      "metric": true,
+      "text": "3 m"
+    },
+    {
+      "metres": 99.4,
+      "metric": true,
+      "text": "99 m"
+    },
+    {
+      "metres": 160.9,
+      "metric": true,
+      "text": "161 m"
+    },
+    {
+      "metres": 160.9344,
+      "metric": true,
+      "text": "161 m"
+    },
+    {
+      "metres": 161,
+      "metric": true,
+      "text": "161 m"
+    },
+    {
+      "metres": 304.8,
+      "metric": true,
+      "text": "305 m"
+    },
+    {
+      "metres": 999.4,
+      "metric": true,
+      "text": "999 m"
+    },
+    {
+      "metres": 999.5,
+      "metric": true,
+      "text": "1000 m"
+    },
+    {
+      "metres": 1000,
+      "metric": true,
+      "text": "1.00 km"
+    },
+    {
+      "metres": 1005,
+      "metric": true,
+      "text": "1.00 km"
+    },
+    {
+      "metres": 1609.344,
+      "metric": true,
+      "text": "1.61 km"
+    },
+    {
+      "metres": 12345.678,
+      "metric": true,
+      "text": "12.35 km"
+    },
+    {
+      "metres": 160934.4,
+      "metric": true,
+      "text": "160.93 km"
+    },
+    {
+      "metres": 0,
+      "metric": false,
+      "text": "0 ft"
+    },
+    {
+      "metres": 0.4,
+      "metric": false,
+      "text": "1 ft"
+    },
+    {
+      "metres": 0.5,
+      "metric": false,
+      "text": "2 ft"
+    },
+    {
+      "metres": 1.5,
+      "metric": false,
+      "text": "5 ft"
+    },
+    {
+      "metres": 2.5,
+      "metric": false,
+      "text": "8 ft"
+    },
+    {
+      "metres": 99.4,
+      "metric": false,
+      "text": "326 ft"
+    },
+    {
+      "metres": 160.9,
+      "metric": false,
+      "text": "528 ft"
+    },
+    {
+      "metres": 160.9344,
+      "metric": false,
+      "text": "528 ft"
+    },
+    {
+      "metres": 161,
+      "metric": false,
+      "text": "0.10 mi"
+    },
+    {
+      "metres": 304.8,
+      "metric": false,
+      "text": "0.19 mi"
+    },
+    {
+      "metres": 999.4,
+      "metric": false,
+      "text": "0.62 mi"
+    },
+    {
+      "metres": 999.5,
+      "metric": false,
+      "text": "0.62 mi"
+    },
+    {
+      "metres": 1000,
+      "metric": false,
+      "text": "0.62 mi"
+    },
+    {
+      "metres": 1005,
+      "metric": false,
+      "text": "0.62 mi"
+    },
+    {
+      "metres": 1609.344,
+      "metric": false,
+      "text": "1.00 mi"
+    },
+    {
+      "metres": 12345.678,
+      "metric": false,
+      "text": "7.67 mi"
+    },
+    {
+      "metres": 160934.4,
+      "metric": false,
+      "text": "100.00 mi"
+    }
+  ],
+  "areaTexts": [
+    {
+      "m2": 0,
+      "metric": "0.000 km²",
+      "imperial": "0.0 ac",
+      "both": "Area: 0.0 ac  (0.0000 km²)"
+    },
+    {
+      "m2": 1,
+      "metric": "0.000 km²",
+      "imperial": "0.0 ac",
+      "both": "Area: 0.0 ac  (0.0000 km²)"
+    },
+    {
+      "m2": 4046.86,
+      "metric": "0.004 km²",
+      "imperial": "1.0 ac",
+      "both": "Area: 1.0 ac  (0.0040 km²)"
+    },
+    {
+      "m2": 10000,
+      "metric": "0.010 km²",
+      "imperial": "2.5 ac",
+      "both": "Area: 2.5 ac  (0.0100 km²)"
+    },
+    {
+      "m2": 404685.6,
+      "metric": "0.405 km²",
+      "imperial": "100.0 ac",
+      "both": "Area: 100.0 ac  (0.4047 km²)"
+    },
+    {
+      "m2": 1000000,
+      "metric": "1.000 km²",
+      "imperial": "247.1 ac",
+      "both": "Area: 247.1 ac  (1.0000 km²)"
+    },
+    {
+      "m2": 2589988.11,
+      "metric": "2.590 km²",
+      "imperial": "640.0 ac",
+      "both": "Area: 640.0 ac  (2.5900 km²)"
+    },
+    {
+      "m2": 123456789,
+      "metric": "123.457 km²",
+      "imperial": "30506.8 ac",
+      "both": "Area: 30506.8 ac  (123.4568 km²)"
+    }
+  ],
+  "bearingReadouts": [
+    {
+      "from": {
+        "lat": 39.7392,
+        "lng": -104.9903
+      },
+      "to": {
+        "lat": 40.015,
+        "lng": -105.2705
+      },
+      "metric": true,
+      "text": "True bearing: 322.1°  |  Magnetic: 314.5°\nDistance: 38.89 km"
+    },
+    {
+      "from": {
+        "lat": 40.015,
+        "lng": -105.2705
+      },
+      "to": {
+        "lat": 39.7392,
+        "lng": -104.9903
+      },
+      "metric": true,
+      "text": "True bearing: 142.0°  |  Magnetic: 134.3°\nDistance: 38.89 km"
+    },
+    {
+      "from": {
+        "lat": 45.52,
+        "lng": -122.68
+      },
+      "to": {
+        "lat": 45.3736,
+        "lng": -121.696
+      },
+      "metric": true,
+      "text": "True bearing: 101.6°  |  Magnetic: 87.0°\nDistance: 78.47 km"
+    },
+    {
+      "from": {
+        "lat": -33.86,
+        "lng": 151.21
+      },
+      "to": {
+        "lat": -33.7125,
+        "lng": 150.3119
+      },
+      "metric": true,
+      "text": "True bearing: 280.9°  |  Magnetic: 268.1°\nDistance: 84.60 km"
+    },
+    {
+      "from": {
+        "lat": 64.15,
+        "lng": -21.94
+      },
+      "to": {
+        "lat": 64.2559,
+        "lng": -21.1299
+      },
+      "metric": true,
+      "text": "True bearing: 72.9°  |  Magnetic: 84.2°\nDistance: 40.93 km"
+    },
+    {
+      "from": {
+        "lat": 45,
+        "lng": -100
+      },
+      "to": {
+        "lat": 45.0002,
+        "lng": -100
+      },
+      "metric": true,
+      "text": "True bearing: 0.0°  |  Magnetic: 355.1°\nDistance: 22 m"
+    },
+    {
+      "from": {
+        "lat": 39.7392,
+        "lng": -104.9903
+      },
+      "to": {
+        "lat": 40.015,
+        "lng": -105.2705
+      },
+      "metric": false,
+      "text": "True bearing: 322.1°  |  Magnetic: 314.5°\nDistance: 24.16 mi"
+    },
+    {
+      "from": {
+        "lat": 40.015,
+        "lng": -105.2705
+      },
+      "to": {
+        "lat": 39.7392,
+        "lng": -104.9903
+      },
+      "metric": false,
+      "text": "True bearing: 142.0°  |  Magnetic: 134.3°\nDistance: 24.16 mi"
+    },
+    {
+      "from": {
+        "lat": 45.52,
+        "lng": -122.68
+      },
+      "to": {
+        "lat": 45.3736,
+        "lng": -121.696
+      },
+      "metric": false,
+      "text": "True bearing: 101.6°  |  Magnetic: 87.0°\nDistance: 48.76 mi"
+    },
+    {
+      "from": {
+        "lat": -33.86,
+        "lng": 151.21
+      },
+      "to": {
+        "lat": -33.7125,
+        "lng": 150.3119
+      },
+      "metric": false,
+      "text": "True bearing: 280.9°  |  Magnetic: 268.1°\nDistance: 52.57 mi"
+    },
+    {
+      "from": {
+        "lat": 64.15,
+        "lng": -21.94
+      },
+      "to": {
+        "lat": 64.2559,
+        "lng": -21.1299
+      },
+      "metric": false,
+      "text": "True bearing: 72.9°  |  Magnetic: 84.2°\nDistance: 25.43 mi"
+    },
+    {
+      "from": {
+        "lat": 45,
+        "lng": -100
+      },
+      "to": {
+        "lat": 45.0002,
+        "lng": -100
+      },
+      "metric": false,
+      "text": "True bearing: 0.0°  |  Magnetic: 355.1°\nDistance: 73 ft"
+    }
+  ],
+  "distanceReadouts": [
+    {
+      "points": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        },
+        {
+          "lat": 40.015,
+          "lng": -105.2705
+        }
+      ],
+      "metric": true,
+      "live": "Distance: 38.89 km",
+      "total": "Total distance: 38.89 km"
+    },
+    {
+      "points": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        },
+        {
+          "lat": 40.015,
+          "lng": -105.2705
+        },
+        {
+          "lat": 40.1,
+          "lng": -105.1
+        }
+      ],
+      "metric": true,
+      "live": "Distance: 56.20 km",
+      "total": "Total distance: 56.20 km"
+    },
+    {
+      "points": [
+        {
+          "lat": 45,
+          "lng": -100
+        },
+        {
+          "lat": 45.0001,
+          "lng": -100
+        }
+      ],
+      "metric": true,
+      "live": "Distance: 11 m",
+      "total": "Total distance: 11 m"
+    },
+    {
+      "points": [
+        {
+          "lat": -33.86,
+          "lng": 151.21
+        },
+        {
+          "lat": -33.7125,
+          "lng": 150.3119
+        },
+        {
+          "lat": -33.86,
+          "lng": 151.21
+        }
+      ],
+      "metric": true,
+      "live": "Distance: 169.21 km",
+      "total": "Total distance: 169.21 km"
+    },
+    {
+      "points": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        },
+        {
+          "lat": 40.015,
+          "lng": -105.2705
+        }
+      ],
+      "metric": false,
+      "live": "Distance: 24.16 mi",
+      "total": "Total distance: 24.16 mi"
+    },
+    {
+      "points": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        },
+        {
+          "lat": 40.015,
+          "lng": -105.2705
+        },
+        {
+          "lat": 40.1,
+          "lng": -105.1
+        }
+      ],
+      "metric": false,
+      "live": "Distance: 34.92 mi",
+      "total": "Total distance: 34.92 mi"
+    },
+    {
+      "points": [
+        {
+          "lat": 45,
+          "lng": -100
+        },
+        {
+          "lat": 45.0001,
+          "lng": -100
+        }
+      ],
+      "metric": false,
+      "live": "Distance: 36 ft",
+      "total": "Total distance: 36 ft"
+    },
+    {
+      "points": [
+        {
+          "lat": -33.86,
+          "lng": 151.21
+        },
+        {
+          "lat": -33.7125,
+          "lng": 150.3119
+        },
+        {
+          "lat": -33.86,
+          "lng": 151.21
+        }
+      ],
+      "metric": false,
+      "live": "Distance: 105.14 mi",
+      "total": "Total distance: 105.14 mi"
+    }
+  ],
+  "areaReadouts": [
+    {
+      "ring": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        },
+        {
+          "lat": 39.75,
+          "lng": -104.9903
+        },
+        {
+          "lat": 39.75,
+          "lng": -104.975
+        }
+      ],
+      "text": "Area: 194.5 ac  (0.7872 km²)"
+    },
+    {
+      "ring": [
+        {
+          "lat": 45,
+          "lng": -100
+        },
+        {
+          "lat": 45.009,
+          "lng": -100
+        },
+        {
+          "lat": 45.009,
+          "lng": -99.98727
+        },
+        {
+          "lat": 45,
+          "lng": -99.98727
+        }
+      ],
+      "text": "Area: 248.1 ac  (1.0038 km²)"
+    },
+    {
+      "ring": [
+        {
+          "lat": 45,
+          "lng": -100
+        },
+        {
+          "lat": 45,
+          "lng": -99.98727
+        },
+        {
+          "lat": 45.009,
+          "lng": -99.98727
+        },
+        {
+          "lat": 45.009,
+          "lng": -100
+        }
+      ],
+      "text": "Area: 248.1 ac  (1.0038 km²)"
+    },
+    {
+      "ring": [
+        {
+          "lat": 0,
+          "lng": 0
+        },
+        {
+          "lat": 0.01,
+          "lng": 0
+        },
+        {
+          "lat": 0.01,
+          "lng": 0.01
+        },
+        {
+          "lat": 0,
+          "lng": 0.01
+        }
+      ],
+      "text": "Area: 306.2 ac  (1.2392 km²)"
+    },
+    {
+      "ring": [
+        {
+          "lat": 44.43,
+          "lng": -110.6
+        },
+        {
+          "lat": 44.46,
+          "lng": -110.58
+        },
+        {
+          "lat": 44.45,
+          "lng": -110.53
+        },
+        {
+          "lat": 44.41,
+          "lng": -110.55
+        },
+        {
+          "lat": 44.4,
+          "lng": -110.59
+        }
+      ],
+      "text": "Area: 5904.1 ac  (23.8931 km²)"
+    },
+    {
+      "ring": [
+        {
+          "lat": 60,
+          "lng": 10
+        },
+        {
+          "lat": 60.0001,
+          "lng": 10.2
+        },
+        {
+          "lat": 60,
+          "lng": 10.4
+        }
+      ],
+      "text": "Area: 30.6 ac  (0.1239 km²)"
+    }
+  ],
+  "legs": [
+    {
+      "points": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        }
+      ],
+      "pointer": {
+        "lat": 40.015,
+        "lng": -105.2705
+      },
+      "metric": true,
+      "text": "Seg: 38.89 km  Total: 38.89 km  TN: 322°  MN: 315°"
+    },
+    {
+      "points": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        },
+        {
+          "lat": 40.015,
+          "lng": -105.2705
+        }
+      ],
+      "pointer": {
+        "lat": 40.1,
+        "lng": -105.1
+      },
+      "metric": true,
+      "text": "Seg: 17.32 km  Total: 56.20 km  TN: 57°  MN: 49°"
+    },
+    {
+      "points": [
+        {
+          "lat": 45.52,
+          "lng": -122.68
+        },
+        {
+          "lat": 45.3736,
+          "lng": -121.696
+        }
+      ],
+      "pointer": {
+        "lat": 45.4,
+        "lng": -121.5
+      },
+      "metric": true,
+      "text": "Seg: 15.59 km  Total: 94.05 km  TN: 79°  MN: 65°"
+    },
+    {
+      "points": [
+        {
+          "lat": 45,
+          "lng": -100
+        }
+      ],
+      "pointer": {
+        "lat": 45.0001,
+        "lng": -100
+      },
+      "metric": true,
+      "text": "Seg: 11 m  Total: 11 m  TN: 0°  MN: 355°"
+    },
+    {
+      "points": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        }
+      ],
+      "pointer": {
+        "lat": 40.015,
+        "lng": -105.2705
+      },
+      "metric": false,
+      "text": "Seg: 24.16 mi  Total: 24.16 mi  TN: 322°  MN: 315°"
+    },
+    {
+      "points": [
+        {
+          "lat": 39.7392,
+          "lng": -104.9903
+        },
+        {
+          "lat": 40.015,
+          "lng": -105.2705
+        }
+      ],
+      "pointer": {
+        "lat": 40.1,
+        "lng": -105.1
+      },
+      "metric": false,
+      "text": "Seg: 10.76 mi  Total: 34.92 mi  TN: 57°  MN: 49°"
+    },
+    {
+      "points": [
+        {
+          "lat": 45.52,
+          "lng": -122.68
+        },
+        {
+          "lat": 45.3736,
+          "lng": -121.696
+        }
+      ],
+      "pointer": {
+        "lat": 45.4,
+        "lng": -121.5
+      },
+      "metric": false,
+      "text": "Seg: 9.68 mi  Total: 58.44 mi  TN: 79°  MN: 65°"
+    },
+    {
+      "points": [
+        {
+          "lat": 45,
+          "lng": -100
+        }
+      ],
+      "pointer": {
+        "lat": 45.0001,
+        "lng": -100
+      },
+      "metric": false,
+      "text": "Seg: 36 ft  Total: 36 ft  TN: 0°  MN: 355°"
+    }
+  ]
+}

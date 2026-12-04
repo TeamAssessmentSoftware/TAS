@@ -1,0 +1,11 @@
+{
+  "$schema": "../../plugin.schema.json",
+  "id": "sample.range-rings",
+  "name": "Quick Range Rings",
+  "version": "1.0.0",
+  "author": "Samples",
+  "description": "Draws rings at a chosen spacing around a picked point.",
+  "main": "main.js",
+  "icon": "radio_button_unchecked",
+  "apiLevel": 1
+}

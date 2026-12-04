@@ -1,0 +1,161 @@
+{
+  "_generator": "scripts/extract-vectors.mjs (scripts/vectors/legend.mjs)",
+  "_source": "app/src/app.js — _LEGEND_SLOPE, _LEGEND_ASPECT and their colour-blind twins, lifted and RUN",
+  "_note": "The rows the web app's legend draws for each slope layer, as [label, colour]. _lifted records what ran: an upstream edit changes a hash, and --check then reports this fixture stale. Do not hand-edit.",
+  "_lifted": [
+    {
+      "name": "_LEGEND_SLOPE",
+      "sha256_16": "5e1465718b3168a6"
+    },
+    {
+      "name": "_LEGEND_SLOPE_CB",
+      "sha256_16": "ce3561f09087aa8a"
+    },
+    {
+      "name": "_LEGEND_ASPECT",
+      "sha256_16": "c6073515e935e434"
+    },
+    {
+      "name": "_LEGEND_ASPECT_CB",
+      "sha256_16": "1d25fb8227fe7de0"
+    }
+  ],
+  "legends": [
+    {
+      "layer": "slope",
+      "colourBlind": false,
+      "rows": [
+        [
+          "27–29°",
+          "#ffff00"
+        ],
+        [
+          "30–34°",
+          "#ffa500"
+        ],
+        [
+          "35–45°",
+          "#ff2828"
+        ],
+        [
+          "46–50°",
+          "#c800c8"
+        ],
+        [
+          "51–59°",
+          "#5a82ff"
+        ],
+        [
+          "60°+",
+          "#969696"
+        ]
+      ]
+    },
+    {
+      "layer": "slope",
+      "colourBlind": true,
+      "rows": [
+        [
+          "27–29°",
+          "#f0e442"
+        ],
+        [
+          "30–34°",
+          "#e69f00"
+        ],
+        [
+          "35–45°",
+          "#d55e00"
+        ],
+        [
+          "46–50°",
+          "#cc79a7"
+        ],
+        [
+          "51–59°",
+          "#0072b2"
+        ],
+        [
+          "60°+",
+          "#999999"
+        ]
+      ]
+    },
+    {
+      "layer": "aspect",
+      "colourBlind": false,
+      "rows": [
+        [
+          "N",
+          "#4678eb"
+        ],
+        [
+          "NE",
+          "#28b4c8"
+        ],
+        [
+          "E",
+          "#3cc355"
+        ],
+        [
+          "SE",
+          "#aacd37"
+        ],
+        [
+          "S",
+          "#eb463c"
+        ],
+        [
+          "SW",
+          "#f08c28"
+        ],
+        [
+          "W",
+          "#b45ad7"
+        ],
+        [
+          "NW",
+          "#6e5fe1"
+        ]
+      ]
+    },
+    {
+      "layer": "aspect",
+      "colourBlind": true,
+      "rows": [
+        [
+          "N",
+          "#0072b2"
+        ],
+        [
+          "NE",
+          "#56b4e9"
+        ],
+        [
+          "E",
+          "#009e73"
+        ],
+        [
+          "SE",
+          "#f0e442"
+        ],
+        [
+          "S",
+          "#d55e00"
+        ],
+        [
+          "SW",
+          "#e69f00"
+        ],
+        [
+          "W",
+          "#cc79a7"
+        ],
+        [
+          "NW",
+          "#999999"
+        ]
+      ]
+    }
+  ]
+}

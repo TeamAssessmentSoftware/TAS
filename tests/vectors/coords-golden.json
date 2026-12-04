@@ -1,0 +1,269 @@
+{
+  "_generator": "scripts/extract-vectors.mjs",
+  "_source": "app/src/coords.js",
+  "_note": "Expected values are the JS implementation output, which test/coords-golden.test.js independently cross-checks against proj4. Do not hand-edit.",
+  "forward": [
+    {
+      "name": "Portland OR",
+      "lat": 45.5,
+      "lng": -122.5,
+      "zone": 10,
+      "band": "T",
+      "easting": 539063,
+      "northing": 5038618,
+      "utm": "10T 539063E 5038618N",
+      "mgrs": "10TER 39063 38618"
+    },
+    {
+      "name": "equator / prime meridian side",
+      "lat": 0,
+      "lng": 0.5,
+      "zone": 31,
+      "band": "N",
+      "easting": 221724,
+      "northing": 0,
+      "utm": "31N 221724E 0N",
+      "mgrs": "31NBA 21724 00000"
+    },
+    {
+      "name": "Sydney (southern, even zone)",
+      "lat": -33.8568,
+      "lng": 151.2153,
+      "zone": 56,
+      "band": "H",
+      "easting": 334901,
+      "northing": 6252289,
+      "utm": "56H 334901E 6252289N",
+      "mgrs": "56HLH 34901 52289"
+    },
+    {
+      "name": "London",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "zone": 30,
+      "band": "U",
+      "easting": 699316,
+      "northing": 5710164,
+      "utm": "30U 699316E 5710164N",
+      "mgrs": "30UXC 99316 10164"
+    },
+    {
+      "name": "Reykjavik (high north)",
+      "lat": 64.1,
+      "lng": -21.9,
+      "zone": 27,
+      "band": "W",
+      "easting": 456138,
+      "northing": 7108467,
+      "utm": "27W 456138E 7108467N",
+      "mgrs": "27WVM 56138 08467"
+    },
+    {
+      "name": "Washington Monument",
+      "lat": 38.889806,
+      "lng": -77.035249,
+      "zone": 18,
+      "band": "S",
+      "easting": 323483,
+      "northing": 4306517,
+      "utm": "18S 323483E 4306517N",
+      "mgrs": "18SUJ 23483 06517"
+    },
+    {
+      "name": "Ushuaia (deep south)",
+      "lat": -54.8019,
+      "lng": -68.302,
+      "zone": 19,
+      "band": "F",
+      "easting": 544869,
+      "northing": 3927029,
+      "utm": "19F 544869E 3927029N",
+      "mgrs": "19FEV 44869 27029"
+    },
+    {
+      "name": "Bergen (Norway zone-32 exception)",
+      "lat": 60.39,
+      "lng": 5.32,
+      "zone": 32,
+      "band": "V",
+      "easting": 297230,
+      "northing": 6700510,
+      "utm": "32V 297230E 6700510N",
+      "mgrs": "32VKN 97230 00510"
+    },
+    {
+      "name": "Longyearbyen (Svalbard exception)",
+      "lat": 78.2232,
+      "lng": 15.6469,
+      "zone": 33,
+      "band": "X",
+      "easting": 514739,
+      "northing": 8683360,
+      "utm": "33X 514739E 8683360N",
+      "mgrs": "33XWG 14739 83360"
+    },
+    {
+      "name": "near the antimeridian, east",
+      "lat": 45,
+      "lng": 179.9,
+      "zone": 60,
+      "band": "T",
+      "easting": 728564,
+      "northing": 4987042,
+      "utm": "60T 728564E 4987042N",
+      "mgrs": "60TYQ 28564 87042"
+    },
+    {
+      "name": "near the antimeridian, west",
+      "lat": -45,
+      "lng": -179.9,
+      "zone": 1,
+      "band": "G",
+      "easting": 271436,
+      "northing": 5012958,
+      "utm": "1G 271436E 5012958N",
+      "mgrs": "1GBL 71436 12958"
+    },
+    {
+      "name": "high Arctic, band X",
+      "lat": 81.5,
+      "lng": 30,
+      "zone": 35,
+      "band": "X",
+      "easting": 549483,
+      "northing": 9050297,
+      "utm": "35X 549483E 9050297N",
+      "mgrs": "35XNL 49483 50297"
+    },
+    {
+      "name": "Antarctic edge of UTM",
+      "lat": -79.5,
+      "lng": 120,
+      "zone": 51,
+      "band": "C",
+      "easting": 438993,
+      "northing": 1172650,
+      "utm": "51C 438993E 1172650N",
+      "mgrs": "51CVM 38993 72650"
+    }
+  ],
+  "inverse": [
+    {
+      "name": "Portland OR",
+      "zone": 10,
+      "isNorth": true,
+      "easting": 539063,
+      "northing": 5038618,
+      "expectedLat": 45.4999993296686,
+      "expectedLng": -122.50000502837374
+    },
+    {
+      "name": "equator / prime meridian side",
+      "zone": 31,
+      "isNorth": true,
+      "easting": 221724,
+      "northing": 0,
+      "expectedLat": 0,
+      "expectedLng": 0.5000028443190628
+    },
+    {
+      "name": "Sydney (southern, even zone)",
+      "zone": 56,
+      "isNorth": false,
+      "easting": 334901,
+      "northing": 6252289,
+      "expectedLat": -33.85679783994083,
+      "expectedLng": 151.2153046962905
+    },
+    {
+      "name": "London",
+      "zone": 30,
+      "isNorth": true,
+      "easting": 699316,
+      "northing": 5710164,
+      "expectedLat": 51.507402253199345,
+      "expectedLng": -0.12780323151024414
+    },
+    {
+      "name": "Reykjavik (high north)",
+      "zone": 27,
+      "isNorth": true,
+      "easting": 456138,
+      "northing": 7108467,
+      "expectedLat": 64.09999631290007,
+      "expectedLng": -21.899990731363008
+    },
+    {
+      "name": "Washington Monument",
+      "zone": 18,
+      "isNorth": true,
+      "easting": 323483,
+      "northing": 4306517,
+      "expectedLat": 38.88980501225528,
+      "expectedLng": -77.03525179326154
+    },
+    {
+      "name": "Ushuaia (deep south)",
+      "zone": 19,
+      "isNorth": false,
+      "easting": 544869,
+      "northing": 3927029,
+      "expectedLat": -54.801902235169486,
+      "expectedLng": -68.30200585999532
+    },
+    {
+      "name": "Bergen (Norway zone-32 exception)",
+      "zone": 32,
+      "isNorth": true,
+      "easting": 297230,
+      "northing": 6700510,
+      "expectedLat": 60.38999831678531,
+      "expectedLng": 5.319996163665648
+    },
+    {
+      "name": "Longyearbyen (Svalbard exception)",
+      "zone": 33,
+      "isNorth": true,
+      "easting": 514739,
+      "northing": 8683360,
+      "expectedLat": 78.22319571894603,
+      "expectedLng": 15.646902678451951
+    },
+    {
+      "name": "near the antimeridian, east",
+      "zone": 60,
+      "isNorth": true,
+      "easting": 728564,
+      "northing": 4987042,
+      "expectedLat": 44.99999739883414,
+      "expectedLng": 179.89999370722816
+    },
+    {
+      "name": "near the antimeridian, west",
+      "zone": 1,
+      "isNorth": false,
+      "easting": 271436,
+      "northing": 5012958,
+      "expectedLat": -44.99999739883414,
+      "expectedLng": -179.89999370722816
+    },
+    {
+      "name": "high Arctic, band X",
+      "zone": 35,
+      "isNorth": true,
+      "easting": 549483,
+      "northing": 9050297,
+      "expectedLat": 81.49999574704908,
+      "expectedLng": 29.99998768778013
+    },
+    {
+      "name": "Antarctic edge of UTM",
+      "zone": 51,
+      "isNorth": false,
+      "easting": 438993,
+      "northing": 1172650,
+      "expectedLat": -79.50000140956921,
+      "expectedLng": 119.99997717138463
+    }
+  ]
+}

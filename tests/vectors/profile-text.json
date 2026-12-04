@@ -1,0 +1,171 @@
+{
+  "_generator": "scripts/extract-vectors.mjs (scripts/vectors/profile.mjs)",
+  "_source": "app/src/app.js — _elevBoth and _distBoth, lifted and RUN under both unit settings",
+  "_note": "Both units on every figure, the preferred one first. Grouping is en-US, pinned in the VM. _lifted records what ran: an upstream edit changes the hash, and --check then reports this fixture stale. Do not hand-edit.",
+  "_lifted": [
+    {
+      "name": "_elevBoth",
+      "sha256_16": "ddb13179e669ce7b"
+    },
+    {
+      "name": "_distBoth",
+      "sha256_16": "6a08b82e3bd3e0e3"
+    }
+  ],
+  "figures": [
+    {
+      "metres": 0,
+      "elevImperialFirst": "0 ft / 0 m",
+      "elevMetricFirst": "0 m / 0 ft",
+      "distImperialFirst": "0 ft / 0 m",
+      "distMetricFirst": "0 m / 0 ft"
+    },
+    {
+      "metres": -0.4,
+      "elevImperialFirst": "-1 ft / -0 m",
+      "elevMetricFirst": "-0 m / -1 ft",
+      "distImperialFirst": "-1 ft / -0 m",
+      "distMetricFirst": "-0 m / -1 ft"
+    },
+    {
+      "metres": 0.5,
+      "elevImperialFirst": "2 ft / 1 m",
+      "elevMetricFirst": "1 m / 2 ft",
+      "distImperialFirst": "2 ft / 1 m",
+      "distMetricFirst": "1 m / 2 ft"
+    },
+    {
+      "metres": 2.5,
+      "elevImperialFirst": "8 ft / 3 m",
+      "elevMetricFirst": "3 m / 8 ft",
+      "distImperialFirst": "8 ft / 3 m",
+      "distMetricFirst": "3 m / 8 ft"
+    },
+    {
+      "metres": -2.5,
+      "elevImperialFirst": "-8 ft / -2 m",
+      "elevMetricFirst": "-2 m / -8 ft",
+      "distImperialFirst": "-8 ft / -2 m",
+      "distMetricFirst": "-2 m / -8 ft"
+    },
+    {
+      "metres": 12.5,
+      "elevImperialFirst": "41 ft / 13 m",
+      "elevMetricFirst": "13 m / 41 ft",
+      "distImperialFirst": "41 ft / 13 m",
+      "distMetricFirst": "13 m / 41 ft"
+    },
+    {
+      "metres": 99.9,
+      "elevImperialFirst": "328 ft / 100 m",
+      "elevMetricFirst": "100 m / 328 ft",
+      "distImperialFirst": "328 ft / 100 m",
+      "distMetricFirst": "100 m / 328 ft"
+    },
+    {
+      "metres": 160.9,
+      "elevImperialFirst": "528 ft / 161 m",
+      "elevMetricFirst": "161 m / 528 ft",
+      "distImperialFirst": "528 ft / 161 m",
+      "distMetricFirst": "161 m / 528 ft"
+    },
+    {
+      "metres": 161,
+      "elevImperialFirst": "528 ft / 161 m",
+      "elevMetricFirst": "161 m / 528 ft",
+      "distImperialFirst": "0.10 mi / 161 m",
+      "distMetricFirst": "161 m / 0.10 mi"
+    },
+    {
+      "metres": 304.8,
+      "elevImperialFirst": "1,000 ft / 305 m",
+      "elevMetricFirst": "305 m / 1,000 ft",
+      "distImperialFirst": "0.19 mi / 305 m",
+      "distMetricFirst": "305 m / 0.19 mi"
+    },
+    {
+      "metres": 999.4,
+      "elevImperialFirst": "3,279 ft / 999 m",
+      "elevMetricFirst": "999 m / 3,279 ft",
+      "distImperialFirst": "0.62 mi / 999 m",
+      "distMetricFirst": "999 m / 0.62 mi"
+    },
+    {
+      "metres": 999.5,
+      "elevImperialFirst": "3,279 ft / 1,000 m",
+      "elevMetricFirst": "1,000 m / 3,279 ft",
+      "distImperialFirst": "0.62 mi / 1,000 m",
+      "distMetricFirst": "1,000 m / 0.62 mi"
+    },
+    {
+      "metres": 1000,
+      "elevImperialFirst": "3,281 ft / 1,000 m",
+      "elevMetricFirst": "1,000 m / 3,281 ft",
+      "distImperialFirst": "0.62 mi / 1.00 km",
+      "distMetricFirst": "1.00 km / 0.62 mi"
+    },
+    {
+      "metres": 1125,
+      "elevImperialFirst": "3,691 ft / 1,125 m",
+      "elevMetricFirst": "1,125 m / 3,691 ft",
+      "distImperialFirst": "0.70 mi / 1.13 km",
+      "distMetricFirst": "1.13 km / 0.70 mi"
+    },
+    {
+      "metres": 1234.567,
+      "elevImperialFirst": "4,050 ft / 1,235 m",
+      "elevMetricFirst": "1,235 m / 4,050 ft",
+      "distImperialFirst": "0.77 mi / 1.23 km",
+      "distMetricFirst": "1.23 km / 0.77 mi"
+    },
+    {
+      "metres": 4421.3,
+      "elevImperialFirst": "14,506 ft / 4,421 m",
+      "elevMetricFirst": "4,421 m / 14,506 ft",
+      "distImperialFirst": "2.75 mi / 4.42 km",
+      "distMetricFirst": "4.42 km / 2.75 mi"
+    },
+    {
+      "metres": 8848.86,
+      "elevImperialFirst": "29,032 ft / 8,849 m",
+      "elevMetricFirst": "8,849 m / 29,032 ft",
+      "distImperialFirst": "5.50 mi / 8.85 km",
+      "distMetricFirst": "8.85 km / 5.50 mi"
+    },
+    {
+      "metres": 16093.44,
+      "elevImperialFirst": "52,800 ft / 16,093 m",
+      "elevMetricFirst": "16,093 m / 52,800 ft",
+      "distImperialFirst": "10.00 mi / 16.09 km",
+      "distMetricFirst": "16.09 km / 10.00 mi"
+    },
+    {
+      "metres": 123456.789,
+      "elevImperialFirst": "405,042 ft / 123,457 m",
+      "elevMetricFirst": "123,457 m / 405,042 ft",
+      "distImperialFirst": "76.71 mi / 123.46 km",
+      "distMetricFirst": "123.46 km / 76.71 mi"
+    },
+    {
+      "metres": 1609344,
+      "elevImperialFirst": "5,280,000 ft / 1,609,344 m",
+      "elevMetricFirst": "1,609,344 m / 5,280,000 ft",
+      "distImperialFirst": "1000.00 mi / 1609.34 km",
+      "distMetricFirst": "1609.34 km / 1000.00 mi"
+    },
+    {
+      "metres": -430.5,
+      "elevImperialFirst": "-1,412 ft / -430 m",
+      "elevMetricFirst": "-430 m / -1,412 ft",
+      "distImperialFirst": "-1,412 ft / -430 m",
+      "distMetricFirst": "-430 m / -1,412 ft"
+    },
+    {
+      "metres": 10000000,
+      "elevImperialFirst": "32,808,400 ft / 10,000,000 m",
+      "elevMetricFirst": "10,000,000 m / 32,808,400 ft",
+      "distImperialFirst": "6213.71 mi / 10000.00 km",
+      "distMetricFirst": "10000.00 km / 6213.71 mi"
+    }
+  ]
+}

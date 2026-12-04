@@ -1,0 +1,138 @@
+{
+  "source": "meshtastic/protobufs 2542e06 via google.protobuf; ATAK-Plugin 784530f conventions",
+  "broadcast": 4294967295,
+  "decode": {
+    "tak_pli": {
+      "hex": "12190a05414c5048411210414e44524f49442d30613162326333641a040802100a220208572a110d3b61131c157c1d90c11837200228e301",
+      "expect": {
+        "callsign": "ALPHA",
+        "deviceCallsign": "ANDROID-0a1b2c3d",
+        "role": 2,
+        "team": 10,
+        "battery": 87,
+        "latitudeI": 471032123,
+        "longitudeI": -1047519876,
+        "altitude": 55,
+        "speed": 2,
+        "course": 227
+      }
+    },
+    "tak_chat": {
+      "hex": "121c0a05425241564f1213414e44524f49442d393966667c6d73672d343232230a114e65656420776174657220617420435032120e416c6c204368617420526f6f6d73",
+      "expect": {
+        "callsign": "BRAVO",
+        "deviceCallsign": "ANDROID-99ff",
+        "messageId": "msg-42",
+        "message": "Need water at CP2",
+        "to": "All Chat Rooms"
+      }
+    },
+    "tak_compressed": {
+      "hex": "080112030a01582a050d01000000",
+      "expect": {
+        "ignored": true
+      }
+    },
+    "position": {
+      "hex": "0d0080131c15206b90c1183d25803bb16a78038001c0a8a504",
+      "expect": {
+        "latitudeI": 471040000,
+        "longitudeI": -1047500000,
+        "altitude": 61,
+        "time": 1790000000,
+        "groundSpeed": 3,
+        "groundTrack": 9000000
+      }
+    },
+    "user": {
+      "hex": "0a09216131623263336434120b52696467652052656c61791a025252",
+      "expect": {
+        "id": "!a1b2c3d4",
+        "longName": "Ridge Relay",
+        "shortName": "RR"
+      }
+    }
+  },
+  "stream": {
+    "from_radio_frames_hex": "94c3000908011a05088de0b75d94c300430802223f08d487cb8d0a121c0a09216131623263336434120b52696467652052656c61791a0252521a190d0080131c15206b90c1183d25803bb16a78038001c0a8a50494c30006080338c0c40794c30053080a124f0d4433221115ffffffff223c0848123812190a05414c5048411210414e44524f49442d30613162326333641a040802100a220208572a110d3b61131c157c1d90c11837200228e3013504030201480394c3005e080b125a0d8877665515ffffffff224708481243121c0a05425241564f1213414e44524f49442d393966667c6d73672d343232230a114e65656420776174657220617420435032120e416c6c204368617420526f6f6d733505030201480394c30034080c12300dd4c3b2a115ffffffff221d080312190d0080131c15206b90c1183d25803bb16a78038001c0a8a5043506030201480394c30030080d122c0dd4c3b2a115ffffffff2219080112154261736520746f20616c6c3a20636865636b20696e3507030201480394c300ef080e12ea010d4433221115ffffffff22d60108810212d00178da7d90c14ec33010447f65b5f74d9cb490a6f2ba0724f88172e16625abc4c2b1ab6453e0ef5140158803731bcd1b6934f6f43e45b8cabc849c18abc22048ea721fd2c0f87c7ea4039e9c95ab24fdc1ea0d5b43cf38f9f955666a10f4e3228c9e567a4218f31be34803051a2823689884b136f53d999676e65c1d8ec61c8d794158d4cffa4f18ff34db5be8ec2587a410bd32ee9ba24288db3aaaccbe68ee10462f8c06a113c6f65b08f197299ded457d88ce7639a9ef143a1fe31286c4f8105781ddc69437a8fcfac17d0259a4575e3508030201480394c30029080f12250d4433221115ffffffff22120848120e080112030a01582a050d0100000035090302014803",
+    "noise_prefix_hex": "4465627567206c6f670d0a",
+    "expect_events": [
+      {
+        "kind": "myInfo",
+        "nodeNum": 195948557
+      },
+      {
+        "kind": "nodeInfo",
+        "nodeNum": 2712847316,
+        "longName": "Ridge Relay",
+        "shortName": "RR",
+        "latitudeI": 471040000
+      },
+      {
+        "kind": "configComplete",
+        "id": 123456
+      },
+      {
+        "kind": "takPli",
+        "from": 287454020,
+        "uid": "ANDROID-0a1b2c3d",
+        "callsign": "ALPHA",
+        "course": 227
+      },
+      {
+        "kind": "takChat",
+        "from": 1432778632,
+        "uid": "ANDROID-99ff",
+        "callsign": "BRAVO",
+        "messageId": "msg-42",
+        "message": "Need water at CP2"
+      },
+      {
+        "kind": "position",
+        "from": 2712847316,
+        "latitudeI": 471040000,
+        "groundTrack": 9000000
+      },
+      {
+        "kind": "text",
+        "from": 2712847316,
+        "text": "Base to all: check in"
+      },
+      {
+        "kind": "cotXml",
+        "from": 287454020,
+        "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><event version=\"2.0\" uid=\"marker-7\" type=\"a-u-G\" how=\"h-g-i-g-o\" time=\"2026-09-30T18:00:00Z\" start=\"2026-09-30T18:00:00Z\" stale=\"2026-09-30T19:00:00Z\"><point lat=\"47.1\" lon=\"-104.75\" hae=\"0\" ce=\"9999999\" le=\"9999999\"/><detail><contact callsign=\"Clue 3\"/></detail></event>"
+      }
+    ]
+  },
+  "encode": {
+    "want_config_frame_hex": "94c3000418c0c407",
+    "heartbeat_frame_hex": "94c300023a00",
+    "our_pli": {
+      "input": {
+        "callsign": "ZT-7",
+        "uid": "device-uid-007",
+        "role": 1,
+        "team": 10,
+        "battery": 64,
+        "lat": 47.1,
+        "lon": -104.7,
+        "altitude": 40,
+        "speed": 1,
+        "course": 90
+      },
+      "tak_hex": "12160a045a542d37120e6465766963652d7569642d3030371a040801100a220208402a100dc0e3121c15400c98c118282001285a",
+      "to_radio_frame_hex": "94c300410a3f15ffffffff22380848123412160a045a542d37120e6465766963652d7569642d3030371a040801100a220208402a100dc0e3121c15400c98c118282001285a"
+    },
+    "our_chat": {
+      "input": {
+        "callsign": "ZT-7",
+        "uid": "device-uid-007",
+        "messageId": "m-1",
+        "message": "On my way"
+      },
+      "tak_hex": "121a0a045a542d3712126465766963652d7569642d3030377c6d2d31321b0a094f6e206d7920776179120e416c6c204368617420526f6f6d73",
+      "to_radio_frame_hex": "94c300460a4415ffffffff223d08481239121a0a045a542d3712126465766963652d7569642d3030377c6d2d31321b0a094f6e206d7920776179120e416c6c204368617420526f6f6d73"
+    }
+  }
+}

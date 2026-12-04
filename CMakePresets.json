@@ -1,0 +1,183 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 24,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "toolchainFile": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+      "cacheVariables": {
+        "VCPKG_OVERLAY_TRIPLETS": "${sourceDir}/triplets",
+        "VCPKG_INSTALLED_DIR": "${sourceDir}/build/vcpkg_installed",
+        "VCPKG_MANIFEST_INSTALL": {
+          "type": "BOOL",
+          "value": "OFF"
+        }
+      }
+    },
+    {
+      "name": "windows",
+      "inherits": "base",
+      "displayName": "Windows x64",
+      "cacheVariables": {
+        "SA_APP": "ON",
+        "SA_ENGINE": "ON",
+        "VCPKG_TARGET_TRIPLET": "x64-windows-sa",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Windows"
+      }
+    },
+    {
+      "name": "linux",
+      "inherits": "base",
+      "displayName": "Linux x64",
+      "cacheVariables": {
+        "SA_APP": "ON",
+        "SA_ENGINE": "ON",
+        "VCPKG_TARGET_TRIPLET": "x64-linux-sa",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Linux"
+      }
+    },
+    {
+      "name": "macos",
+      "inherits": "base",
+      "displayName": "macOS arm64 - UNPROVEN, see T-0.01",
+      "cacheVariables": {
+        "SA_APP": "ON",
+        "SA_ENGINE": "ON",
+        "VCPKG_TARGET_TRIPLET": "arm64-osx-sa",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "CMAKE_OSX_ARCHITECTURES": "arm64",
+        "CMAKE_OSX_DEPLOYMENT_TARGET": "13.3"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Darwin"
+      }
+    },
+    {
+      "name": "macos-x64",
+      "inherits": "base",
+      "displayName": "macOS x86_64",
+      "cacheVariables": {
+        "SA_APP": "ON",
+        "SA_ENGINE": "ON",
+        "VCPKG_TARGET_TRIPLET": "x64-osx-sa",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64",
+        "CMAKE_OSX_DEPLOYMENT_TARGET": "13.3"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Darwin"
+      }
+    },
+    {
+      "name": "core-only",
+      "inherits": "base",
+      "displayName": "core/ only - no Qt, no map engine",
+      "cacheVariables": {
+        "SA_ENGINE": "OFF",
+        "VCPKG_TARGET_TRIPLET": "x64-windows-sa",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo"
+      }
+    },
+    {
+      "name": "app",
+      "inherits": "base",
+      "displayName": "Qt shell, no engine - fast iteration on the UI",
+      "cacheVariables": {
+        "SA_APP": "ON",
+        "SA_ENGINE": "OFF",
+        "VCPKG_TARGET_TRIPLET": "x64-windows-sa",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo"
+      },
+      "description": "Qt is found via CMAKE_PREFIX_PATH and is deliberately NOT hard-coded here: this file is committed and a machine-specific Qt path is the first thing to break elsewhere. Put it in CMakeUserPresets.json (gitignored) or pass -DCMAKE_PREFIX_PATH."
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "windows",
+      "configurePreset": "windows"
+    },
+    {
+      "name": "linux",
+      "configurePreset": "linux"
+    },
+    {
+      "name": "macos",
+      "configurePreset": "macos"
+    },
+    {
+      "name": "macos-x64",
+      "configurePreset": "macos-x64"
+    },
+    {
+      "name": "core-only",
+      "configurePreset": "core-only"
+    },
+    {
+      "name": "app",
+      "configurePreset": "app"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "noTestsAction": "error"
+      }
+    },
+    {
+      "name": "windows",
+      "inherits": "base",
+      "configurePreset": "windows"
+    },
+    {
+      "name": "linux",
+      "inherits": "base",
+      "configurePreset": "linux"
+    },
+    {
+      "name": "macos",
+      "inherits": "base",
+      "configurePreset": "macos"
+    },
+    {
+      "name": "macos-x64",
+      "inherits": "base",
+      "configurePreset": "macos-x64"
+    },
+    {
+      "name": "core-only",
+      "inherits": "base",
+      "configurePreset": "core-only"
+    },
+    {
+      "name": "app",
+      "inherits": "base",
+      "configurePreset": "app"
+    }
+  ]
+}

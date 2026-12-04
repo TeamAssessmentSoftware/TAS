@@ -1,0 +1,1496 @@
+{
+  "_generator": "scripts/extract-vectors.mjs (scripts/vectors/nmea.mjs)",
+  "_source": "app/src/link/nmea.js",
+  "_note": "Synthesised sentences only. NO GNSS RECEIVER HAS EVER BEEN ATTACHED to any client -- this is VERIFIED software behaviour and UNVERIFIED field capability. Garbage bytes are written as code points U+0000-U+00FF, one per byte.",
+  "frozenNowMs": 1787142896000,
+  "checksums": [
+    {
+      "name": "GGA, 3D fix with altitude",
+      "body": "GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+      "checksum": 71,
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47"
+    },
+    {
+      "name": "GGA, no fix",
+      "body": "GPGGA,123519,4807.038,N,01131.000,E,0,00,,,M,,M,,",
+      "checksum": 82,
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,0,00,,,M,,M,,*52"
+    },
+    {
+      "name": "GGA, RTK fixed",
+      "body": "GNGGA,123519,4807.038,N,01131.000,E,4,12,0.6,545.4,M,46.9,M,1.0,0000",
+      "checksum": 119,
+      "line": "$GNGGA,123519,4807.038,N,01131.000,E,4,12,0.6,545.4,M,46.9,M,1.0,0000*77"
+    },
+    {
+      "name": "GGA, simulation mode must not be trusted",
+      "body": "GPGGA,123519,4807.038,N,01131.000,E,8,08,0.9,545.4,M,46.9,M,,",
+      "checksum": 78,
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,8,08,0.9,545.4,M,46.9,M,,*4E"
+    },
+    {
+      "name": "GGA, dead reckoning must not be trusted",
+      "body": "GPGGA,123519,4807.038,N,01131.000,E,6,08,0.9,545.4,M,46.9,M,,",
+      "checksum": 64,
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,6,08,0.9,545.4,M,46.9,M,,*40"
+    },
+    {
+      "name": "GGA, southern and western hemispheres",
+      "body": "GPGGA,010203,3351.408,S,15112.918,W,1,09,1.1,12.3,M,-4.5,M,,",
+      "checksum": 102,
+      "line": "$GPGGA,010203,3351.408,S,15112.918,W,1,09,1.1,12.3,M,-4.5,M,,*66"
+    },
+    {
+      "name": "GGA, missing geoid separation leaves altitude null",
+      "body": "GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,,M,,",
+      "checksum": 82,
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,,M,,*52"
+    },
+    {
+      "name": "RMC, valid",
+      "body": "GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W",
+      "checksum": 106,
+      "line": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A"
+    },
+    {
+      "name": "RMC, VOID with coordinates still populated",
+      "body": "GPRMC,123519,V,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W",
+      "checksum": 125,
+      "line": "$GPRMC,123519,V,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*7D"
+    },
+    {
+      "name": "RMC, two-digit year pivot at 79",
+      "body": "GPRMC,123519,A,4807.038,N,01131.000,E,000.0,000.0,010179,,",
+      "checksum": 28,
+      "line": "$GPRMC,123519,A,4807.038,N,01131.000,E,000.0,000.0,010179,,*1C"
+    },
+    {
+      "name": "RMC, two-digit year pivot at 80",
+      "body": "GPRMC,123519,A,4807.038,N,01131.000,E,000.0,000.0,010180,,",
+      "checksum": 26,
+      "line": "$GPRMC,123519,A,4807.038,N,01131.000,E,000.0,000.0,010180,,*1A"
+    },
+    {
+      "name": "GSA, 3D",
+      "body": "GPGSA,A,3,04,05,,09,12,,,24,,,,,2.5,1.3,2.1",
+      "checksum": 57,
+      "line": "$GPGSA,A,3,04,05,,09,12,,,24,,,,,2.5,1.3,2.1*39"
+    },
+    {
+      "name": "GSA, no fix",
+      "body": "GPGSA,A,1,,,,,,,,,,,,,,,",
+      "checksum": 30,
+      "line": "$GPGSA,A,1,,,,,,,,,,,,,,,*1E"
+    },
+    {
+      "name": "GSV, first of three",
+      "body": "GPGSV,3,1,11,03,03,111,00,04,15,270,00,06,01,010,00,13,06,292,00",
+      "checksum": 116,
+      "line": "$GPGSV,3,1,11,03,03,111,00,04,15,270,00,06,01,010,00,13,06,292,00*74"
+    },
+    {
+      "name": "VTG",
+      "body": "GPVTG,054.7,T,034.4,M,005.5,N,010.2,K",
+      "checksum": 72,
+      "line": "$GPVTG,054.7,T,034.4,M,005.5,N,010.2,K*48"
+    },
+    {
+      "name": "GLONASS talker",
+      "body": "GLGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+      "checksum": 91,
+      "line": "$GLGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*5B"
+    },
+    {
+      "name": "GGA, quality written 1.0 is still gps",
+      "body": "GPGGA,123519,4807.038,N,01131.000,E,1.0,08,0.9,545.4,M,46.9,M,,",
+      "checksum": 89,
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1.0,08,0.9,545.4,M,46.9,M,,*59"
+    },
+    {
+      "name": "GGA, fractional quality is invalid, not truncated",
+      "body": "GPGGA,123519,4807.038,N,01131.000,E,1.5,08,0.9,545.4,M,46.9,M,,",
+      "checksum": 92,
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1.5,08,0.9,545.4,M,46.9,M,,*5C"
+    },
+    {
+      "name": "GSA, fractional fix mode is none, not truncated",
+      "body": "GPGSA,A,3.5,04,05,,09,12,,,24,,,,,2.5,1.3,2.1",
+      "checksum": 34,
+      "line": "$GPGSA,A,3.5,04,05,,09,12,,,24,,,,,2.5,1.3,2.1*22"
+    }
+  ],
+  "split": [
+    {
+      "name": "valid GGA",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47",
+      "result": {
+        "body": "GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+        "checksumPresent": true,
+        "checksumOk": true
+      }
+    },
+    {
+      "name": "checksum wrong",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*00",
+      "result": {
+        "body": "GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+        "checksumPresent": true,
+        "checksumOk": false
+      }
+    },
+    {
+      "name": "checksum absent",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+      "result": {
+        "body": "GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+        "checksumOk": false,
+        "checksumPresent": false
+      }
+    },
+    {
+      "name": "checksum not hex",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*ZZ",
+      "result": {
+        "body": "GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+        "checksumOk": false,
+        "checksumPresent": true
+      }
+    },
+    {
+      "name": "no dollar",
+      "line": "GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+      "result": null
+    },
+    {
+      "name": "AIS bang delimiter",
+      "line": "!AIVDM,1,1,,A,15M,0*6F",
+      "result": {
+        "body": "AIVDM,1,1,,A,15M,0",
+        "checksumPresent": true,
+        "checksumOk": true
+      }
+    },
+    {
+      "name": "proprietary",
+      "line": "$PGRMZ,246,f,3*1B",
+      "result": {
+        "body": "PGRMZ,246,f,3",
+        "checksumPresent": true,
+        "checksumOk": true
+      }
+    },
+    {
+      "name": "tag too short",
+      "line": "$GPG,1,2*53",
+      "result": {
+        "body": "GPG,1,2",
+        "checksumPresent": true,
+        "checksumOk": true
+      }
+    },
+    {
+      "name": "unknown sentence type",
+      "line": "$GPZDA,123519,23,03,1994,00,00*42",
+      "result": {
+        "body": "GPZDA,123519,23,03,1994,00,00",
+        "checksumPresent": true,
+        "checksumOk": true
+      }
+    },
+    {
+      "name": "empty",
+      "line": "",
+      "result": null
+    },
+    {
+      "name": "just a dollar",
+      "line": "$",
+      "result": null
+    }
+  ],
+  "parsed": [
+    {
+      "name": "valid GGA",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47",
+      "strict": {
+        "talker": "GP",
+        "type": "GGA",
+        "fields": [
+          "GPGGA",
+          "123519",
+          "4807.038",
+          "N",
+          "01131.000",
+          "E",
+          "1",
+          "08",
+          "0.9",
+          "545.4",
+          "M",
+          "46.9",
+          "M",
+          "",
+          ""
+        ],
+        "proprietary": false
+      },
+      "lenient": {
+        "talker": "GP",
+        "type": "GGA",
+        "fields": [
+          "GPGGA",
+          "123519",
+          "4807.038",
+          "N",
+          "01131.000",
+          "E",
+          "1",
+          "08",
+          "0.9",
+          "545.4",
+          "M",
+          "46.9",
+          "M",
+          "",
+          ""
+        ],
+        "proprietary": false
+      }
+    },
+    {
+      "name": "checksum wrong",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*00",
+      "strict": null,
+      "lenient": null
+    },
+    {
+      "name": "checksum absent",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+      "strict": null,
+      "lenient": {
+        "talker": "GP",
+        "type": "GGA",
+        "fields": [
+          "GPGGA",
+          "123519",
+          "4807.038",
+          "N",
+          "01131.000",
+          "E",
+          "1",
+          "08",
+          "0.9",
+          "545.4",
+          "M",
+          "46.9",
+          "M",
+          "",
+          ""
+        ],
+        "proprietary": false
+      }
+    },
+    {
+      "name": "checksum not hex",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*ZZ",
+      "strict": null,
+      "lenient": null
+    },
+    {
+      "name": "no dollar",
+      "line": "GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,",
+      "strict": null,
+      "lenient": null
+    },
+    {
+      "name": "AIS bang delimiter",
+      "line": "!AIVDM,1,1,,A,15M,0*6F",
+      "strict": {
+        "talker": "AI",
+        "type": "VDM",
+        "fields": [
+          "AIVDM",
+          "1",
+          "1",
+          "",
+          "A",
+          "15M",
+          "0"
+        ],
+        "proprietary": false
+      },
+      "lenient": {
+        "talker": "AI",
+        "type": "VDM",
+        "fields": [
+          "AIVDM",
+          "1",
+          "1",
+          "",
+          "A",
+          "15M",
+          "0"
+        ],
+        "proprietary": false
+      }
+    },
+    {
+      "name": "proprietary",
+      "line": "$PGRMZ,246,f,3*1B",
+      "strict": {
+        "talker": "",
+        "type": "PGRMZ",
+        "fields": [
+          "PGRMZ",
+          "246",
+          "f",
+          "3"
+        ],
+        "proprietary": true
+      },
+      "lenient": {
+        "talker": "",
+        "type": "PGRMZ",
+        "fields": [
+          "PGRMZ",
+          "246",
+          "f",
+          "3"
+        ],
+        "proprietary": true
+      }
+    },
+    {
+      "name": "tag too short",
+      "line": "$GPG,1,2*53",
+      "strict": null,
+      "lenient": null
+    },
+    {
+      "name": "unknown sentence type",
+      "line": "$GPZDA,123519,23,03,1994,00,00*42",
+      "strict": {
+        "talker": "GP",
+        "type": "ZDA",
+        "fields": [
+          "GPZDA",
+          "123519",
+          "23",
+          "03",
+          "1994",
+          "00",
+          "00"
+        ],
+        "proprietary": false
+      },
+      "lenient": {
+        "talker": "GP",
+        "type": "ZDA",
+        "fields": [
+          "GPZDA",
+          "123519",
+          "23",
+          "03",
+          "1994",
+          "00",
+          "00"
+        ],
+        "proprietary": false
+      }
+    },
+    {
+      "name": "empty",
+      "line": "",
+      "strict": null,
+      "lenient": null
+    },
+    {
+      "name": "just a dollar",
+      "line": "$",
+      "strict": null,
+      "lenient": null
+    }
+  ],
+  "decoded": [
+    {
+      "name": "GGA, 3D fix with altitude",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "gps",
+        "satellitesUsed": 8,
+        "hdop": 0.9,
+        "mslAltitude": 545.4,
+        "geoidSeparation": 46.9,
+        "altitude": 592.3,
+        "dgpsAgeSeconds": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GGA, no fix",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,0,00,,,M,,M,,*52",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "invalid",
+        "satellitesUsed": 0,
+        "hdop": null,
+        "mslAltitude": null,
+        "geoidSeparation": null,
+        "altitude": null,
+        "dgpsAgeSeconds": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GGA, RTK fixed",
+      "line": "$GNGGA,123519,4807.038,N,01131.000,E,4,12,0.6,545.4,M,46.9,M,1.0,0000*77",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "rtk-fixed",
+        "satellitesUsed": 12,
+        "hdop": 0.6,
+        "mslAltitude": 545.4,
+        "geoidSeparation": 46.9,
+        "altitude": 592.3,
+        "dgpsAgeSeconds": 1,
+        "talker": "GN"
+      }
+    },
+    {
+      "name": "GGA, simulation mode must not be trusted",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,8,08,0.9,545.4,M,46.9,M,,*4E",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "simulation",
+        "satellitesUsed": 8,
+        "hdop": 0.9,
+        "mslAltitude": 545.4,
+        "geoidSeparation": 46.9,
+        "altitude": 592.3,
+        "dgpsAgeSeconds": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GGA, dead reckoning must not be trusted",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,6,08,0.9,545.4,M,46.9,M,,*40",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "estimated",
+        "satellitesUsed": 8,
+        "hdop": 0.9,
+        "mslAltitude": 545.4,
+        "geoidSeparation": 46.9,
+        "altitude": 592.3,
+        "dgpsAgeSeconds": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GGA, southern and western hemispheres",
+      "line": "$GPGGA,010203,3351.408,S,15112.918,W,1,09,1.1,12.3,M,-4.5,M,,*66",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 3723,
+        "latitude": -33.8568,
+        "longitude": -151.2153,
+        "quality": "gps",
+        "satellitesUsed": 9,
+        "hdop": 1.1,
+        "mslAltitude": 12.3,
+        "geoidSeparation": -4.5,
+        "altitude": 7.800000000000001,
+        "dgpsAgeSeconds": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GGA, missing geoid separation leaves altitude null",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,,M,,*52",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "gps",
+        "satellitesUsed": 8,
+        "hdop": 0.9,
+        "mslAltitude": 545.4,
+        "geoidSeparation": null,
+        "altitude": null,
+        "dgpsAgeSeconds": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "RMC, valid",
+      "line": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A",
+      "record": {
+        "type": "RMC",
+        "timeOfDay": 45319,
+        "valid": true,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "speedKnots": 22.4,
+        "speed": 11.523555555555555,
+        "course": 84.4,
+        "date": {
+          "year": 1994,
+          "month": 3,
+          "day": 23
+        },
+        "magneticVariation": 3.1,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "RMC, VOID with coordinates still populated",
+      "line": "$GPRMC,123519,V,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*7D",
+      "record": {
+        "type": "RMC",
+        "timeOfDay": 45319,
+        "valid": false,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "speedKnots": 22.4,
+        "speed": 11.523555555555555,
+        "course": 84.4,
+        "date": {
+          "year": 1994,
+          "month": 3,
+          "day": 23
+        },
+        "magneticVariation": 3.1,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "RMC, two-digit year pivot at 79",
+      "line": "$GPRMC,123519,A,4807.038,N,01131.000,E,000.0,000.0,010179,,*1C",
+      "record": {
+        "type": "RMC",
+        "timeOfDay": 45319,
+        "valid": true,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "speedKnots": 0,
+        "speed": 0,
+        "course": 0,
+        "date": {
+          "year": 2079,
+          "month": 1,
+          "day": 1
+        },
+        "magneticVariation": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "RMC, two-digit year pivot at 80",
+      "line": "$GPRMC,123519,A,4807.038,N,01131.000,E,000.0,000.0,010180,,*1A",
+      "record": {
+        "type": "RMC",
+        "timeOfDay": 45319,
+        "valid": true,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "speedKnots": 0,
+        "speed": 0,
+        "course": 0,
+        "date": {
+          "year": 1980,
+          "month": 1,
+          "day": 1
+        },
+        "magneticVariation": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GSA, 3D",
+      "line": "$GPGSA,A,3,04,05,,09,12,,,24,,,,,2.5,1.3,2.1*39",
+      "record": {
+        "type": "GSA",
+        "auto": true,
+        "fixMode": "3d",
+        "satellitePrns": [
+          4,
+          5,
+          9,
+          12,
+          24
+        ],
+        "pdop": 2.5,
+        "hdop": 1.3,
+        "vdop": 2.1,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GSA, no fix",
+      "line": "$GPGSA,A,1,,,,,,,,,,,,,,,*1E",
+      "record": {
+        "type": "GSA",
+        "auto": true,
+        "fixMode": "none",
+        "satellitePrns": [],
+        "pdop": null,
+        "hdop": null,
+        "vdop": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GSV, first of three",
+      "line": "$GPGSV,3,1,11,03,03,111,00,04,15,270,00,06,01,010,00,13,06,292,00*74",
+      "record": {
+        "type": "GSV",
+        "totalSentences": 3,
+        "sentenceNumber": 1,
+        "satellitesInView": 11,
+        "satellites": [
+          {
+            "prn": 3,
+            "elevation": 3,
+            "azimuth": 111,
+            "snr": 0
+          },
+          {
+            "prn": 4,
+            "elevation": 15,
+            "azimuth": 270,
+            "snr": 0
+          },
+          {
+            "prn": 6,
+            "elevation": 1,
+            "azimuth": 10,
+            "snr": 0
+          },
+          {
+            "prn": 13,
+            "elevation": 6,
+            "azimuth": 292,
+            "snr": 0
+          }
+        ],
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "VTG",
+      "line": "$GPVTG,054.7,T,034.4,M,005.5,N,010.2,K*48",
+      "record": {
+        "type": "VTG",
+        "courseTrue": 54.7,
+        "courseMagnetic": 34.4,
+        "speedKnots": 5.5,
+        "speed": 2.833333333333333,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GLONASS talker",
+      "line": "$GLGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*5B",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "gps",
+        "satellitesUsed": 8,
+        "hdop": 0.9,
+        "mslAltitude": 545.4,
+        "geoidSeparation": 46.9,
+        "altitude": 592.3,
+        "dgpsAgeSeconds": null,
+        "talker": "GL"
+      }
+    },
+    {
+      "name": "GGA, quality written 1.0 is still gps",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1.0,08,0.9,545.4,M,46.9,M,,*59",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "gps",
+        "satellitesUsed": 8,
+        "hdop": 0.9,
+        "mslAltitude": 545.4,
+        "geoidSeparation": 46.9,
+        "altitude": 592.3,
+        "dgpsAgeSeconds": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GGA, fractional quality is invalid, not truncated",
+      "line": "$GPGGA,123519,4807.038,N,01131.000,E,1.5,08,0.9,545.4,M,46.9,M,,*5C",
+      "record": {
+        "type": "GGA",
+        "timeOfDay": 45319,
+        "latitude": 48.1173,
+        "longitude": 11.516666666666667,
+        "quality": "invalid",
+        "satellitesUsed": 8,
+        "hdop": 0.9,
+        "mslAltitude": 545.4,
+        "geoidSeparation": 46.9,
+        "altitude": 592.3,
+        "dgpsAgeSeconds": null,
+        "talker": "GP"
+      }
+    },
+    {
+      "name": "GSA, fractional fix mode is none, not truncated",
+      "line": "$GPGSA,A,3.5,04,05,,09,12,,,24,,,,,2.5,1.3,2.1*22",
+      "record": {
+        "type": "GSA",
+        "auto": true,
+        "fixMode": "none",
+        "satellitePrns": [
+          4,
+          5,
+          9,
+          12,
+          24
+        ],
+        "pdop": 2.5,
+        "hdop": 1.3,
+        "vdop": 2.1,
+        "talker": "GP"
+      }
+    }
+  ],
+  "coordinates": [
+    {
+      "name": "lat ddmm.mmmm N",
+      "value": "4807.038",
+      "hemisphere": "N",
+      "kind": "lat",
+      "expected": 48.1173
+    },
+    {
+      "name": "lat ddmm.mmmm S",
+      "value": "4807.038",
+      "hemisphere": "S",
+      "kind": "lat",
+      "expected": -48.1173
+    },
+    {
+      "name": "lon dddmm.mmmm E",
+      "value": "01131.000",
+      "hemisphere": "E",
+      "kind": "lon",
+      "expected": 11.516666666666667
+    },
+    {
+      "name": "lon dddmm.mmmm W",
+      "value": "01131.000",
+      "hemisphere": "W",
+      "kind": "lon",
+      "expected": -11.516666666666667
+    },
+    {
+      "name": "lon with dropped leading zero",
+      "value": "1131.000",
+      "hemisphere": "E",
+      "kind": "lon",
+      "expected": 11.516666666666667
+    },
+    {
+      "name": "no decimal point",
+      "value": "4807",
+      "hemisphere": "N",
+      "kind": "lat",
+      "expected": 48.11666666666667
+    },
+    {
+      "name": "minutes at exactly 60 is a malfunction",
+      "value": "4860.000",
+      "hemisphere": "N",
+      "kind": "lat",
+      "expected": null
+    },
+    {
+      "name": "latitude beyond 90",
+      "value": "9130.000",
+      "hemisphere": "N",
+      "kind": "lat",
+      "expected": null
+    },
+    {
+      "name": "longitude beyond 180",
+      "value": "18130.000",
+      "hemisphere": "E",
+      "kind": "lon",
+      "expected": null
+    },
+    {
+      "name": "wrong hemisphere letter for latitude",
+      "value": "4807.038",
+      "hemisphere": "E",
+      "kind": "lat",
+      "expected": null
+    },
+    {
+      "name": "missing hemisphere",
+      "value": "4807.038",
+      "hemisphere": "",
+      "kind": "lat",
+      "expected": null
+    },
+    {
+      "name": "too short for dd + mm",
+      "value": "48",
+      "hemisphere": "N",
+      "kind": "lat",
+      "expected": null
+    },
+    {
+      "name": "non-numeric",
+      "value": "48o7.038",
+      "hemisphere": "N",
+      "kind": "lat",
+      "expected": null
+    },
+    {
+      "name": "empty",
+      "value": "",
+      "hemisphere": "N",
+      "kind": "lat",
+      "expected": null
+    },
+    {
+      "name": "zero is a real coordinate here",
+      "value": "0000.000",
+      "hemisphere": "N",
+      "kind": "lat",
+      "expected": 0
+    }
+  ],
+  "times": [
+    {
+      "value": "123519",
+      "expected": 45319
+    },
+    {
+      "value": "123519.25",
+      "expected": 45319.25
+    },
+    {
+      "value": "000000",
+      "expected": 0
+    },
+    {
+      "value": "235959",
+      "expected": 86399
+    },
+    {
+      "value": "235960",
+      "expected": 86400
+    },
+    {
+      "value": "240000",
+      "expected": null
+    },
+    {
+      "value": "126019",
+      "expected": null
+    },
+    {
+      "value": "12351",
+      "expected": null
+    },
+    {
+      "value": "abcdef",
+      "expected": null
+    },
+    {
+      "value": "",
+      "expected": null
+    }
+  ],
+  "dates": [
+    {
+      "value": "230394",
+      "expected": {
+        "year": 1994,
+        "month": 3,
+        "day": 23
+      }
+    },
+    {
+      "value": "010179",
+      "expected": {
+        "year": 2079,
+        "month": 1,
+        "day": 1
+      }
+    },
+    {
+      "value": "010180",
+      "expected": {
+        "year": 1980,
+        "month": 1,
+        "day": 1
+      }
+    },
+    {
+      "value": "311299",
+      "expected": {
+        "year": 1999,
+        "month": 12,
+        "day": 31
+      }
+    },
+    {
+      "value": "000000",
+      "expected": null
+    },
+    {
+      "value": "320194",
+      "expected": null
+    },
+    {
+      "value": "011394",
+      "expected": null
+    },
+    {
+      "value": "2303",
+      "expected": null
+    },
+    {
+      "value": "",
+      "expected": null
+    },
+    {
+      "value": "310294",
+      "expected": null
+    },
+    {
+      "value": "300294",
+      "expected": null
+    },
+    {
+      "value": "310494",
+      "expected": null
+    },
+    {
+      "value": "290294",
+      "expected": null
+    },
+    {
+      "value": "290296",
+      "expected": {
+        "year": 1996,
+        "month": 2,
+        "day": 29
+      }
+    },
+    {
+      "value": "290200",
+      "expected": {
+        "year": 2000,
+        "month": 2,
+        "day": 29
+      }
+    }
+  ],
+  "epochs": [
+    {
+      "date": "230394",
+      "secondsOfDay": 45319,
+      "expected": 764426119000
+    },
+    {
+      "date": "010179",
+      "secondsOfDay": 45319,
+      "expected": 3439802119000
+    },
+    {
+      "date": "010180",
+      "secondsOfDay": 45319,
+      "expected": 315578119000
+    },
+    {
+      "date": "311299",
+      "secondsOfDay": 45319,
+      "expected": 946643719000
+    },
+    {
+      "date": "290296",
+      "secondsOfDay": 45319,
+      "expected": 825597319000
+    },
+    {
+      "date": "290200",
+      "secondsOfDay": 45319,
+      "expected": 951827719000
+    }
+  ],
+  "accuracyEstimates": [
+    {
+      "hdop": 0.9,
+      "expected": 4.5
+    },
+    {
+      "hdop": 1,
+      "expected": 5
+    },
+    {
+      "hdop": 5,
+      "expected": 25
+    },
+    {
+      "hdop": 50,
+      "expected": 250
+    },
+    {
+      "hdop": 50.1,
+      "expected": null
+    },
+    {
+      "hdop": 0,
+      "expected": null
+    },
+    {
+      "hdop": -1,
+      "expected": null
+    },
+    {
+      "hdop": null,
+      "expected": null
+    }
+  ],
+  "streams": [
+    {
+      "name": "GGA then RMC merge into one fix",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+        "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n"
+      ],
+      "recordCounts": [
+        1,
+        1
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": 84.4,
+          "speed": 11.523555555555555
+        },
+        "timestamp": 764426119000,
+        "timestampSource": "gnss",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "a chunk boundary mid-sentence loses nothing",
+      "chunks": [
+        "$GPGGA,123519,4807.0",
+        "38,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n"
+      ],
+      "recordCounts": [
+        0,
+        1
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": null,
+          "speed": null
+        },
+        "timestamp": 1787142896000,
+        "timestampSource": "received",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "void RMC alone yields no position",
+      "chunks": [
+        "$GPRMC,123519,V,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*7D\r\n"
+      ],
+      "recordCounts": [
+        1
+      ],
+      "position": null,
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "simulation-quality GGA alone yields no position",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,8,08,0.9,545.4,M,46.9,M,,*4E\r\n"
+      ],
+      "recordCounts": [
+        1
+      ],
+      "position": null,
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "bare LF terminator",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\n"
+      ],
+      "recordCounts": [
+        1
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": null,
+          "speed": null
+        },
+        "timestamp": 1787142896000,
+        "timestampSource": "received",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "bare CR terminator",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r"
+      ],
+      "recordCounts": [
+        1
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": null,
+          "speed": null
+        },
+        "timestamp": 1787142896000,
+        "timestampSource": "received",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "garbage at the wrong baud rate never overflows",
+      "chunks": [
+        "\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã"
+      ],
+      "recordCounts": [
+        0
+      ],
+      "position": null,
+      "droppedBytes": 680,
+      "pendingBytes": 820
+    },
+    {
+      "name": "garbage then a good sentence resynchronises",
+      "chunks": [
+        "xxxxxxxxxxnot a sentence at all",
+        "\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n"
+      ],
+      "recordCounts": [
+        0,
+        1
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": null,
+          "speed": null
+        },
+        "timestamp": 1787142896000,
+        "timestampSource": "received",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "GGA-only receiver still produces a fix, stamped on arrival",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n"
+      ],
+      "recordCounts": [
+        1
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": null,
+          "speed": null
+        },
+        "timestamp": 1787142896000,
+        "timestampSource": "received",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "VTG supplies speed and course",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+        "$GPVTG,054.7,T,034.4,M,005.5,N,010.2,K*48\r\n"
+      ],
+      "recordCounts": [
+        1,
+        1
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": 54.7,
+          "speed": 2.833333333333333
+        },
+        "timestamp": 1787142896000,
+        "timestampSource": "received",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "a burst larger than the buffer cap loses no sentence",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n"
+      ],
+      "recordCounts": [
+        15
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": null,
+          "speed": null
+        },
+        "timestamp": 1787142896000,
+        "timestampSource": "received",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "a good sentence then garbage in one read keeps the sentence",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã"
+      ],
+      "recordCounts": [
+        1
+      ],
+      "position": {
+        "coords": {
+          "latitude": 48.1173,
+          "longitude": 11.516666666666667,
+          "accuracy": null,
+          "altitude": 592.3,
+          "altitudeAccuracy": null,
+          "heading": null,
+          "speed": null
+        },
+        "timestamp": 1787142896000,
+        "timestampSource": "received",
+        "provider": "external",
+        "nmea": {
+          "quality": "gps",
+          "fixMode": "none",
+          "hdop": 0.9,
+          "pdop": null,
+          "vdop": null,
+          "satellitesUsed": 8,
+          "satellitesInView": null,
+          "talker": "GP",
+          "mslAltitude": 545.4
+        }
+      },
+      "droppedBytes": 380,
+      "pendingBytes": 820
+    },
+    {
+      "name": "simulation GGA beside RMC status A yields no position",
+      "chunks": [
+        "$GPGGA,123519,4807.038,N,01131.000,E,8,08,0.9,545.4,M,46.9,M,,*4E\r\n",
+        "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n"
+      ],
+      "recordCounts": [
+        1,
+        1
+      ],
+      "position": null,
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "a void RMC after a good epoch yields no position",
+      "chunks": [
+        "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+        "$GPRMC,123520,V,4807.038,N,01131.000,E,,,230394,,*00\r\n"
+      ],
+      "recordCounts": [
+        2,
+        1
+      ],
+      "position": null,
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    },
+    {
+      "name": "a quality-0 GGA after a good epoch yields no position",
+      "chunks": [
+        "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+        "$GPGGA,123520,,,,,0,00,,,M,,M,,*61\r\n"
+      ],
+      "recordCounts": [
+        2,
+        1
+      ],
+      "position": null,
+      "droppedBytes": 0,
+      "pendingBytes": 0
+    }
+  ]
+}

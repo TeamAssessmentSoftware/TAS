@@ -1,0 +1,12 @@
+{
+  "$schema": "../../plugin.schema.json",
+  "id": "sample.tak-contacts",
+  "name": "TAK Contacts",
+  "version": "1.0.0",
+  "author": "Samples",
+  "description": "Lists everyone heard over TAK (server, nearby or radio) and sends a marker to them.",
+  "main": "main.js",
+  "icon": "groups",
+  "apiLevel": 1,
+  "permissions": ["cot"]
+}

@@ -1,0 +1,2339 @@
+{
+  "_generator": "scripts/vectors/cot.mjs, running app/src/link/cot.js, cot-build.js, framing.js and detection-style.js",
+  "now": 1789000000000,
+  "frames": [
+    {
+      "name": "an ATAK position report",
+      "bytes": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d225554462d3822207374616e64616c6f6e653d22796573223f3e3c6576656e742076657273696f6e3d22322e3022207569643d22414e44524f49442d376633612220747970653d22612d662d472d552d43222074696d653d22323032362d30392d31395431323a30303a30302e3132335a222073746172743d22323032362d30392d31395431323a30303a30302e3132335a22207374616c653d22323032362d30392d31395431323a30363a30302e3132335a2220686f773d226d2d67223e3c706f696e74206c61743d2234332e3734313022206c6f6e3d222d3131302e3830323422206861653d22323130302e35222063653d22392e3922206c653d22393939393939392e30222f3e3c64657461696c3e3c74616b76206465766963653d22534d2d543530352220706c6174666f726d3d224154414b2d43495622206f733d223330222076657273696f6e3d22352e342e30222f3e3c636f6e7461637420656e64706f696e743d222a3a2d313a73746370222063616c6c7369676e3d224841574b222f3e3c7569642044726f69643d224841574b222f3e3c5f5f67726f7570206e616d653d224379616e2220726f6c653d225465616d204c656164222f3e3c73746174757320626174746572793d223838222f3e3c747261636b20636f757273653d2239302e30222073706565643d22312e32222f3e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 549
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "ANDROID-7f3a",
+        "lat": 43.741,
+        "lon": -110.8024,
+        "hae": 2100.5,
+        "callsign": "HAWK",
+        "remarks": "",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "friend",
+        "takv_platform": "ATAK-CIV",
+        "course": 90,
+        "endpoint": "*:-1:stcp",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-f-G-U-C",
+        "cot_time": "2026-09-19T12:00:00Z",
+        "stale": "2026-09-19T12:06:00.123Z",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "an ATAK GeoChat to all rooms",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d2247656f436861742e414e44524f49442d376633612e416c6c204368617420526f6f6d732e6162633132332220747970653d22622d742d662220686f773d22682d672d692d672d6f222074696d653d22323032362d30392d31395431323a30313a30305a222073746172743d22323032362d30392d31395431323a30313a30305a22207374616c653d22323032362d30392d32305431323a30313a30305a223e3c706f696e74206c61743d22302e3022206c6f6e3d22302e3022206861653d22393939393939392e30222063653d22393939393939392e3022206c653d22393939393939392e30222f3e3c64657461696c3e3c5f5f6368617420706172656e743d22526f6f74436f6e7461637447726f7570222067726f75704f776e65723d2266616c7365222063686174726f6f6d3d22416c6c204368617420526f6f6d73222069643d22416c6c204368617420526f6f6d73222073656e64657243616c6c7369676e3d224841574b223e3c6368617467727020756964303d22414e44524f49442d376633612220756964313d22416c6c204368617420526f6f6d73222069643d22416c6c204368617420526f6f6d73222f3e3c2f5f5f636861743e3c6c696e6b207569643d22414e44524f49442d376633612220747970653d22612d662d472d552d43222072656c6174696f6e3d22702d70222f3e3c72656d61726b7320736f757263653d2242414f2e462e4154414b2e414e44524f49442d376633612220746f3d22416c6c204368617420526f6f6d73222074696d653d22323032362d30392d31395431323a30313a30305a223e4d6f76696e6720746f207468652072696467652c203230206d696e3c2f72656d61726b733e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 671
+      },
+      "event": {
+        "type": "cot_chat",
+        "uid": "GeoChat.ANDROID-7f3a.All Chat Rooms.abc123",
+        "from": "HAWK",
+        "room": "All Chat Rooms",
+        "chat_id": "All Chat Rooms",
+        "sender_uid": "ANDROID-7f3a",
+        "text": "Moving to the ridge, 20 min",
+        "ts": 1789000000000
+      },
+      "echo": false
+    },
+    {
+      "name": "a GeoChat to a team room, text trimmed",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d2247656f436861742e582e5465616d2e312220747970653d22622d742d662220686f773d22682d672d692d672d6f222074696d653d22323032362d30392d31395431323a30323a30305a222073746172743d22323032362d30392d31395431323a30323a30305a22207374616c653d22323032362d30392d31395431323a30343a30305a223e3c706f696e74206c61743d223022206c6f6e3d223022206861653d2230222063653d223022206c653d2230222f3e3c64657461696c3e3c5f5f636861742063686174726f6f6d3d22536561726368205465616d2032222073656e64657243616c6c7369676e3d224f776c222f3e3c72656d61726b733e2020636f7079207468617420203c2f72656d61726b733e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 317
+      },
+      "event": {
+        "type": "cot_chat",
+        "uid": "GeoChat.X.Team.1",
+        "from": "Owl",
+        "room": "Search Team 2",
+        "chat_id": "",
+        "sender_uid": "",
+        "text": "copy that",
+        "ts": 1789000000000
+      },
+      "echo": false
+    },
+    {
+      "name": "a GeoChat with no text",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d2247656f436861742e592220747970653d22622d742d662220686f773d22682d672d692d672d6f222074696d653d22323032362d30392d31395431323a30323a30305a222073746172743d22323032362d30392d31395431323a30323a30305a22207374616c653d22323032362d30392d31395431323a30343a30305a223e3c706f696e74206c61743d223022206c6f6e3d223022206861653d2230222063653d223022206c653d2230222f3e3c64657461696c3e3c5f5f636861742063686174726f6f6d3d22416c6c204368617420526f6f6d73222073656e64657243616c6c7369676e3d224f776c222f3e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 279
+      },
+      "event": null,
+      "echo": false
+    },
+    {
+      "name": "a detection scored in its remarks",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d22736f72642d303134372220747970653d22612d682d472220686f773d226d2d67222074696d653d22323032362d30392d31395431323a30333a30305a222073746172743d22323032362d30392d31395431323a30333a30305a22207374616c653d22323032362d30392d31395431323a31333a30305a223e3c706f696e74206c61743d2234332e3735303122206c6f6e3d222d3131302e3739303222206861653d2232323530222063653d22313522206c653d223230222f3e3c64657461696c3e3c636f6e746163742063616c6c7369676e3d22446574656374696f6e20313437222f3e3c636f6c6f7220617267623d222d3635353336222f3e3c72656d61726b733e506572736f6e3f20436f6e663a2038372520546865726d616c3a20302e393120417263466163653a20302e373731323c2f72656d61726b733e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 359
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "soRD-0147",
+        "lat": 43.7501,
+        "lon": -110.7902,
+        "hae": 2250,
+        "callsign": "Detection 147",
+        "remarks": "Person? Conf: 87% Thermal: 0.91 ArcFace: 0.7712",
+        "score": 0.87,
+        "thermal_score": 0.91,
+        "rgb_score": 0.7712,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": "-65536",
+        "affiliation": "hostile",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-h-G",
+        "cot_time": "2026-09-19T12:03:00Z",
+        "stale": "2026-09-19T12:13:00Z",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "a detection scored in a sord block",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d22536f52442d303134382220747970653d22622d6d2d702d732d6d2220686f773d226d2d67222074696d653d22323032362d30392d31395431323a30343a30305a222073746172743d22323032362d30392d31395431323a30343a30305a22207374616c653d22323032362d30392d31395431323a31343a30305a223e3c706f696e74206c61743d2234332e3735313122206c6f6e3d222d3131302e3739313222206861653d2232323630222063653d22313522206c653d223230222f3e3c64657461696c3e3c636f6e746163742063616c6c7369676e3d22446574656374696f6e20313438222f3e3c72656d61726b733e436f6e663a203530253c2f72656d61726b733e3c736f726420736368656d613d2231223e3c73636f726520747970653d22636f6d706f73697465222076616c75653d22302e3933222f3e3c73636f726520747970653d22746865726d616c222076616c75653d22302e38222f3e3c73636f726520747970653d2272656964222076616c75653d22302e37222f3e3c7468726573686f6c6473206175746f616c6572743d22302e3922207265766965773d22302e35222f3e3c736f757263652073656e736f723d226c6570746f6e333522206d6f64653d22746865726d616c2220616c7469747564655f61676c5f6d3d223630222f3e3c6d697373696f6e2069643d224d2d3722206f703d22736561726368222f3e3c746965722076616c75653d226175746f222f3e3c6d6564696120747970653d22696d6167652f6a706567222075726c3d2268747470733a2f2f6578616d706c652e636f6d2f642f3134382e6a7067222062797465733d223132333435222f3e3c2f736f72643e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 663
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "soRD-0148",
+        "lat": 43.7511,
+        "lon": -110.7912,
+        "hae": 2260,
+        "callsign": "Detection 148",
+        "remarks": "Conf: 50%",
+        "score": 0.93,
+        "thermal_score": 0.8,
+        "rgb_score": 0.7,
+        "thresholds": {
+          "autoalert": 0.9,
+          "review": 0.5
+        },
+        "tier": "auto",
+        "source": {
+          "sensor": "lepton35",
+          "mode": "thermal",
+          "altitudeAglM": 60
+        },
+        "mission": {
+          "id": "M-7",
+          "op": "search"
+        },
+        "media": {
+          "type": "image/jpeg",
+          "url": "https://example.com/d/148.jpg",
+          "bytes": 12345
+        },
+        "via": "sord",
+        "color": null,
+        "affiliation": "unknown",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": {
+          "schema": 1,
+          "scores": {
+            "thermal": 0.8,
+            "reid": 0.7,
+            "composite": 0.93
+          },
+          "thresholds": {
+            "autoalert": 0.9,
+            "review": 0.5
+          },
+          "source": {
+            "sensor": "lepton35",
+            "mode": "thermal",
+            "altitudeAglM": 60
+          },
+          "mission": {
+            "id": "M-7",
+            "op": "search"
+          },
+          "tier": "auto",
+          "media": {
+            "type": "image/jpeg",
+            "url": "https://example.com/d/148.jpg",
+            "bytes": 12345
+          }
+        },
+        "ts": 1789000000000,
+        "cot_type": "b-m-p-s-m",
+        "cot_time": "2026-09-19T12:04:00Z",
+        "stale": "2026-09-19T12:14:00Z",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "a newer sord block with no composite score",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d22736f52442e303134392220747970653d22612d752d472220686f773d226d2d67222074696d653d22323032362d30392d31395431323a30353a30305a222073746172743d22323032362d30392d31395431323a30353a30305a22207374616c653d22323032362d30392d31395431323a31353a30305a223e3c706f696e74206c61743d2234332e3722206c6f6e3d222d3131302e3722206861653d2230222063653d223022206c653d2230222f3e3c64657461696c3e3c72656d61726b733e7365656e206e65617220747261696c20302e34323c2f72656d61726b733e3c736f726420736368656d613d2232223e3c7468726573686f6c6473207265766965773d22302e33222f3e3c746965722076616c75653d22726576696577222f3e3c2f736f72643e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 336
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "soRD.0149",
+        "lat": 43.7,
+        "lon": -110.7,
+        "hae": 0,
+        "callsign": "soRD.0149",
+        "remarks": "seen near trail 0.42",
+        "score": 0.42,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": {
+          "autoalert": null,
+          "review": 0.3
+        },
+        "tier": "review",
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "unknown",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": {
+          "schema": 2,
+          "scores": {
+            "thermal": null,
+            "reid": null,
+            "composite": null
+          },
+          "thresholds": {
+            "autoalert": null,
+            "review": 0.3
+          },
+          "source": null,
+          "mission": null,
+          "tier": "review",
+          "media": null
+        },
+        "ts": 1789000000000,
+        "cot_type": "a-u-G",
+        "cot_time": "2026-09-19T12:05:00Z",
+        "stale": "2026-09-19T12:15:00Z",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "a neutral marker in the southern hemisphere",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d226d61726b65722d312220747970653d22612d6e2d472220686f773d22682d672d692d672d6f222074696d653d22323032362d30392d31395431323a30363a30305a222073746172743d22323032362d30392d31395431323a30363a30305a22207374616c653d22323032362d30392d31395431333a30363a30305a223e3c706f696e74206c61743d222d34352e3022206c6f6e3d223136392e323522206861653d22302e30222063653d22393939393939392e3022206c653d22393939393939392e30222f3e3c64657461696c3e3c636f6e746163742063616c6c7369676e3d22426173652063616d70222f3e3c72656d61726b733e54656e747320686572653c2f72656d61726b733e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 309
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "marker-1",
+        "lat": -45,
+        "lon": 169.25,
+        "hae": 0,
+        "callsign": "Base camp",
+        "remarks": "Tents here",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "neutral",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-n-G",
+        "cot_time": "2026-09-19T12:06:00Z",
+        "stale": "2026-09-19T13:06:00Z",
+        "how": "h-g-i-g-o"
+      },
+      "echo": false
+    },
+    {
+      "name": "an event with no fix",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d226e6f6669782220747970653d22612d662d472220686f773d226d2d67222074696d653d22323032362d30392d31395431323a30363a30305a222073746172743d22323032362d30392d31395431323a30363a30305a22207374616c653d22323032362d30392d31395431323a30373a30305a223e3c706f696e74206c61743d223022206c6f6e3d223022206861653d2230222063653d223022206c653d2230222f3e3c64657461696c2f3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 205
+      },
+      "event": null,
+      "echo": false
+    },
+    {
+      "name": "an event with no point",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d226e6f706f696e742220747970653d22612d662d472220686f773d226d2d67222074696d653d22323032362d30392d31395431323a30363a30305a222073746172743d22323032362d30392d31395431323a30363a30305a22207374616c653d22323032362d30392d31395431323a30373a30305a223e3c64657461696c2f3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 161
+      },
+      "event": null,
+      "echo": false
+    },
+    {
+      "name": "an event with no detail and a stale time that is not one",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d22626172652220747970653d22612d662d412220686f773d226d2d67222074696d653d22323032362d30392d31395431323a30363a30305a222073746172743d22323032362d30392d31395431323a30363a30305a22207374616c653d2267617262616765223e3c706f696e74206c61743d2234342e3522206c6f6e3d222d3131302e3522206861653d2233303030222063653d223122206c653d2231222f3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 193
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "bare",
+        "lat": 44.5,
+        "lon": -110.5,
+        "hae": 3000,
+        "callsign": "bare",
+        "remarks": "",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "friend",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": null,
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-f-A",
+        "cot_time": "2026-09-19T12:06:00Z",
+        "stale": "garbage",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "times and numbers that are not quite right",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d2262616474696d652220747970653d22612d662d472220686f773d226d2d67222074696d653d226e6f7420612074696d65222073746172743d2222207374616c653d22323032362d30392d31395431323a30373a30302b30323a3030223e3c706f696e74206c61743d2231302e3522206c6f6e3d2232302e323561626322206861653d2278222063653d223122206c653d2231222f3e3c64657461696c3e3c636f6e746163742f3e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 210
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "badtime",
+        "lat": 10.5,
+        "lon": 20.25,
+        "hae": 0,
+        "callsign": "badtime",
+        "remarks": "",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "friend",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-f-G",
+        "cot_time": "",
+        "stale": "2026-09-19T12:07:00+02:00",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "XML that does not parse",
+      "bytes": "3c6576656e742076657273696f6e3d22322e3022207569643d227822",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 28
+      },
+      "event": null,
+      "echo": false
+    },
+    {
+      "name": "an XML document that is not an event",
+      "bytes": "3c6e6f74653e3c706f696e74206c61743d223122206c6f6e3d2231222f3e3c2f6e6f74653e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 37
+      },
+      "event": null,
+      "echo": false
+    },
+    {
+      "name": "mesh v0: CoT XML behind the TAK header",
+      "bytes": "bf00bf3c6576656e742076657273696f6e3d22322e3022207569643d226d61726b65722d312220747970653d22612d6e2d472220686f773d22682d672d692d672d6f222074696d653d22323032362d30392d31395431323a30363a30305a222073746172743d22323032362d30392d31395431323a30363a30305a22207374616c653d22323032362d30392d31395431333a30363a30305a223e3c706f696e74206c61743d222d34352e3022206c6f6e3d223136392e323522206861653d22302e30222063653d22393939393939392e3022206c653d22393939393939392e30222f3e3c64657461696c3e3c636f6e746163742063616c6c7369676e3d22426173652063616d70222f3e3c72656d61726b733e54656e747320686572653c2f72656d61726b733e3c2f64657461696c3e3c2f6576656e743e",
+      "frame": {
+        "kind": "xml",
+        "version": 0,
+        "payloadLength": 309
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "marker-1",
+        "lat": -45,
+        "lon": 169.25,
+        "hae": 0,
+        "callsign": "Base camp",
+        "remarks": "Tents here",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "neutral",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-n-G",
+        "cot_time": "2026-09-19T12:06:00Z",
+        "stale": "2026-09-19T13:06:00Z",
+        "how": "h-g-i-g-o"
+      },
+      "echo": false
+    },
+    {
+      "name": "mesh v1: a protobuf position report",
+      "bytes": "bf01bf12ba010a09612d662d472d552d432a0a414e44524f49442d393930fbc4d6c5883438fbc4d6c5883440bbc1ecc588344a036d2d6751b459f5b9dade45405936ab3e575bb35bc06100000000806aa04069000000000000144071000000e0cf1263417a5a0a313c74616b7620706c6174666f726d3d224154414b2d434956222f3e3c73746174757320626174746572793d223730222f3e12100a092a3a2d313a7374637012034f574c1a130a044379616e120b5465616d204d656d626572",
+      "frame": {
+        "kind": "protobuf",
+        "version": 1,
+        "payloadLength": 189
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "ANDROID-99",
+        "lat": 43.74105,
+        "lon": -110.80245,
+        "hae": 2101.25,
+        "callsign": "OWL",
+        "remarks": "",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "friend",
+        "takv_platform": "ATAK-CIV",
+        "course": null,
+        "endpoint": "*:-1:stcp",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-f-G-U-C",
+        "cot_time": "2026-09-10T00:26:40Z",
+        "stale": "2026-09-10T00:32:40Z",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "stream: a protobuf position report",
+      "bytes": "bfbd0112ba010a09612d662d472d552d432a0a414e44524f49442d393930fbc4d6c5883438fbc4d6c5883440bbc1ecc588344a036d2d6751b459f5b9dade45405936ab3e575bb35bc06100000000806aa04069000000000000144071000000e0cf1263417a5a0a313c74616b7620706c6174666f726d3d224154414b2d434956222f3e3c73746174757320626174746572793d223730222f3e12100a092a3a2d313a7374637012034f574c1a130a044379616e120b5465616d204d656d626572",
+      "frame": {
+        "kind": "protobuf",
+        "version": 1,
+        "payloadLength": 189
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "ANDROID-99",
+        "lat": 43.74105,
+        "lon": -110.80245,
+        "hae": 2101.25,
+        "callsign": "OWL",
+        "remarks": "",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "friend",
+        "takv_platform": "ATAK-CIV",
+        "course": null,
+        "endpoint": "*:-1:stcp",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-f-G-U-C",
+        "cot_time": "2026-09-10T00:26:40Z",
+        "stale": "2026-09-10T00:32:40Z",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "stream: a protobuf detection",
+      "bytes": "bfb60112b3010a05612d682d472a09534f52442d3031353030a0d1dcc5883438a0d1dcc5883440e0a081c688344a036d2d6751e17a14ae47e145405952b81e85ebb15bc0610000000000f8a1406900000000000024407100000000000024407a580a563c636f6e746163742063616c6c7369676e3d22446574656374696f6e20313530222f3e3c636f6c6f7220617267623d222d323536222f3e3c72656d61726b733e417263466163653a20312e303c2f72656d61726b733e",
+      "frame": {
+        "kind": "protobuf",
+        "version": 1,
+        "payloadLength": 182
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "soRD-0150",
+        "lat": 43.76,
+        "lon": -110.78,
+        "hae": 2300,
+        "callsign": "Detection 150",
+        "remarks": "ArcFace: 1.0",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": 1,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": "-256",
+        "affiliation": "hostile",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": {
+          "points": [],
+          "stroke": null,
+          "fill": null,
+          "weight": null,
+          "radius": null,
+          "archived": false,
+          "deleteTarget": ""
+        },
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-h-G",
+        "cot_time": "2026-09-10T00:28:20Z",
+        "stale": "2026-09-10T00:38:20Z",
+        "how": "m-g"
+      },
+      "echo": false
+    },
+    {
+      "name": "stream: a protobuf GeoChat",
+      "bytes": "bfe60112e3010a05622d742d662a2347656f436861742e414e44524f49442d39392e416c6c204368617420526f6f6d732e3130c0dee2c5883438c0dee2c5883440c096fcee88344a09682d672d692d672d6f5100000000000000005900000000000000006100000000000000006900000000000000007100000000000000007a680a543c5f5f636861742063686174726f6f6d3d22416c6c204368617420526f6f6d73222073656e64657243616c6c7369676e3d224f574c222f3e3c72656d61726b733e4f6e206d79207761793c2f72656d61726b733e12100a092a3a2d313a7374637012034f574c",
+      "frame": {
+        "kind": "protobuf",
+        "version": 1,
+        "payloadLength": 230
+      },
+      "event": {
+        "type": "cot_chat",
+        "uid": "GeoChat.ANDROID-99.All Chat Rooms.1",
+        "from": "OWL",
+        "room": "All Chat Rooms",
+        "chat_id": "",
+        "sender_uid": "",
+        "text": "On my way",
+        "ts": 1789000000000
+      },
+      "echo": false
+    },
+    {
+      "name": "stream: a protobuf event with no detail",
+      "bytes": "bf2212200a05612d662d472a05706c61696e510000000000002940590000000000204140",
+      "frame": {
+        "kind": "protobuf",
+        "version": 1,
+        "payloadLength": 34
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "plain",
+        "lat": 12.5,
+        "lon": 34.25,
+        "hae": 0,
+        "callsign": "plain",
+        "remarks": "",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "friend",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": null,
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-f-G",
+        "cot_time": "",
+        "stale": "",
+        "how": ""
+      },
+      "echo": false
+    },
+    {
+      "name": "stream: repeated fields, the last one wins",
+      "bytes": "bf3312310a05612d662d472a0566697273742a067365636f6e6451000000000000f83f590000000000000440510000000000000c40",
+      "frame": {
+        "kind": "protobuf",
+        "version": 1,
+        "payloadLength": 51
+      },
+      "event": {
+        "type": "cot_detection",
+        "uid": "second",
+        "lat": 3.5,
+        "lon": 2.5,
+        "hae": 0,
+        "callsign": "second",
+        "remarks": "",
+        "score": 1,
+        "thermal_score": null,
+        "rgb_score": null,
+        "thresholds": null,
+        "tier": null,
+        "source": null,
+        "mission": null,
+        "media": null,
+        "via": "remarks",
+        "color": null,
+        "affiliation": "friend",
+        "takv_platform": "",
+        "course": null,
+        "endpoint": "",
+        "shape": null,
+        "sord": null,
+        "ts": 1789000000000,
+        "cot_type": "a-f-G",
+        "cot_time": "",
+        "stale": "",
+        "how": ""
+      },
+      "echo": false
+    },
+    {
+      "name": "stream: a control message",
+      "bytes": "bf120a10080110011a0a414e44524f49442d3939",
+      "frame": {
+        "kind": "protobuf",
+        "version": 1,
+        "payloadLength": 18
+      },
+      "event": {
+        "type": "cot_control",
+        "minProtoVersion": 1,
+        "maxProtoVersion": 1,
+        "contactUid": "ANDROID-99",
+        "ts": 1789000000000
+      },
+      "echo": false
+    },
+    {
+      "name": "stream: truncated",
+      "bytes": "bfbd0112ba010a09612d662d472d552d432a0a41",
+      "frame": {
+        "kind": "unknown",
+        "version": -1,
+        "payloadLength": 0
+      },
+      "event": null,
+      "echo": false
+    },
+    {
+      "name": "nothing",
+      "bytes": "",
+      "frame": {
+        "kind": "unknown",
+        "version": -1,
+        "payloadLength": 0
+      },
+      "event": null,
+      "echo": false
+    },
+    {
+      "name": "one header byte",
+      "bytes": "bf",
+      "frame": {
+        "kind": "unknown",
+        "version": -1,
+        "payloadLength": 0
+      },
+      "event": null,
+      "echo": false
+    },
+    {
+      "name": "not a frame",
+      "bytes": "000102",
+      "frame": {
+        "kind": "unknown",
+        "version": -1,
+        "payloadLength": 0
+      },
+      "event": null,
+      "echo": false
+    }
+  ],
+  "built": [
+    {
+      "kind": "pli",
+      "args": {
+        "uid": "SA.abc123",
+        "callsign": "Scout",
+        "lat": 43.741,
+        "lon": -110.8024
+      },
+      "xml": "<event version=\"2.0\" uid=\"SA.abc123\" type=\"a-f-G-U-C-I\" how=\"m-g\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:27:40Z\"><point lat=\"43.7410000\" lon=\"-110.8024000\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"Scout\"/><__group name=\"Cyan\" role=\"Team Member\"/><precisionlocation altsrc=\"GPS\" geopointsrc=\"GPS\"/><remarks/></detail></event>"
+    },
+    {
+      "kind": "pli",
+      "args": {
+        "uid": "SA.x<&>\"'",
+        "callsign": "A & B <c>",
+        "lat": -5e-8,
+        "lon": 179.99999995,
+        "hae": 2100.25,
+        "role": "Team Lead",
+        "team": "Red",
+        "staleSeconds": 120
+      },
+      "xml": "<event version=\"2.0\" uid=\"SA.x&lt;&amp;&gt;&quot;&apos;\" type=\"a-f-G-U-C-I\" how=\"m-g\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:28:40Z\"><point lat=\"-0.0000000\" lon=\"179.9999999\" hae=\"2100.3\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"A &amp; B &lt;c&gt;\"/><__group name=\"Red\" role=\"Team Lead\"/><precisionlocation altsrc=\"GPS\" geopointsrc=\"GPS\"/><remarks/></detail></event>"
+    },
+    {
+      "kind": "pli",
+      "args": {
+        "uid": "SA.none",
+        "callsign": "",
+        "lat": 1.23456785,
+        "lon": -1.23456785
+      },
+      "xml": "<event version=\"2.0\" uid=\"SA.none\" type=\"a-f-G-U-C-I\" how=\"m-g\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:27:40Z\"><point lat=\"1.2345678\" lon=\"-1.2345678\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"UNIT\"/><__group name=\"Cyan\" role=\"Team Member\"/><precisionlocation altsrc=\"GPS\" geopointsrc=\"GPS\"/><remarks/></detail></event>"
+    },
+    {
+      "kind": "pli",
+      "args": {
+        "uid": "SA.d1a2b3c4",
+        "callsign": "Base",
+        "lat": 44.5,
+        "lon": -110.6,
+        "staleSeconds": 120,
+        "endpoint": "10.0.0.14:4242:tcp",
+        "takv": {
+          "device": "Desktop",
+          "platform": "DESKTOP",
+          "os": "Windows 10",
+          "version": "1.0.5"
+        },
+        "course": 271.25
+      },
+      "xml": "<event version=\"2.0\" uid=\"SA.d1a2b3c4\" type=\"a-f-G-U-C-I\" how=\"m-g\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:28:40Z\"><point lat=\"44.5000000\" lon=\"-110.6000000\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"Base\" endpoint=\"10.0.0.14:4242:tcp\"/><uid Droid=\"Base\"/><__group name=\"Cyan\" role=\"Team Member\"/><takv device=\"Desktop\" platform=\"DESKTOP\" os=\"Windows 10\" version=\"1.0.5\"/><track course=\"271.3\" speed=\"0.00\"/><precisionlocation altsrc=\"GPS\" geopointsrc=\"GPS\"/><remarks/></detail></event>"
+    },
+    {
+      "kind": "pli",
+      "args": {
+        "uid": "SA.full",
+        "callsign": "A & B",
+        "lat": 1,
+        "lon": 2,
+        "endpoint": "192.168.1.2:4249:tcp",
+        "takv": {
+          "device": "Samsung <SM-X133>",
+          "platform": "MOBILE",
+          "os": "Android 16",
+          "version": "0.1.14"
+        },
+        "battery": 87,
+        "course": 90,
+        "speed": 1.5
+      },
+      "xml": "<event version=\"2.0\" uid=\"SA.full\" type=\"a-f-G-U-C-I\" how=\"m-g\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:27:40Z\"><point lat=\"1.0000000\" lon=\"2.0000000\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"A &amp; B\" endpoint=\"192.168.1.2:4249:tcp\"/><uid Droid=\"A &amp; B\"/><__group name=\"Cyan\" role=\"Team Member\"/><status battery=\"87\"/><takv device=\"Samsung &lt;SM-X133&gt;\" platform=\"MOBILE\" os=\"Android 16\" version=\"0.1.14\"/><track course=\"90.0\" speed=\"1.50\"/><precisionlocation altsrc=\"GPS\" geopointsrc=\"GPS\"/><remarks/></detail></event>"
+    },
+    {
+      "kind": "pli",
+      "args": {
+        "uid": "SA.speed",
+        "callsign": "Walker",
+        "lat": 3,
+        "lon": 4,
+        "speed": 2.345
+      },
+      "xml": "<event version=\"2.0\" uid=\"SA.speed\" type=\"a-f-G-U-C-I\" how=\"m-g\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:27:40Z\"><point lat=\"3.0000000\" lon=\"4.0000000\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"Walker\"/><__group name=\"Cyan\" role=\"Team Member\"/><track course=\"0.0\" speed=\"2.35\"/><precisionlocation altsrc=\"GPS\" geopointsrc=\"GPS\"/><remarks/></detail></event>"
+    },
+    {
+      "kind": "marker",
+      "args": {
+        "uid": "SA.m1",
+        "callsign": "Clue: glove",
+        "lat": 43.75,
+        "lon": -110.79
+      },
+      "xml": "<event version=\"2.0\" uid=\"SA.m1\" type=\"a-f-G\" how=\"h-g-i-g-o\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T01:26:40Z\"><point lat=\"43.7500000\" lon=\"-110.7900000\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"Clue: glove\"/></detail></event>"
+    },
+    {
+      "kind": "marker",
+      "args": {
+        "uid": "SA.m2",
+        "callsign": "",
+        "lat": 43.75,
+        "lon": -110.79,
+        "cotType": "a-u-G",
+        "remarks": "Found near <creek> & trail",
+        "staleSeconds": 60
+      },
+      "xml": "<event version=\"2.0\" uid=\"SA.m2\" type=\"a-u-G\" how=\"h-g-i-g-o\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:27:40Z\"><point lat=\"43.7500000\" lon=\"-110.7900000\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"Marker\"/><remarks>Found near &lt;creek&gt; &amp; trail</remarks></detail></event>"
+    },
+    {
+      "kind": "chat",
+      "args": {
+        "senderUid": "SA.abc123",
+        "callsign": "Scout",
+        "text": "Heading back to base",
+        "mid": "c3ba7f93-b510-4ecb-a347-a17e04f4d5bd"
+      },
+      "xml": "<event version=\"2.0\" uid=\"GeoChat.SA.abc123.All Chat Rooms.c3ba7f93-b510-4ecb-a347-a17e04f4d5bd\" type=\"b-t-f\" how=\"h-g-i-g-o\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:28:40Z\"><point lat=\"0.0\" lon=\"0.0\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><__chat parent=\"RootContactGroup\" groupOwner=\"false\" messageId=\"c3ba7f93-b510-4ecb-a347-a17e04f4d5bd\" chatroom=\"All Chat Rooms\" id=\"All Chat Rooms\" senderCallsign=\"Scout\"><chatgrp uid0=\"SA.abc123\" uid1=\"All Chat Rooms\" id=\"All Chat Rooms\"/></__chat><link uid=\"SA.abc123\" type=\"a-f-G-U-C-I\" relation=\"p-p\"/><remarks source=\"BAO.F.SA.SA.abc123\" to=\"All Chat Rooms\" time=\"2026-09-10T00:26:40Z\">Heading back to base</remarks><__serverdestination destinations=\"\"/><contact callsign=\"Scout\"/></detail></event>"
+    },
+    {
+      "kind": "chat",
+      "args": {
+        "senderUid": "SA.abc123",
+        "callsign": "",
+        "text": "x < y & \"quoted\"",
+        "room": "Search Team 2",
+        "staleSeconds": 30,
+        "mid": "1507a5d6-8d0f-4843-a356-6ee7c529e8e1"
+      },
+      "xml": "<event version=\"2.0\" uid=\"GeoChat.SA.abc123.Search Team 2.1507a5d6-8d0f-4843-a356-6ee7c529e8e1\" type=\"b-t-f\" how=\"h-g-i-g-o\" time=\"2026-09-10T00:26:40Z\" start=\"2026-09-10T00:26:40Z\" stale=\"2026-09-10T00:27:10Z\"><point lat=\"0.0\" lon=\"0.0\" hae=\"0.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><__chat parent=\"RootContactGroup\" groupOwner=\"false\" messageId=\"1507a5d6-8d0f-4843-a356-6ee7c529e8e1\" chatroom=\"Search Team 2\" id=\"Search Team 2\" senderCallsign=\"UNIT\"><chatgrp uid0=\"SA.abc123\" uid1=\"Search Team 2\" id=\"Search Team 2\"/></__chat><link uid=\"SA.abc123\" type=\"a-f-G-U-C-I\" relation=\"p-p\"/><remarks source=\"BAO.F.SA.SA.abc123\" to=\"Search Team 2\" time=\"2026-09-10T00:26:40Z\">x &lt; y &amp; &quot;quoted&quot;</remarks><__serverdestination destinations=\"\"/><contact callsign=\"UNIT\"/></detail></event>"
+    }
+  ],
+  "echoes": [
+    {
+      "text": "<event uid=\"SA.abc\"/>",
+      "echo": true
+    },
+    {
+      "text": "<event uid=\"ANDROID-1\"><remarks source=\"BAO.F.SA.abc\"/></event>",
+      "echo": true
+    },
+    {
+      "text": "<event uid=\"ANDROID-1\"/>",
+      "echo": false
+    },
+    {
+      "text": "uid=\"SA.abc\" but no event tag",
+      "echo": false
+    },
+    {
+      "text": "",
+      "echo": false
+    }
+  ],
+  "styles": [
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 1,
+      "thresholds": null,
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 1,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 1,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 1,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.9,
+      "thresholds": null,
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.9,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.9,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.9,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.85,
+      "thresholds": null,
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.85,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.85,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.85,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.849,
+      "thresholds": null,
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.849,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.849,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.849,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.6,
+      "thresholds": null,
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.6,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.6,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.6,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.59,
+      "thresholds": null,
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.59,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.59,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0.59,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0,
+      "thresholds": null,
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-f-G-U-C",
+      "score": 0,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#3b82f6",
+        "stroke": "#1d4ed8",
+        "tier": "track"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 1,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 1,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 1,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 1,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.9,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.9,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.9,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.9,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.85,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.85,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.85,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.85,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.849,
+      "thresholds": null,
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.849,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.849,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.849,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.6,
+      "thresholds": null,
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.6,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.6,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.6,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.59,
+      "thresholds": null,
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.59,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.59,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0.59,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0,
+      "thresholds": null,
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "a-h-G",
+      "score": 0,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 1,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 1,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 1,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 1,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.9,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.9,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.9,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.9,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.85,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.85,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.85,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.85,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.849,
+      "thresholds": null,
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.849,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.849,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.849,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.6,
+      "thresholds": null,
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.6,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.6,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.6,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.59,
+      "thresholds": null,
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.59,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.59,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0.59,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0,
+      "thresholds": null,
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "b-m-p-s-m",
+      "score": 0,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 1,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 1,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 1,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 1,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.9,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.9,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.9,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.9,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.85,
+      "thresholds": null,
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.85,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.85,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.85,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#ef4444",
+        "stroke": "#991b1b",
+        "tier": "auto"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.849,
+      "thresholds": null,
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.849,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.849,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.849,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.6,
+      "thresholds": null,
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.6,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.6,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.6,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.59,
+      "thresholds": null,
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.59,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.59,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#f59e0b",
+        "stroke": "#92400e",
+        "tier": "review"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0.59,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0,
+      "thresholds": null,
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0,
+      "thresholds": {
+        "autoalert": 0.95,
+        "review": 0.2
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0,
+      "thresholds": {
+        "review": 0.5
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    },
+    {
+      "cotType": "",
+      "score": 0,
+      "thresholds": {
+        "autoalert": null,
+        "review": "x"
+      },
+      "style": {
+        "fill": "#64748b",
+        "stroke": "#334155",
+        "tier": "low"
+      }
+    }
+  ]
+}

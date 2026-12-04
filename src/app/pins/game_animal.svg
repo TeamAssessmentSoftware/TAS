@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="88" viewBox="0 0 72 88" role="img" aria-label="Game marker, high visibility">
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="none" stroke="#0A0A0A" stroke-width="8.0" stroke-linejoin="round"/>
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linejoin="round"/>
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="#0A0A0A"/>
+  <g><circle cx="36" cy="35" r="16" stroke="white" stroke-width="4.37" fill="none"/><circle cx="36" cy="35" r="7" stroke="white" stroke-width="3.91" fill="none"/><circle cx="36" cy="35" r="2.5" fill="white"/></g>
+</svg>

@@ -1,0 +1,87 @@
+{
+  "_generator": "scripts/extract-vectors.mjs",
+  "_source": "app/src/coords.js",
+  "_note": "The carry cases matter more than the ordinary ones. Rounding the last component in isolation produces a malformed angle like 45 deg 59 min 60.0 sec.",
+  "cases": [
+    {
+      "name": "Munich",
+      "lat": 48.1173,
+      "lng": 11.5167,
+      "dms": "48°7'2.3\" N 11°31'0.1\" E",
+      "ddm": "48° 7.038' N 11° 31.002' E",
+      "dd": "48.11730°, 11.51670°"
+    },
+    {
+      "name": "southern and western",
+      "lat": -33.8568,
+      "lng": -151.2153,
+      "dms": "33°51'24.5\" S 151°12'55.1\" W",
+      "ddm": "33° 51.408' S 151° 12.918' W",
+      "dd": "-33.85680°, -151.21530°"
+    },
+    {
+      "name": "carry: seconds round to 60",
+      "lat": 45.999999,
+      "lng": 10.999999,
+      "dms": "46°0'0.0\" N 11°0'0.0\" E",
+      "ddm": "46° 0.000' N 11° 0.000' E",
+      "dd": "46.00000°, 11.00000°"
+    },
+    {
+      "name": "carry: minutes round to 60",
+      "lat": 45.99999,
+      "lng": 10.99999,
+      "dms": "46°0'0.0\" N 11°0'0.0\" E",
+      "ddm": "45° 59.999' N 10° 59.999' E",
+      "dd": "45.99999°, 10.99999°"
+    },
+    {
+      "name": "exact degree",
+      "lat": 45,
+      "lng": 10,
+      "dms": "45°0'0.0\" N 10°0'0.0\" E",
+      "ddm": "45° 0.000' N 10° 0.000' E",
+      "dd": "45.00000°, 10.00000°"
+    },
+    {
+      "name": "exact half degree",
+      "lat": 45.5,
+      "lng": 10.5,
+      "dms": "45°30'0.0\" N 10°30'0.0\" E",
+      "ddm": "45° 30.000' N 10° 30.000' E",
+      "dd": "45.50000°, 10.50000°"
+    },
+    {
+      "name": "equator and prime meridian",
+      "lat": 0,
+      "lng": 0,
+      "dms": "0°0'0.0\" N 0°0'0.0\" E",
+      "ddm": "0° 0.000' N 0° 0.000' E",
+      "dd": "0.00000°, 0.00000°"
+    },
+    {
+      "name": "just south of the equator",
+      "lat": -0.00001,
+      "lng": -0.00001,
+      "dms": "0°0'0.0\" S 0°0'0.0\" W",
+      "ddm": "0° 0.001' S 0° 0.001' W",
+      "dd": "-0.00001°, -0.00001°"
+    },
+    {
+      "name": "high north",
+      "lat": 78.2232,
+      "lng": 15.6469,
+      "dms": "78°13'23.5\" N 15°38'48.8\" E",
+      "ddm": "78° 13.392' N 15° 38.814' E",
+      "dd": "78.22320°, 15.64690°"
+    },
+    {
+      "name": "antimeridian east",
+      "lat": 45,
+      "lng": 179.999999,
+      "dms": "45°0'0.0\" N 180°0'0.0\" E",
+      "ddm": "45° 0.000' N 180° 0.000' E",
+      "dd": "45.00000°, 180.00000°"
+    }
+  ]
+}

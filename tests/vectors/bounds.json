@@ -1,0 +1,359 @@
+{
+  "_generator": "scripts/extract-vectors.mjs",
+  "_source": "app/src/geo-utils.js:latLngBounds",
+  "_note": "latLngBounds imported and RUN, not transcribed. A non-finite component is zeroed per-component by latLng and an empty set collapses to (0,0,0,0); there is no antimeridian handling. Non-finite input components travel as strings. Desktop-only.",
+  "cases": [
+    {
+      "name": "two points, northern hemisphere",
+      "points": [
+        {
+          "lat": 45.5,
+          "lng": -122.5
+        },
+        {
+          "lat": 47.6,
+          "lng": -122.3
+        }
+      ],
+      "south": 45.5,
+      "north": 47.6,
+      "west": -122.5,
+      "east": -122.3,
+      "centerLat": 46.55,
+      "centerLng": -122.4,
+      "contains": [
+        {
+          "lat": 46,
+          "lng": -122.4,
+          "inside": true
+        },
+        {
+          "lat": 45.5,
+          "lng": -122.5,
+          "inside": true
+        },
+        {
+          "lat": 44,
+          "lng": -122.4,
+          "inside": false
+        },
+        {
+          "lat": 46,
+          "lng": -130,
+          "inside": false
+        }
+      ],
+      "pad": {
+        "ratio": 0.1,
+        "south": 45.29,
+        "north": 47.81,
+        "west": -122.52,
+        "east": -122.28
+      }
+    },
+    {
+      "name": "straddling the equator and prime meridian",
+      "points": [
+        {
+          "lat": -1,
+          "lng": -1
+        },
+        {
+          "lat": 1,
+          "lng": 1
+        },
+        {
+          "lat": 0.5,
+          "lng": -0.5
+        }
+      ],
+      "south": -1,
+      "north": 1,
+      "west": -1,
+      "east": 1,
+      "centerLat": 0,
+      "centerLng": 0,
+      "contains": [
+        {
+          "lat": 0,
+          "lng": 0,
+          "inside": true
+        },
+        {
+          "lat": 1,
+          "lng": 1,
+          "inside": true
+        },
+        {
+          "lat": -1,
+          "lng": -1,
+          "inside": true
+        },
+        {
+          "lat": 1.0001,
+          "lng": 0,
+          "inside": false
+        }
+      ],
+      "pad": {
+        "ratio": 0.25,
+        "south": -1.5,
+        "north": 1.5,
+        "west": -1.5,
+        "east": 1.5
+      }
+    },
+    {
+      "name": "a single point is a degenerate box",
+      "points": [
+        {
+          "lat": 38.889806,
+          "lng": -77.035249
+        }
+      ],
+      "south": 38.889806,
+      "north": 38.889806,
+      "west": -77.035249,
+      "east": -77.035249,
+      "centerLat": 38.889806,
+      "centerLng": -77.035249,
+      "contains": [
+        {
+          "lat": 38.889806,
+          "lng": -77.035249,
+          "inside": true
+        },
+        {
+          "lat": 38.9,
+          "lng": -77,
+          "inside": false
+        }
+      ],
+      "pad": {
+        "ratio": 0.5,
+        "south": 38.889806,
+        "north": 38.889806,
+        "west": -77.035249,
+        "east": -77.035249
+      }
+    },
+    {
+      "name": "a non-finite component is zeroed per-component, not dropped",
+      "points": [
+        {
+          "lat": 45.5,
+          "lng": -122.5
+        },
+        {
+          "lat": "NaN",
+          "lng": 10
+        },
+        {
+          "lat": 47.6,
+          "lng": -122.3
+        },
+        {
+          "lat": 50,
+          "lng": "Infinity"
+        }
+      ],
+      "south": 0,
+      "north": 50,
+      "west": -122.5,
+      "east": 10,
+      "centerLat": 25,
+      "centerLng": -56.25,
+      "contains": [
+        {
+          "lat": 46,
+          "lng": -122.4,
+          "inside": true
+        },
+        {
+          "lat": 0,
+          "lng": 0,
+          "inside": true
+        },
+        {
+          "lat": 25,
+          "lng": -60,
+          "inside": true
+        }
+      ],
+      "pad": {
+        "ratio": 0.2,
+        "south": -10,
+        "north": 60,
+        "west": -149,
+        "east": 36.5
+      }
+    },
+    {
+      "name": "an all-non-finite set is a real box at the origin",
+      "points": [
+        {
+          "lat": "NaN",
+          "lng": 0
+        },
+        {
+          "lat": 0,
+          "lng": "Infinity"
+        },
+        {
+          "lat": "-Infinity",
+          "lng": "-Infinity"
+        }
+      ],
+      "south": 0,
+      "north": 0,
+      "west": 0,
+      "east": 0,
+      "centerLat": 0,
+      "centerLng": 0,
+      "contains": [
+        {
+          "lat": 0,
+          "lng": 0,
+          "inside": true
+        },
+        {
+          "lat": 1,
+          "lng": 1,
+          "inside": false
+        },
+        {
+          "lat": -0.0001,
+          "lng": 0,
+          "inside": false
+        }
+      ],
+      "pad": {
+        "ratio": 0.1,
+        "south": 0,
+        "north": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    {
+      "name": "an empty set collapses to the origin box",
+      "points": [],
+      "south": 0,
+      "north": 0,
+      "west": 0,
+      "east": 0,
+      "centerLat": 0,
+      "centerLng": 0,
+      "contains": [
+        {
+          "lat": 0,
+          "lng": 0,
+          "inside": true
+        },
+        {
+          "lat": 0.5,
+          "lng": 0.5,
+          "inside": false
+        }
+      ],
+      "pad": {
+        "ratio": 0.3,
+        "south": 0,
+        "north": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    {
+      "name": "straddling the antimeridian is a wide box, not a seam",
+      "points": [
+        {
+          "lat": 10,
+          "lng": 179.9
+        },
+        {
+          "lat": -10,
+          "lng": -179.9
+        }
+      ],
+      "south": -10,
+      "north": 10,
+      "west": -179.9,
+      "east": 179.9,
+      "centerLat": 0,
+      "centerLng": 0,
+      "contains": [
+        {
+          "lat": 0,
+          "lng": 0,
+          "inside": true
+        },
+        {
+          "lat": 0,
+          "lng": 179.95,
+          "inside": false
+        },
+        {
+          "lat": 0,
+          "lng": 180,
+          "inside": false
+        },
+        {
+          "lat": 0,
+          "lng": -180,
+          "inside": false
+        }
+      ],
+      "pad": {
+        "ratio": 0.1,
+        "south": -12,
+        "north": 12,
+        "west": -215.88,
+        "east": 215.88
+      }
+    },
+    {
+      "name": "southern hemisphere, negative padding shrinks it",
+      "points": [
+        {
+          "lat": -33.8568,
+          "lng": 151.2153
+        },
+        {
+          "lat": -37.8136,
+          "lng": 144.9631
+        }
+      ],
+      "south": -37.8136,
+      "north": -33.8568,
+      "west": 144.9631,
+      "east": 151.2153,
+      "centerLat": -35.8352,
+      "centerLng": 148.0892,
+      "contains": [
+        {
+          "lat": -35,
+          "lng": 148,
+          "inside": true
+        },
+        {
+          "lat": -33.8568,
+          "lng": 151.2153,
+          "inside": true
+        },
+        {
+          "lat": -40,
+          "lng": 148,
+          "inside": false
+        }
+      ],
+      "pad": {
+        "ratio": -0.1,
+        "south": -37.41792,
+        "north": -34.25248,
+        "west": 145.58832,
+        "east": 150.59008
+      }
+    }
+  ]
+}

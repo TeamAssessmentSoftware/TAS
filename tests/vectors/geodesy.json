@@ -1,0 +1,56 @@
+{
+  "_generator": "scripts/extract-vectors.mjs",
+  "_source": "app/src/geo-utils.js",
+  "_note": "Earth radius 6371000 m. Matching this exactly is what keeps the clients in agreement.",
+  "earthRadiusM": 6371000,
+  "distances": [
+    {
+      "name": "Portland to Seattle",
+      "aLat": 45.5,
+      "aLng": -122.5,
+      "bLat": 47.6,
+      "bLng": -122.3,
+      "expectedMeters": 234009.43159304457
+    },
+    {
+      "name": "London to Paris",
+      "aLat": 51.5074,
+      "aLng": -0.1278,
+      "bLat": 48.8566,
+      "bLng": 2.3522,
+      "expectedMeters": 343556.0603410416
+    },
+    {
+      "name": "across the antimeridian",
+      "aLat": 45,
+      "aLng": 179.9,
+      "bLat": 45,
+      "bLng": -179.9,
+      "expectedMeters": 15725.33334093657
+    },
+    {
+      "name": "across the equator",
+      "aLat": 1,
+      "aLng": 0,
+      "bLat": -1,
+      "bLng": 0,
+      "expectedMeters": 222389.85328911748
+    },
+    {
+      "name": "identical points",
+      "aLat": 45.5,
+      "aLng": -122.5,
+      "bLat": 45.5,
+      "bLng": -122.5,
+      "expectedMeters": 0
+    },
+    {
+      "name": "antipodal-ish",
+      "aLat": 0,
+      "aLng": 0,
+      "bLat": 0,
+      "bLng": 179.9,
+      "expectedMeters": 20003967.303356037
+    }
+  ]
+}

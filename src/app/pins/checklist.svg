@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="88" viewBox="0 0 72 88" role="img" aria-label="Checklist marker, high visibility">
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="none" stroke="#0A0A0A" stroke-width="8.0" stroke-linejoin="round"/>
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linejoin="round"/>
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="#0A0A0A"/>
+  <g><path d="M25 22 H48 V51 H25 Z" stroke="white" stroke-width="3.91" stroke-linejoin="round" fill="none"/><path d="M30 32 L33 35 L39 29" stroke="white" stroke-width="3.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="40" y1="36" x2="45" y2="36" stroke="white" stroke-width="3.22" stroke-linecap="round"/><path d="M30 44 L33 47 L39 41" stroke="white" stroke-width="3.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+</svg>

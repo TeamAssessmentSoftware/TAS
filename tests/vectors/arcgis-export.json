@@ -1,0 +1,54 @@
+{
+  "_source": "app/src/layer-meta.js — arcgisExportTileUrl; engine cases from the vendored MapLibre test/storage/resource.test.cpp",
+  "webMercatorHalf": 20037508.342789244,
+  "cases": [
+    {
+      "service": "https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer",
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "layers": "show:1,2,3",
+      "url": "https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/export?bbox=-20037508.342789244%2C0%2C0%2C20037508.342789244&bboxSR=3857&imageSR=3857&size=256%2C256&dpi=96&format=png32&transparent=true&f=image&layers=show%3A1%2C2%2C3"
+    },
+    {
+      "service": "https://hydro.nationalmap.gov/arcgis/rest/services/wbd/MapServer",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "layers": null,
+      "url": "https://hydro.nationalmap.gov/arcgis/rest/services/wbd/MapServer/export?bbox=-20037508.342789244%2C-20037508.342789244%2C20037508.342789244%2C20037508.342789244&bboxSR=3857&imageSR=3857&size=256%2C256&dpi=96&format=png32&transparent=true&f=image"
+    },
+    {
+      "service": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/",
+      "x": 655,
+      "y": 1421,
+      "z": 12,
+      "layers": null,
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/export?bbox=-13629027.891360067%2C6124746.202434603%2C-13619243.951739565%2C6134530.142055105&bboxSR=3857&imageSR=3857&size=256%2C256&dpi=96&format=png32&transparent=true&f=image"
+    },
+    {
+      "service": "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer",
+      "x": 5241,
+      "y": 11377,
+      "z": 15,
+      "layers": "show:0",
+      "url": "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/export?bbox=-13627804.898907505%2C6122300.217529477%2C-13626581.906454941%2C6123523.209982039&bboxSR=3857&imageSR=3857&size=256%2C256&dpi=96&format=png32&transparent=true&f=image&layers=show%3A0"
+    },
+    {
+      "service": "https://example.test/MapServer",
+      "x": 3,
+      "y": 5,
+      "z": 3,
+      "layers": null,
+      "url": "https://example.test/MapServer/export?bbox=-5009377.085697312%2C-10018754.171394624%2C-9.313225746154785e-10%2C-5009377.085697312&bboxSR=3857&imageSR=3857&size=256%2C256&dpi=96&format=png32&transparent=true&f=image"
+    }
+  ],
+  "engineBbox": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "bbox": "-20037508.342789244,0,0,20037508.342789244"
+    }
+  ]
+}

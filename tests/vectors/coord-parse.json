@@ -1,0 +1,506 @@
+{
+  "_generator": "scripts/extract-vectors.mjs",
+  "_source": "app/src/coords.js:parseCoordinate,normalizeCoordText",
+  "_note": "Imported and RUN, not transcribed. Most of these cases expect a REFUSAL — a coordinate parser earns its keep by what it declines, and a refusal is what a hand-written expectation gets wrong by accident.",
+  "_counts": {
+    "total": 65,
+    "parsed": 48,
+    "refused": 17
+  },
+  "cases": [
+    {
+      "input": "45.5, -122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5 -122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "0, 0",
+      "parsed": true,
+      "lat": 0,
+      "lon": 0,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "-33.8568, 151.2153",
+      "parsed": true,
+      "lat": -33.8568,
+      "lon": 151.2153,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "90, 180",
+      "parsed": true,
+      "lat": 90,
+      "lon": 180,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "-90, -180",
+      "parsed": true,
+      "lat": -90,
+      "lon": -180,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5, −122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5, –122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "  45.5,   -122.5  ",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "(45.5, -122.5)",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "[45.5, -122.5]",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "{45.5, -122.5}",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "lat 45.5, lon -122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "latitude: 45.5, longitude: -122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5; -122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5 / -122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5, -122.5.",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5º, -122.5º",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "N45.5 W122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "N 45.5 W 122.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5N 122.5W",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "45.5N, 122.5W",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "W122.5 N45.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "-45.5S, -122.5W",
+      "parsed": true,
+      "lat": -45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "N45.5N",
+      "parsed": false
+    },
+    {
+      "input": "S45.5 45.5S",
+      "parsed": true,
+      "lat": -45.5,
+      "lon": -45.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "-122.5, 45.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DECIMAL",
+      "swapped": true
+    },
+    {
+      "input": "151.2153, -33.8568",
+      "parsed": true,
+      "lat": -33.8568,
+      "lon": 151.2153,
+      "kind": "DECIMAL",
+      "swapped": true
+    },
+    {
+      "input": "45.5, 45.5",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": 45.5,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "91, 0",
+      "parsed": true,
+      "lat": 0,
+      "lon": 91,
+      "kind": "DECIMAL",
+      "swapped": true
+    },
+    {
+      "input": "0, 181",
+      "parsed": false
+    },
+    {
+      "input": "-91, 0",
+      "parsed": true,
+      "lat": 0,
+      "lon": -91,
+      "kind": "DECIMAL",
+      "swapped": true
+    },
+    {
+      "input": "200, 200",
+      "parsed": false
+    },
+    {
+      "input": "10TER0000000000",
+      "parsed": true,
+      "lat": 45.15347718237826,
+      "lon": -123.00000000000001,
+      "kind": "MGRS",
+      "swapped": false
+    },
+    {
+      "input": "10T ER 00000 00000",
+      "parsed": true,
+      "lat": 45.15347718237826,
+      "lon": -123.00000000000001,
+      "kind": "MGRS",
+      "swapped": false
+    },
+    {
+      "input": "18SUJ2338",
+      "parsed": true,
+      "lat": 39.173229742548024,
+      "lon": -77.04899121510964,
+      "kind": "MGRS",
+      "swapped": false
+    },
+    {
+      "input": "33UXP0500043000",
+      "parsed": true,
+      "lat": 48.23152328274033,
+      "lon": 16.413945503540905,
+      "kind": "MGRS",
+      "swapped": false
+    },
+    {
+      "input": "12SVJ4123428765",
+      "parsed": true,
+      "lat": 39.10604971075862,
+      "lon": -111.67966831450683,
+      "kind": "MGRS",
+      "swapped": false
+    },
+    {
+      "input": "10TER",
+      "parsed": true,
+      "lat": 45.15347718237826,
+      "lon": -123.00000000000001,
+      "kind": "MGRS",
+      "swapped": false
+    },
+    {
+      "input": "10TER123",
+      "parsed": false
+    },
+    {
+      "input": "10TER123456789012",
+      "parsed": false
+    },
+    {
+      "input": "61TER0000000000",
+      "parsed": false
+    },
+    {
+      "input": "10IER0000000000",
+      "parsed": false
+    },
+    {
+      "input": "10T 500000E 5000000N",
+      "parsed": true,
+      "lat": 45.15347718237826,
+      "lon": -123.00000000000001,
+      "kind": "UTM",
+      "swapped": false
+    },
+    {
+      "input": "10 T 500000 5000000",
+      "parsed": true,
+      "lat": 45.15347718237826,
+      "lon": -123.00000000000001,
+      "kind": "UTM",
+      "swapped": false
+    },
+    {
+      "input": "10T 500000mE 5000000mN",
+      "parsed": true,
+      "lat": 45.15347718237826,
+      "lon": -123.00000000000001,
+      "kind": "UTM",
+      "swapped": false
+    },
+    {
+      "input": "33T 500000E 4649776N",
+      "parsed": true,
+      "lat": 41.99999797463465,
+      "lon": 14.999999999999998,
+      "kind": "UTM",
+      "swapped": false
+    },
+    {
+      "input": "10 500000 5000000",
+      "parsed": true,
+      "lat": 45.15347718237826,
+      "lon": -123.00000000000001,
+      "kind": "UTM",
+      "swapped": false
+    },
+    {
+      "input": "61T 500000E 5000000N",
+      "parsed": false
+    },
+    {
+      "input": "45°30'00\"N, 122°30'00\"W",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DMS",
+      "swapped": false
+    },
+    {
+      "input": "45 30 00 N, 122 30 00 W",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DMS",
+      "swapped": false
+    },
+    {
+      "input": "45°30'N 122°30'W",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DMS",
+      "swapped": false
+    },
+    {
+      "input": "45°30.5'N, 122°30.5'W",
+      "parsed": true,
+      "lat": 45.50833333333333,
+      "lon": -122.50833333333334,
+      "kind": "DMS",
+      "swapped": false
+    },
+    {
+      "input": "N45°30'00\" W122°30'00\"",
+      "parsed": false
+    },
+    {
+      "input": "45°30′00″N, 122°30′00″W",
+      "parsed": true,
+      "lat": 45.5,
+      "lon": -122.5,
+      "kind": "DMS",
+      "swapped": false
+    },
+    {
+      "input": "39 105",
+      "parsed": true,
+      "lat": 39,
+      "lon": 105,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "1 2",
+      "parsed": true,
+      "lat": 1,
+      "lon": 2,
+      "kind": "DECIMAL",
+      "swapped": false
+    },
+    {
+      "input": "Long Beach",
+      "parsed": false
+    },
+    {
+      "input": "Longitude Lane",
+      "parsed": false
+    },
+    {
+      "input": "Portland",
+      "parsed": false
+    },
+    {
+      "input": "",
+      "parsed": false
+    },
+    {
+      "input": "   ",
+      "parsed": false
+    },
+    {
+      "input": "abc",
+      "parsed": false
+    },
+    {
+      "input": "45.5",
+      "parsed": false
+    },
+    {
+      "input": "45.5, -122.5, 300",
+      "parsed": false
+    }
+  ],
+  "normalise": [
+    {
+      "input": "  45.5,   -122.5  ",
+      "output": "45.5, -122.5"
+    },
+    {
+      "input": "(45.5, -122.5)",
+      "output": "45.5, -122.5"
+    },
+    {
+      "input": "lat 45.5, lon -122.5",
+      "output": "45.5, -122.5"
+    },
+    {
+      "input": "Long Beach",
+      "output": "Long Beach"
+    },
+    {
+      "input": "45.5; -122.5",
+      "output": "45.5, -122.5"
+    },
+    {
+      "input": "45.5, -122.5.",
+      "output": "45.5, -122.5"
+    },
+    {
+      "input": "45.5º",
+      "output": "45.5°"
+    },
+    {
+      "input": "45′30″",
+      "output": "45'30\""
+    },
+    {
+      "input": "−45.5",
+      "output": "-45.5"
+    },
+    {
+      "input": null,
+      "output": ""
+    }
+  ]
+}

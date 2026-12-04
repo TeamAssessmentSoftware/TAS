@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Plugin manifest",
+  "type": "object",
+  "required": ["id", "name"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{1,63}$",
+      "description": "Unique id, for example com.example.weather. Lower case letters, digits, '.', '-' and '_'."
+    },
+    "name": { "type": "string", "description": "The name shown with the plugin's buttons and in the Plugins list." },
+    "version": { "type": "string", "description": "Your version, for example 1.2.0." },
+    "author": { "type": "string" },
+    "description": { "type": "string" },
+    "homepage": { "type": "string" },
+    "main": { "type": "string", "default": "main.js", "description": "The ES module the app loads, relative to this folder." },
+    "icon": { "type": "string", "description": "An icon file in this folder (.svg or .png), or a Material Symbols icon name." },
+    "apiLevel": { "type": "integer", "minimum": 1, "maximum": 4, "default": 1, "description": "The lowest plugin API level this plugin needs. Level 4 is the current one." },
+    "permissions": {
+      "type": "array",
+      "items": { "enum": ["network", "cot", "location", "files", "items", "devices"] },
+      "uniqueItems": true,
+      "description": "What the plugin may do beyond its own panes, buttons, map layers, storage and data folder. The user allows these once."
+    },
+    "hosts": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Limit network access to these hosts, for example api.example.com or *.example.com. Implies the network permission."
+    }
+  },
+  "additionalProperties": true
+}

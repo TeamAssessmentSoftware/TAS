@@ -1,0 +1,971 @@
+{
+  "generator": "scripts/vectors/plugin-items.mjs (app/src/plugins/items.js)",
+  "now": 1760000000000,
+  "toItem": [
+    {
+      "object": {
+        "id": "m1",
+        "type": "marker",
+        "latlng": {
+          "lat": 43.741,
+          "lng": -110.8024
+        },
+        "name": "Trailhead",
+        "desc": "Lot",
+        "color": "#22C55E",
+        "pinIcon": "summit",
+        "folderId": "f1",
+        "updatedAt": 1759000000000
+      },
+      "item": {
+        "id": "m1",
+        "kind": "point",
+        "type": "marker",
+        "name": "Trailhead",
+        "notes": "Lot",
+        "colour": "#22C55E",
+        "symbol": "summit",
+        "lat": 43.741,
+        "lon": -110.8024,
+        "updatedAt": 1759000000000
+      }
+    },
+    {
+      "object": {
+        "id": 1759000000000.123,
+        "type": "marker",
+        "latlng": {
+          "lat": 1,
+          "lng": 2
+        }
+      },
+      "item": {
+        "id": "1759000000000.123",
+        "kind": "point",
+        "type": "marker",
+        "name": "",
+        "notes": "",
+        "colour": "#EF4444",
+        "lat": 1,
+        "lon": 2
+      }
+    },
+    {
+      "object": {
+        "id": "l1",
+        "type": "line",
+        "latlngs": [
+          {
+            "lat": 1,
+            "lng": 2
+          },
+          {
+            "lat": 3,
+            "lng": 4
+          },
+          {
+            "lat": 5,
+            "lng": 6
+          }
+        ],
+        "name": "Route",
+        "color": "#F97316"
+      },
+      "item": {
+        "id": "l1",
+        "kind": "line",
+        "type": "line",
+        "name": "Route",
+        "notes": "",
+        "colour": "#F97316",
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "object": {
+        "id": "t1",
+        "type": "track",
+        "latlngs": [
+          {
+            "lat": 1,
+            "lng": 2
+          },
+          {
+            "lat": 3,
+            "lng": 4
+          }
+        ]
+      },
+      "item": {
+        "id": "t1",
+        "kind": "line",
+        "type": "track",
+        "name": "",
+        "notes": "",
+        "colour": "#EF4444",
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "object": {
+        "id": "p1",
+        "type": "polygon",
+        "latlngs": [
+          {
+            "lat": 0,
+            "lng": 0
+          },
+          {
+            "lat": 0,
+            "lng": 1
+          },
+          {
+            "lat": 1,
+            "lng": 1
+          }
+        ],
+        "name": "Segment A"
+      },
+      "item": {
+        "id": "p1",
+        "kind": "area",
+        "type": "polygon",
+        "name": "Segment A",
+        "notes": "",
+        "colour": "#EF4444",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "object": {
+        "id": "a1",
+        "type": "assignment",
+        "latlngs": [
+          {
+            "lat": 0,
+            "lng": 0
+          },
+          {
+            "lat": 0,
+            "lng": 1
+          },
+          {
+            "lat": 1,
+            "lng": 1
+          },
+          {
+            "lat": 1,
+            "lng": 0
+          }
+        ]
+      },
+      "item": {
+        "id": "a1",
+        "kind": "area",
+        "type": "assignment",
+        "name": "",
+        "notes": "",
+        "colour": "#EF4444",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "object": {
+        "id": "c1",
+        "type": "circle",
+        "latlng": {
+          "lat": 10,
+          "lng": 20
+        },
+        "radius": 250,
+        "color": "#3B82F6"
+      },
+      "item": {
+        "id": "c1",
+        "kind": "circle",
+        "type": "circle",
+        "name": "",
+        "notes": "",
+        "colour": "#3B82F6",
+        "lat": 10,
+        "lon": 20,
+        "radius": 250
+      }
+    },
+    {
+      "object": {
+        "id": "x1",
+        "type": "mystery",
+        "latlngs": [
+          {
+            "lat": 0,
+            "lng": 0
+          },
+          {
+            "lat": 0,
+            "lng": 1
+          },
+          {
+            "lat": 1,
+            "lng": 1
+          }
+        ]
+      },
+      "item": {
+        "id": "x1",
+        "kind": "area",
+        "type": "mystery",
+        "name": "",
+        "notes": "",
+        "colour": "#EF4444",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "object": {
+        "id": "x2",
+        "type": "mystery",
+        "latlngs": [
+          {
+            "lat": 0,
+            "lng": 0
+          },
+          {
+            "lat": 0,
+            "lng": 1
+          }
+        ]
+      },
+      "item": {
+        "id": "x2",
+        "kind": "line",
+        "type": "mystery",
+        "name": "",
+        "notes": "",
+        "colour": "#EF4444",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "creates": [
+    {
+      "item": {
+        "kind": "point",
+        "lat": 43.7,
+        "lon": -110.8,
+        "name": "Hut"
+      },
+      "result": {
+        "object": {
+          "id": "new-1",
+          "type": "marker",
+          "name": "Hut",
+          "latlng": {
+            "lat": 43.7,
+            "lng": -110.8
+          },
+          "color": "#EF4444",
+          "pinIcon": "pt_dot",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "item": {
+        "lat": 43.7,
+        "lon": -110.8
+      },
+      "result": {
+        "object": {
+          "id": "new-1",
+          "type": "marker",
+          "latlng": {
+            "lat": 43.7,
+            "lng": -110.8
+          },
+          "name": "",
+          "color": "#EF4444",
+          "pinIcon": "pt_dot",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "item": {
+        "kind": "line",
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "colour": "#112233",
+        "notes": "n"
+      },
+      "result": {
+        "object": {
+          "id": "new-1",
+          "type": "line",
+          "desc": "n",
+          "color": "#112233",
+          "latlngs": [
+            {
+              "lat": 1,
+              "lng": 2
+            },
+            {
+              "lat": 3,
+              "lng": 4
+            }
+          ],
+          "name": "",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "item": {
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "result": {
+        "object": {
+          "id": "new-1",
+          "type": "line",
+          "latlngs": [
+            {
+              "lat": 1,
+              "lng": 2
+            },
+            {
+              "lat": 3,
+              "lng": 4
+            },
+            {
+              "lat": 5,
+              "lng": 6
+            }
+          ],
+          "name": "",
+          "color": "#EF4444",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "item": {
+        "kind": "area",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "name": "Search area",
+        "symbol": "ignored-for-areas"
+      },
+      "result": {
+        "object": {
+          "id": "new-1",
+          "type": "polygon",
+          "name": "Search area",
+          "pinIcon": "ignored-for-areas",
+          "latlngs": [
+            {
+              "lat": 0,
+              "lng": 0
+            },
+            {
+              "lat": 0,
+              "lng": 1
+            },
+            {
+              "lat": 1,
+              "lng": 1
+            }
+          ],
+          "color": "#EF4444",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "item": {
+        "kind": "circle",
+        "lat": 1,
+        "lon": 2,
+        "radius": 100
+      },
+      "result": {
+        "object": {
+          "id": "new-1",
+          "type": "circle",
+          "latlng": {
+            "lat": 1,
+            "lng": 2
+          },
+          "radius": 100,
+          "name": "",
+          "color": "#EF4444",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "item": {
+        "kind": "circle",
+        "lat": 1,
+        "lon": 2
+      },
+      "result": {
+        "error": "a circle needs a radius in metres"
+      }
+    },
+    {
+      "item": {
+        "kind": "point",
+        "lat": 91,
+        "lon": 0
+      },
+      "result": {
+        "error": "a point needs lat and lon in range"
+      }
+    },
+    {
+      "item": {
+        "kind": "point"
+      },
+      "result": {
+        "error": "a point needs lat and lon in range"
+      }
+    },
+    {
+      "item": {
+        "kind": "line",
+        "points": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "result": {
+        "error": "a line needs at least 2 points"
+      }
+    },
+    {
+      "item": {
+        "kind": "area",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "result": {
+        "error": "an area needs at least 3 points"
+      }
+    },
+    {
+      "item": {
+        "kind": "blob"
+      },
+      "result": {
+        "error": "kind must be point, line, area or circle"
+      }
+    },
+    {
+      "item": {
+        "kind": "point",
+        "lat": 1,
+        "lon": 2,
+        "colour": "red"
+      },
+      "result": {
+        "error": "colour must look like #RRGGBB"
+      }
+    },
+    {
+      "item": {
+        "kind": "line",
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            "a",
+            4
+          ]
+        ]
+      },
+      "result": {
+        "error": "every point must be [lat, lon] in range"
+      }
+    },
+    {
+      "item": {
+        "kind": "point",
+        "lat": 1,
+        "lon": 2,
+        "name": 7
+      },
+      "result": {
+        "error": "name must be text of at most 200 characters"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "existing": {
+        "id": "m1",
+        "type": "marker",
+        "latlng": {
+          "lat": 43.741,
+          "lng": -110.8024
+        },
+        "name": "Trailhead",
+        "desc": "Lot",
+        "color": "#22C55E",
+        "pinIcon": "summit",
+        "folderId": "f1",
+        "updatedAt": 1759000000000
+      },
+      "patch": {
+        "name": "Renamed"
+      },
+      "id": "m1",
+      "result": {
+        "object": {
+          "id": "m1",
+          "type": "marker",
+          "latlng": {
+            "lat": 43.741,
+            "lng": -110.8024
+          },
+          "name": "Renamed",
+          "desc": "Lot",
+          "color": "#22C55E",
+          "pinIcon": "summit",
+          "folderId": "f1",
+          "updatedAt": 1760000000000,
+          "createdAt": 1760000000000
+        }
+      }
+    },
+    {
+      "existing": {
+        "id": "m1",
+        "type": "marker",
+        "latlng": {
+          "lat": 43.741,
+          "lng": -110.8024
+        },
+        "name": "Trailhead",
+        "desc": "Lot",
+        "color": "#22C55E",
+        "pinIcon": "summit",
+        "folderId": "f1",
+        "updatedAt": 1759000000000
+      },
+      "patch": {
+        "lat": 44,
+        "lon": -111
+      },
+      "id": "m1",
+      "result": {
+        "object": {
+          "id": "m1",
+          "type": "marker",
+          "latlng": {
+            "lat": 44,
+            "lng": -111
+          },
+          "name": "Trailhead",
+          "desc": "Lot",
+          "color": "#22C55E",
+          "pinIcon": "summit",
+          "folderId": "f1",
+          "updatedAt": 1760000000000,
+          "createdAt": 1760000000000
+        }
+      }
+    },
+    {
+      "existing": {
+        "id": "m1",
+        "type": "marker",
+        "latlng": {
+          "lat": 43.741,
+          "lng": -110.8024
+        },
+        "name": "Trailhead",
+        "desc": "Lot",
+        "color": "#22C55E",
+        "pinIcon": "summit",
+        "folderId": "f1",
+        "updatedAt": 1759000000000
+      },
+      "patch": {
+        "lat": 44
+      },
+      "id": "m1",
+      "result": {
+        "error": "a point needs lat and lon in range"
+      }
+    },
+    {
+      "existing": {
+        "id": "l1",
+        "type": "line",
+        "latlngs": [
+          {
+            "lat": 1,
+            "lng": 2
+          },
+          {
+            "lat": 3,
+            "lng": 4
+          },
+          {
+            "lat": 5,
+            "lng": 6
+          }
+        ],
+        "name": "Route",
+        "color": "#F97316"
+      },
+      "patch": {
+        "points": [
+          [
+            9,
+            9
+          ],
+          [
+            8,
+            8
+          ]
+        ]
+      },
+      "id": "l1",
+      "result": {
+        "object": {
+          "id": "l1",
+          "type": "line",
+          "latlngs": [
+            {
+              "lat": 9,
+              "lng": 9
+            },
+            {
+              "lat": 8,
+              "lng": 8
+            }
+          ],
+          "name": "Route",
+          "color": "#F97316",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "existing": {
+        "id": "p1",
+        "type": "polygon",
+        "latlngs": [
+          {
+            "lat": 0,
+            "lng": 0
+          },
+          {
+            "lat": 0,
+            "lng": 1
+          },
+          {
+            "lat": 1,
+            "lng": 1
+          }
+        ],
+        "name": "Segment A"
+      },
+      "patch": {
+        "colour": "#000000",
+        "notes": ""
+      },
+      "id": "p1",
+      "result": {
+        "object": {
+          "id": "p1",
+          "type": "polygon",
+          "latlngs": [
+            {
+              "lat": 0,
+              "lng": 0
+            },
+            {
+              "lat": 0,
+              "lng": 1
+            },
+            {
+              "lat": 1,
+              "lng": 1
+            }
+          ],
+          "name": "Segment A",
+          "desc": "",
+          "color": "#000000",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "existing": {
+        "id": "p1",
+        "type": "polygon",
+        "latlngs": [
+          {
+            "lat": 0,
+            "lng": 0
+          },
+          {
+            "lat": 0,
+            "lng": 1
+          },
+          {
+            "lat": 1,
+            "lng": 1
+          }
+        ],
+        "name": "Segment A"
+      },
+      "patch": {
+        "kind": "line"
+      },
+      "id": "p1",
+      "result": {
+        "object": {
+          "id": "p1",
+          "type": "line",
+          "latlngs": [
+            {
+              "lat": 0,
+              "lng": 0
+            },
+            {
+              "lat": 0,
+              "lng": 1
+            },
+            {
+              "lat": 1,
+              "lng": 1
+            }
+          ],
+          "name": "Segment A",
+          "color": "#EF4444",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "existing": {
+        "id": "c1",
+        "type": "circle",
+        "latlng": {
+          "lat": 10,
+          "lng": 20
+        },
+        "radius": 250,
+        "color": "#3B82F6"
+      },
+      "patch": {
+        "radius": 500
+      },
+      "id": "c1",
+      "result": {
+        "object": {
+          "id": "c1",
+          "type": "circle",
+          "latlng": {
+            "lat": 10,
+            "lng": 20
+          },
+          "radius": 500,
+          "color": "#3B82F6",
+          "name": "",
+          "createdAt": 1760000000000,
+          "updatedAt": 1760000000000
+        }
+      }
+    },
+    {
+      "existing": {
+        "id": "c1",
+        "type": "circle",
+        "latlng": {
+          "lat": 10,
+          "lng": 20
+        },
+        "radius": 250,
+        "color": "#3B82F6"
+      },
+      "patch": {
+        "radius": -1
+      },
+      "id": "c1",
+      "result": {
+        "error": "radius must be a number of metres above 0"
+      }
+    },
+    {
+      "existing": {
+        "id": "m1",
+        "type": "marker",
+        "latlng": {
+          "lat": 43.741,
+          "lng": -110.8024
+        },
+        "name": "Trailhead",
+        "desc": "Lot",
+        "color": "#22C55E",
+        "pinIcon": "summit",
+        "folderId": "f1",
+        "updatedAt": 1759000000000
+      },
+      "patch": {
+        "kind": "circle",
+        "radius": 50
+      },
+      "id": "m1",
+      "result": {
+        "object": {
+          "id": "m1",
+          "type": "circle",
+          "latlng": {
+            "lat": 43.741,
+            "lng": -110.8024
+          },
+          "name": "Trailhead",
+          "desc": "Lot",
+          "color": "#22C55E",
+          "pinIcon": "summit",
+          "folderId": "f1",
+          "updatedAt": 1760000000000,
+          "radius": 50,
+          "createdAt": 1760000000000
+        }
+      }
+    }
+  ]
+}

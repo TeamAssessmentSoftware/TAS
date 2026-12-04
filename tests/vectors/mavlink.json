@@ -1,0 +1,395 @@
+{
+ "generator": "scripts/vectors/mavlink.py (pymavlink 2.4.50)",
+ "crc": {
+  "input": "313233343536373839",
+  "crc": 28561
+ },
+ "encode": [
+  {
+   "name": "heartbeat_gcs",
+   "args": [
+    6,
+    8,
+    0,
+    0,
+    4
+   ],
+   "hex": "fd09000000ffbe0000000000000006080004033d48"
+  },
+  {
+   "name": "arm",
+   "args": [
+    1,
+    1,
+    400,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "hex": "fd20000000ffbe4c00000000803f000000000000000000000000000000000000000000000000900101019e4e"
+  },
+  {
+   "name": "set_mode_copter_guided",
+   "args": [
+    1,
+    1,
+    176,
+    1,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "hex": "fd20000000ffbe4c00000000803f000080400000000000000000000000000000000000000000b00001010e93"
+  },
+  {
+   "name": "px4_takeoff",
+   "args": [
+    1,
+    1,
+    22,
+    -1,
+    0,
+    0,
+    null,
+    null,
+    null,
+    1530.5
+   ],
+   "hex": "fd20000000ffbe4c0000000080bf00000000000000000000c07f0000c07f0000c07f0050bf44160001014c7c"
+  },
+  {
+   "name": "reposition",
+   "args": [
+    1,
+    1,
+    6,
+    192,
+    -1,
+    1,
+    0,
+    null,
+    43.741,
+    -110.8024,
+    60.0
+   ],
+   "hex": "fd21000000ffbe4b0000000080bf0000803f000000000000c07fd058121a40e5f4bd00007042c0000101067501"
+  },
+  {
+   "name": "guided_target",
+   "args": [
+    1,
+    1,
+    43.741,
+    -110.8024,
+    45.0
+   ],
+   "hex": "fd35000000ffbe56000000000000d058121a40e5f4bd000034420000000000000000000000000000000000000000000000000000000000000000f80d0101061f6c"
+  },
+  {
+   "name": "data_stream",
+   "args": [
+    1,
+    1,
+    0,
+    4,
+    1
+   ],
+   "hex": "fd06000000ffbe42000004000101000179d1"
+  },
+  {
+   "name": "mission_count",
+   "args": [
+    1,
+    1,
+    7
+   ],
+   "hex": "fd04000000ffbe2c0000070001011761"
+  },
+  {
+   "name": "mission_item",
+   "args": [
+    1,
+    1,
+    3,
+    18,
+    6,
+    2.0,
+    0,
+    80.0,
+    0.0,
+    43.7,
+    -110.81,
+    55.0
+   ],
+   "hex": "fd25000000ffbe49000000000040000000000000a0420000000040170c1a60bcf3bd00005c420300120001010600014f31"
+  },
+  {
+   "name": "mission_clear",
+   "args": [
+    1,
+    1
+   ],
+   "hex": "fd02000000ffbe2d000001013821"
+  }
+ ],
+ "decode": [
+  {
+   "name": "heartbeat_copter",
+   "hex": "fd090000000101000000050000000203d1040332af",
+   "msgid": 0,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "type": 2,
+    "autopilot": 3,
+    "baseMode": 209,
+    "customMode": 5,
+    "armed": true,
+    "mode": "Loiter",
+    "airframe": "Multirotor"
+   }
+  },
+  {
+   "name": "heartbeat_px4_mission",
+   "hex": "fd09000001010100000000000404020c1d04032002",
+   "msgid": 0,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "type": 2,
+    "autopilot": 12,
+    "baseMode": 29,
+    "customMode": 67371008,
+    "armed": false,
+    "mode": "Mission",
+    "airframe": "Multirotor"
+   }
+  },
+  {
+   "name": "heartbeat_plane_v1",
+   "hex": "fe09020101000b000000010301040382e4",
+   "msgid": 0,
+   "sysid": 1,
+   "compid": 1,
+   "version": 1,
+   "expect": {
+    "type": 1,
+    "autopilot": 3,
+    "baseMode": 1,
+    "customMode": 11,
+    "armed": false,
+    "mode": "RTL",
+    "airframe": "Fixed wing"
+   }
+  },
+  {
+   "name": "global_position",
+   "hex": "fd1c0000030101210000e80300004b59121a78e3f4bd6acf2000b4d601002c0170fe6aff8769d739",
+   "msgid": 33,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "lat": 43.7410123,
+    "lon": -110.8024456,
+    "altMsl": 2150.25,
+    "altRel": 120.5,
+    "vn": 3.0,
+    "ve": -4.0,
+    "vd": -1.5,
+    "heading": 270.15
+   }
+  },
+  {
+   "name": "sys_status",
+   "hex": "fd1f0000040101010000000000000000000000000000f401b83de2040000000000000000000000004ca56e",
+   "msgid": 1,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "voltage": 15.8,
+    "current": 12.5,
+    "remaining": 76
+   }
+  },
+  {
+   "name": "gps_raw",
+   "hex": "fd1e00000501011800000000000000000000c031121a0043f5bd70ce20005500780026022823030ea48c",
+   "msgid": 24,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "fix": 3,
+    "sats": 14,
+    "hdop": 0.85,
+    "speed": 5.5,
+    "course": 90.0
+   }
+  },
+  {
+   "name": "vfr_hud",
+   "hex": "fd1300000601014a00000000484100003441006806450000c03f0f012c7cf9",
+   "msgid": 74,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "airspeed": 12.5,
+    "groundspeed": 11.25,
+    "heading": 271,
+    "alt": 2150.5,
+    "climb": 1.5,
+    "throttle": 44
+   }
+  },
+  {
+   "name": "attitude",
+   "hex": "fd1000000701011e000000000000cdcccc3dcdcc4cbdda0fc9bff363",
+   "msgid": 30,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "roll": 5.729577951308233,
+    "pitch": -2.8647889756541165,
+    "yaw": 270.0
+   }
+  },
+  {
+   "name": "command_ack",
+   "hex": "fd0a00000801014d00009001040000000000ffbef7ec",
+   "msgid": 77,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "command": 400,
+    "result": 4
+   }
+  },
+  {
+   "name": "mission_request_int",
+   "hex": "fd0400000901013300000300ffbefcb1",
+   "msgid": 51,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "seq": 3,
+    "asInt": true
+   }
+  },
+  {
+   "name": "mission_request",
+   "hex": "fd0400000a01012800000200ffbe0fba",
+   "msgid": 40,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "seq": 2,
+    "asInt": false
+   }
+  },
+  {
+   "name": "mission_ack",
+   "hex": "fd0200000b01012f0000ffbe11fd",
+   "msgid": 47,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "type": 0
+   }
+  },
+  {
+   "name": "home",
+   "hex": "fd1c00000c0101f2000040170c1a0043f5bd200b20000000000000000000000000000000803f0387",
+   "msgid": 242,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "lat": 43.7,
+    "lon": -110.8,
+    "alt": 2100.0
+   }
+  },
+  {
+   "name": "statustext",
+   "hex": "fd1400000d0101fd00000450726541726d3a204e656564203344204669782fb7",
+   "msgid": 253,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "severity": 4,
+    "text": "PreArm: Need 3D Fix"
+   }
+  },
+  {
+   "name": "mount",
+   "hex": "fd1000000e01010901000000000000000000000034c200002041f6c8",
+   "msgid": 265,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "pitch": -45.0,
+    "yaw": 10.0
+   }
+  },
+  {
+   "name": "gimbal",
+   "hex": "fd2800000f01011d010000000000ea46773f00000000ee8384be00000000000000000000000000000000000000004000ffbee904",
+   "msgid": 285,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "pitch": -30.0,
+    "yaw": 0.0,
+    "earth": true
+   }
+  },
+  {
+   "name": "extended_state",
+   "hex": "fd020000100101f500000002ea3c",
+   "msgid": 245,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "landed": 2
+   }
+  },
+  {
+   "name": "signed_heartbeat",
+   "hex": "fd090100110101000000040000000203d104036a5401e803000000001b71390330aa",
+   "msgid": 0,
+   "sysid": 1,
+   "compid": 1,
+   "version": 2,
+   "expect": {
+    "type": 2,
+    "autopilot": 3,
+    "baseMode": 209,
+    "customMode": 4,
+    "armed": true,
+    "mode": "Guided",
+    "airframe": "Multirotor"
+   }
+  }
+ ]
+}

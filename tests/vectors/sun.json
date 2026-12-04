@@ -1,0 +1,949 @@
+{
+  "_generator": "scripts/extract-vectors.mjs (scripts/vectors/sun.mjs)",
+  "_source": "app/src/app.js — _SUN_* constants, _sunToDays, _sunFromJulian, _sunTimes and _sunDur, lifted and RUN",
+  "_note": "Times are milliseconds since the epoch, as the Dates hold them; null where the sun does not cross that altitude on the day (polar day or night). _lifted records what ran: an upstream edit changes a hash, and --check then reports this fixture stale. Do not hand-edit.",
+  "_lifted": [
+    {
+      "name": "_SUN_RAD",
+      "sha256_16": "581a92293897d2b8"
+    },
+    {
+      "name": "_sunToDays",
+      "sha256_16": "71f85a16cf1a1be5"
+    },
+    {
+      "name": "_sunFromJulian",
+      "sha256_16": "5657c82102eca8db"
+    },
+    {
+      "name": "_sunTimes",
+      "sha256_16": "89fa5fe6f4a111f0"
+    },
+    {
+      "name": "_sunDur",
+      "sha256_16": "01d9ddaaf754c9cf"
+    }
+  ],
+  "times": [
+    {
+      "name": "denver",
+      "lat": 39.7392,
+      "lng": -104.9903,
+      "when": 1774008000000,
+      "sunrise": 1774011884064,
+      "sunset": 1774055562164,
+      "dawn": 1774010269208,
+      "dusk": 1774057177021,
+      "solarNoon": 1774033723114
+    },
+    {
+      "name": "denver",
+      "lat": 39.7392,
+      "lng": -104.9903,
+      "when": 1782043200000,
+      "sunrise": 1782041605175,
+      "sunset": 1782095556795,
+      "dawn": 1782039643847,
+      "dusk": 1782097518123,
+      "solarNoon": 1782068580985
+    },
+    {
+      "name": "denver",
+      "lat": 39.7392,
+      "lng": -104.9903,
+      "when": 1789473600000,
+      "sunrise": 1789476140429,
+      "sunset": 1789521051310,
+      "dawn": 1789474516132,
+      "dusk": 1789522675607,
+      "solarNoon": 1789498595870
+    },
+    {
+      "name": "denver",
+      "lat": 39.7392,
+      "lng": -104.9903,
+      "when": 1797854400000,
+      "sunrise": 1797862728867,
+      "sunset": 1797896393061,
+      "dawn": 1797860902301,
+      "dusk": 1797898219627,
+      "solarNoon": 1797879560964
+    },
+    {
+      "name": "denver",
+      "lat": 39.7392,
+      "lng": -104.9903,
+      "when": 1789432200000,
+      "sunrise": 1789389685311,
+      "sunset": 1789434750572,
+      "dawn": 1789388059258,
+      "dusk": 1789436376625,
+      "solarNoon": 1789412217941
+    },
+    {
+      "name": "denver",
+      "lat": 39.7392,
+      "lng": -104.9903,
+      "when": 1789515000000,
+      "sunrise": 1789476140429,
+      "sunset": 1789521051310,
+      "dawn": 1789474516132,
+      "dusk": 1789522675607,
+      "solarNoon": 1789498595870
+    },
+    {
+      "name": "yellowstone",
+      "lat": 44.428,
+      "lng": -110.5885,
+      "when": 1774008000000,
+      "sunrise": 1774013209682,
+      "sunset": 1774056923103,
+      "dawn": 1774011469872,
+      "dusk": 1774058662913,
+      "solarNoon": 1774035066393
+    },
+    {
+      "name": "yellowstone",
+      "lat": 44.428,
+      "lng": -110.5885,
+      "when": 1782043200000,
+      "sunrise": 1782041949665,
+      "sunset": 1782097899821,
+      "dawn": 1782039740047,
+      "dusk": 1782100109439,
+      "solarNoon": 1782069924743
+    },
+    {
+      "name": "yellowstone",
+      "lat": 44.428,
+      "lng": -110.5885,
+      "when": 1789473600000,
+      "sunrise": 1789477358342,
+      "sunset": 1789522519846,
+      "dawn": 1789475606068,
+      "dusk": 1789524272120,
+      "solarNoon": 1789499939094
+    },
+    {
+      "name": "yellowstone",
+      "lat": 44.428,
+      "lng": -110.5885,
+      "when": 1797854400000,
+      "sunrise": 1797865005489,
+      "sunset": 1797896804472,
+      "dawn": 1797862999234,
+      "dusk": 1797898810727,
+      "solarNoon": 1797880904980
+    },
+    {
+      "name": "yellowstone",
+      "lat": 44.428,
+      "lng": -110.5885,
+      "when": 1789432200000,
+      "sunrise": 1789390889351,
+      "sunset": 1789436232983,
+      "dawn": 1789389134786,
+      "dusk": 1789437987548,
+      "solarNoon": 1789413561167
+    },
+    {
+      "name": "yellowstone",
+      "lat": 44.428,
+      "lng": -110.5885,
+      "when": 1789515000000,
+      "sunrise": 1789477358342,
+      "sunset": 1789522519846,
+      "dawn": 1789475606068,
+      "dusk": 1789524272120,
+      "solarNoon": 1789499939094
+    },
+    {
+      "name": "london",
+      "lat": 51.5,
+      "lng": -0.13,
+      "when": 1774008000000,
+      "sunrise": 1773986707309,
+      "sunset": 1774030416817,
+      "dawn": 1773984709412,
+      "dusk": 1774032414714,
+      "solarNoon": 1774008562063
+    },
+    {
+      "name": "london",
+      "lat": 51.5,
+      "lng": -0.13,
+      "when": 1782043200000,
+      "sunrise": 1782013462425,
+      "sunset": 1782073359495,
+      "dawn": 1782010597043,
+      "dusk": 1782076224877,
+      "solarNoon": 1782043410960
+    },
+    {
+      "name": "london",
+      "lat": 51.5,
+      "lng": -0.13,
+      "when": 1789473600000,
+      "sunrise": 1789450579503,
+      "sunset": 1789496292165,
+      "dawn": 1789448559614,
+      "dusk": 1789498312054,
+      "solarNoon": 1789473435834
+    },
+    {
+      "name": "london",
+      "lat": 51.5,
+      "lng": -0.13,
+      "when": 1797854400000,
+      "sunrise": 1797840298409,
+      "sunset": 1797868473766,
+      "dawn": 1797837879339,
+      "dusk": 1797870892835,
+      "solarNoon": 1797854386087
+    },
+    {
+      "name": "london",
+      "lat": 51.5,
+      "lng": -0.13,
+      "when": 1789432200000,
+      "sunrise": 1789450579503,
+      "sunset": 1789496292165,
+      "dawn": 1789448559614,
+      "dusk": 1789498312054,
+      "solarNoon": 1789473435834
+    },
+    {
+      "name": "london",
+      "lat": 51.5,
+      "lng": -0.13,
+      "when": 1789515000000,
+      "sunrise": 1789450579503,
+      "sunset": 1789496292165,
+      "dawn": 1789448559614,
+      "dusk": 1789498312054,
+      "solarNoon": 1789473435834
+    },
+    {
+      "name": "sydney",
+      "lat": -33.86,
+      "lng": 151.21,
+      "when": 1774008000000,
+      "sunrise": 1773950345294,
+      "sunset": 1773994151238,
+      "dawn": 1773948849973,
+      "dusk": 1773995646559,
+      "solarNoon": 1773972248266
+    },
+    {
+      "name": "sydney",
+      "lat": -33.86,
+      "lng": 151.21,
+      "when": 1782043200000,
+      "sunrise": 1781989269283,
+      "sunset": 1782024899174,
+      "dawn": 1781987605875,
+      "dusk": 1782026562582,
+      "solarNoon": 1782007084228
+    },
+    {
+      "name": "sydney",
+      "lat": -33.86,
+      "lng": 151.21,
+      "when": 1789473600000,
+      "sunrise": 1789415806438,
+      "sunset": 1789458440588,
+      "dawn": 1789414312260,
+      "dusk": 1789459934766,
+      "solarNoon": 1789437123513
+    },
+    {
+      "name": "sydney",
+      "lat": -33.86,
+      "lng": 151.21,
+      "when": 1797854400000,
+      "sunrise": 1797792119607,
+      "sunset": 1797843985125,
+      "dawn": 1797790370434,
+      "dusk": 1797845734297,
+      "solarNoon": 1797818052366
+    },
+    {
+      "name": "sydney",
+      "lat": -33.86,
+      "lng": 151.21,
+      "when": 1789432200000,
+      "sunrise": 1789415806438,
+      "sunset": 1789458440588,
+      "dawn": 1789414312260,
+      "dusk": 1789459934766,
+      "solarNoon": 1789437123513
+    },
+    {
+      "name": "sydney",
+      "lat": -33.86,
+      "lng": 151.21,
+      "when": 1789515000000,
+      "sunrise": 1789502122305,
+      "sunset": 1789544880538,
+      "dawn": 1789500628421,
+      "dusk": 1789546374422,
+      "solarNoon": 1789523501421
+    },
+    {
+      "name": "reykjavik",
+      "lat": 64.15,
+      "lng": -21.94,
+      "when": 1774008000000,
+      "sunrise": 1773991833947,
+      "sunset": 1774035756725,
+      "dawn": 1773988966283,
+      "dusk": 1774038624390,
+      "solarNoon": 1774013795336
+    },
+    {
+      "name": "reykjavik",
+      "lat": 64.15,
+      "lng": -21.94,
+      "when": 1782043200000,
+      "sunrise": 1782010576538,
+      "sunset": 1782086715661,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1782048646099
+    },
+    {
+      "name": "reykjavik",
+      "lat": 64.15,
+      "lng": -21.94,
+      "when": 1789473600000,
+      "sunrise": 1789455082669,
+      "sunset": 1789502255122,
+      "dawn": 1789452142711,
+      "dusk": 1789505195081,
+      "solarNoon": 1789478668896
+    },
+    {
+      "name": "reykjavik",
+      "lat": 64.15,
+      "lng": -21.94,
+      "when": 1797854400000,
+      "sunrise": 1797852216107,
+      "sunset": 1797867028363,
+      "dawn": 1797847456025,
+      "dusk": 1797871788445,
+      "solarNoon": 1797859622235
+    },
+    {
+      "name": "reykjavik",
+      "lat": 64.15,
+      "lng": -21.94,
+      "when": 1789432200000,
+      "sunrise": 1789368511426,
+      "sunset": 1789416070475,
+      "dawn": 1789365558986,
+      "dusk": 1789419022914,
+      "solarNoon": 1789392290950
+    },
+    {
+      "name": "reykjavik",
+      "lat": 64.15,
+      "lng": -21.94,
+      "when": 1789515000000,
+      "sunrise": 1789455082669,
+      "sunset": 1789502255122,
+      "dawn": 1789452142711,
+      "dusk": 1789505195081,
+      "solarNoon": 1789478668896
+    },
+    {
+      "name": "anchorage",
+      "lat": 61.22,
+      "lng": -149.9,
+      "when": 1774008000000,
+      "sunrise": 1774022508145,
+      "sunset": 1774066490090,
+      "dawn": 1774019914536,
+      "dusk": 1774069083699,
+      "solarNoon": 1774044499118
+    },
+    {
+      "name": "anchorage",
+      "lat": 61.22,
+      "lng": -149.9,
+      "when": 1782043200000,
+      "sunrise": 1782044487256,
+      "sunset": 1782114234412,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1782079360834
+    },
+    {
+      "name": "anchorage",
+      "lat": 61.22,
+      "lng": -149.9,
+      "when": 1789473600000,
+      "sunrise": 1789486070426,
+      "sunset": 1789532672453,
+      "dawn": 1789483429316,
+      "dusk": 1789535313563,
+      "solarNoon": 1789509371440
+    },
+    {
+      "name": "anchorage",
+      "lat": 61.22,
+      "lng": -149.9,
+      "when": 1797854400000,
+      "sunrise": 1797880537567,
+      "sunset": 1797900148218,
+      "dawn": 1797876794398,
+      "dusk": 1797903891387,
+      "solarNoon": 1797890342892
+    },
+    {
+      "name": "anchorage",
+      "lat": 61.22,
+      "lng": -149.9,
+      "when": 1789432200000,
+      "sunrise": 1789399522426,
+      "sunset": 1789446464614,
+      "dawn": 1789396872603,
+      "dusk": 1789449114437,
+      "solarNoon": 1789422993520
+    },
+    {
+      "name": "anchorage",
+      "lat": 61.22,
+      "lng": -149.9,
+      "when": 1789515000000,
+      "sunrise": 1789486070426,
+      "sunset": 1789532672453,
+      "dawn": 1789483429316,
+      "dusk": 1789535313563,
+      "solarNoon": 1789509371440
+    },
+    {
+      "name": "tokyo",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "when": 1774008000000,
+      "sunrise": 1773953240256,
+      "sunset": 1773996803741,
+      "dawn": 1773951712479,
+      "dusk": 1773998331519,
+      "solarNoon": 1773975021999
+    },
+    {
+      "name": "tokyo",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "when": 1782043200000,
+      "sunrise": 1781983623469,
+      "sunset": 1782036094427,
+      "dawn": 1781981817408,
+      "dusk": 1782037900489,
+      "solarNoon": 1782009858948
+    },
+    {
+      "name": "tokyo",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "when": 1789473600000,
+      "sunrise": 1789417491580,
+      "sunset": 1789462302686,
+      "dawn": 1789415954945,
+      "dusk": 1789463839320,
+      "solarNoon": 1789439897133
+    },
+    {
+      "name": "tokyo",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "when": 1797854400000,
+      "sunrise": 1797803297698,
+      "sunset": 1797838357540,
+      "dawn": 1797801589839,
+      "dusk": 1797840065400,
+      "solarNoon": 1797820827619
+    },
+    {
+      "name": "tokyo",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "when": 1789432200000,
+      "sunrise": 1789417491580,
+      "sunset": 1789462302686,
+      "dawn": 1789415954945,
+      "dusk": 1789463839320,
+      "solarNoon": 1789439897133
+    },
+    {
+      "name": "tokyo",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "when": 1789515000000,
+      "sunrise": 1789503936151,
+      "sunset": 1789548613927,
+      "dawn": 1789502400912,
+      "dusk": 1789550149166,
+      "solarNoon": 1789526275039
+    },
+    {
+      "name": "nullIsland",
+      "lat": 0,
+      "lng": 0,
+      "when": 1774008000000,
+      "sunrise": 1773986730948,
+      "sunset": 1774030330791,
+      "dawn": 1773985490859,
+      "dusk": 1774031570880,
+      "solarNoon": 1774008530870
+    },
+    {
+      "name": "nullIsland",
+      "lat": 0,
+      "lng": 0,
+      "when": 1782043200000,
+      "sunrise": 1782021561853,
+      "sunset": 1782065197658,
+      "dawn": 1782020209700,
+      "dusk": 1782066549811,
+      "solarNoon": 1782043379756
+    },
+    {
+      "name": "nullIsland",
+      "lat": 0,
+      "lng": 0,
+      "when": 1789473600000,
+      "sunrise": 1789451604431,
+      "sunset": 1789495204853,
+      "dawn": 1789450362538,
+      "dusk": 1789496446746,
+      "solarNoon": 1789473404642
+    },
+    {
+      "name": "nullIsland",
+      "lat": 0,
+      "lng": 0,
+      "when": 1797854400000,
+      "sunrise": 1797832536978,
+      "sunset": 1797876172775,
+      "dawn": 1797831184848,
+      "dusk": 1797877524905,
+      "solarNoon": 1797854354877
+    },
+    {
+      "name": "nullIsland",
+      "lat": 0,
+      "lng": 0,
+      "when": 1789432200000,
+      "sunrise": 1789451604431,
+      "sunset": 1789495204853,
+      "dawn": 1789450362538,
+      "dusk": 1789496446746,
+      "solarNoon": 1789473404642
+    },
+    {
+      "name": "nullIsland",
+      "lat": 0,
+      "lng": 0,
+      "when": 1789515000000,
+      "sunrise": 1789451604431,
+      "sunset": 1789495204853,
+      "dawn": 1789450362538,
+      "dusk": 1789496446746,
+      "solarNoon": 1789473404642
+    },
+    {
+      "name": "fijiEast",
+      "lat": -17.8,
+      "lng": 179.9,
+      "when": 1774008000000,
+      "sunrise": 1773943521969,
+      "sunset": 1773987206316,
+      "dawn": 1773942219025,
+      "dusk": 1773988509260,
+      "solarNoon": 1773965364143
+    },
+    {
+      "name": "fijiEast",
+      "lat": -17.8,
+      "lng": 179.9,
+      "when": 1782043200000,
+      "sunrise": 1781980287001,
+      "sunset": 1782020108309,
+      "dawn": 1781978866227,
+      "dusk": 1782021529082,
+      "solarNoon": 1782000197655
+    },
+    {
+      "name": "fijiEast",
+      "lat": -17.8,
+      "lng": 179.9,
+      "when": 1789473600000,
+      "sunrise": 1789408682488,
+      "sunset": 1789451796853,
+      "dawn": 1789407378915,
+      "dusk": 1789453100426,
+      "solarNoon": 1789430239671
+    },
+    {
+      "name": "fijiEast",
+      "lat": -17.8,
+      "lng": 179.9,
+      "when": 1797854400000,
+      "sunrise": 1797787413338,
+      "sunset": 1797834915600,
+      "dawn": 1797785964628,
+      "dusk": 1797836364310,
+      "solarNoon": 1797811164469
+    },
+    {
+      "name": "fijiEast",
+      "lat": -17.8,
+      "lng": 179.9,
+      "when": 1789432200000,
+      "sunrise": 1789408682488,
+      "sunset": 1789451796853,
+      "dawn": 1789407378915,
+      "dusk": 1789453100426,
+      "solarNoon": 1789430239671
+    },
+    {
+      "name": "fijiEast",
+      "lat": -17.8,
+      "lng": 179.9,
+      "when": 1789515000000,
+      "sunrise": 1789495030758,
+      "sunset": 1789538204411,
+      "dawn": 1789493727531,
+      "dusk": 1789539507638,
+      "solarNoon": 1789516617584
+    },
+    {
+      "name": "fijiWest",
+      "lat": -17.8,
+      "lng": -179.9,
+      "when": 1774008000000,
+      "sunrise": 1773943473963,
+      "sunset": 1773987158343,
+      "dawn": 1773942171018,
+      "dusk": 1773988461287,
+      "solarNoon": 1773965316153
+    },
+    {
+      "name": "fijiWest",
+      "lat": -17.8,
+      "lng": -179.9,
+      "when": 1782043200000,
+      "sunrise": 1781980238994,
+      "sunset": 1782020060302,
+      "dawn": 1781978818220,
+      "dusk": 1782021481076,
+      "solarNoon": 1782000149648
+    },
+    {
+      "name": "fijiWest",
+      "lat": -17.8,
+      "lng": -179.9,
+      "when": 1789473600000,
+      "sunrise": 1789408634517,
+      "sunset": 1789451748849,
+      "dawn": 1789407330944,
+      "dusk": 1789453052422,
+      "solarNoon": 1789430191683
+    },
+    {
+      "name": "fijiWest",
+      "lat": -17.8,
+      "lng": -179.9,
+      "when": 1797854400000,
+      "sunrise": 1797787365322,
+      "sunset": 1797834867584,
+      "dawn": 1797785916612,
+      "dusk": 1797836316294,
+      "solarNoon": 1797811116453
+    },
+    {
+      "name": "fijiWest",
+      "lat": -17.8,
+      "lng": -179.9,
+      "when": 1789432200000,
+      "sunrise": 1789408634517,
+      "sunset": 1789451748849,
+      "dawn": 1789407330944,
+      "dusk": 1789453052422,
+      "solarNoon": 1789430191683
+    },
+    {
+      "name": "fijiWest",
+      "lat": -17.8,
+      "lng": -179.9,
+      "when": 1789515000000,
+      "sunrise": 1789494982786,
+      "sunset": 1789538156407,
+      "dawn": 1789493679559,
+      "dusk": 1789539459634,
+      "solarNoon": 1789516569597
+    },
+    {
+      "name": "tromso",
+      "lat": 69.6492,
+      "lng": 18.9553,
+      "when": 1774008000000,
+      "sunrise": 1773981963615,
+      "sunset": 1774026001537,
+      "dawn": 1773978347707,
+      "dusk": 1774029617445,
+      "solarNoon": 1774003982576
+    },
+    {
+      "name": "tromso",
+      "lat": 69.6492,
+      "lng": 18.9553,
+      "when": 1782043200000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1782038829841
+    },
+    {
+      "name": "tromso",
+      "lat": 69.6492,
+      "lng": 18.9553,
+      "when": 1789473600000,
+      "sunrise": 1789444651279,
+      "sunset": 1789493061787,
+      "dawn": 1789440876888,
+      "dusk": 1789496836177,
+      "solarNoon": 1789468856533
+    },
+    {
+      "name": "tromso",
+      "lat": 69.6492,
+      "lng": 18.9553,
+      "when": 1797854400000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": 1797841946120,
+      "dusk": 1797857662051,
+      "solarNoon": 1797849804086
+    },
+    {
+      "name": "tromso",
+      "lat": 69.6492,
+      "lng": 18.9553,
+      "when": 1789432200000,
+      "sunrise": 1789444651279,
+      "sunset": 1789493061787,
+      "dawn": 1789440876888,
+      "dusk": 1789496836177,
+      "solarNoon": 1789468856533
+    },
+    {
+      "name": "tromso",
+      "lat": 69.6492,
+      "lng": 18.9553,
+      "when": 1789515000000,
+      "sunrise": 1789531283237,
+      "sunset": 1789579185601,
+      "dawn": 1789527534234,
+      "dusk": 1789582934603,
+      "solarNoon": 1789555234419
+    },
+    {
+      "name": "mcmurdo",
+      "lat": -77.846,
+      "lng": 166.676,
+      "when": 1774008000000,
+      "sunrise": 1773945535885,
+      "sunset": 1773991538559,
+      "dawn": 1773939269386,
+      "dusk": 1773997805058,
+      "solarNoon": 1773968537222
+    },
+    {
+      "name": "mcmurdo",
+      "lat": -77.846,
+      "lng": 166.676,
+      "when": 1782043200000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1782003371864
+    },
+    {
+      "name": "mcmurdo",
+      "lat": -77.846,
+      "lng": 166.676,
+      "when": 1789473600000,
+      "sunrise": 1789414524013,
+      "sunset": 1789452301228,
+      "dawn": 1789408589953,
+      "dusk": 1789458235288,
+      "solarNoon": 1789433412621
+    },
+    {
+      "name": "mcmurdo",
+      "lat": -77.846,
+      "lng": 166.676,
+      "when": 1797854400000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1797814339288
+    },
+    {
+      "name": "mcmurdo",
+      "lat": -77.846,
+      "lng": 166.676,
+      "when": 1789432200000,
+      "sunrise": 1789414524013,
+      "sunset": 1789452301228,
+      "dawn": 1789408589953,
+      "dusk": 1789458235288,
+      "solarNoon": 1789433412621
+    },
+    {
+      "name": "mcmurdo",
+      "lat": -77.846,
+      "lng": 166.676,
+      "when": 1789515000000,
+      "sunrise": 1789500465252,
+      "sunset": 1789539115812,
+      "dawn": 1789494526713,
+      "dusk": 1789545054351,
+      "solarNoon": 1789519790532
+    },
+    {
+      "name": "northPole",
+      "lat": 90,
+      "lng": 0,
+      "when": 1774008000000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1774008530870
+    },
+    {
+      "name": "northPole",
+      "lat": 90,
+      "lng": 0,
+      "when": 1782043200000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1782043379756
+    },
+    {
+      "name": "northPole",
+      "lat": 90,
+      "lng": 0,
+      "when": 1789473600000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1789473404642
+    },
+    {
+      "name": "northPole",
+      "lat": 90,
+      "lng": 0,
+      "when": 1797854400000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1797854354877
+    },
+    {
+      "name": "northPole",
+      "lat": 90,
+      "lng": 0,
+      "when": 1789432200000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1789473404642
+    },
+    {
+      "name": "northPole",
+      "lat": 90,
+      "lng": 0,
+      "when": 1789515000000,
+      "sunrise": null,
+      "sunset": null,
+      "dawn": null,
+      "dusk": null,
+      "solarNoon": 1789473404642
+    }
+  ],
+  "durations": [
+    {
+      "ms": -5000,
+      "text": "0m"
+    },
+    {
+      "ms": 0,
+      "text": "0m"
+    },
+    {
+      "ms": 1,
+      "text": "0m"
+    },
+    {
+      "ms": 29999,
+      "text": "0m"
+    },
+    {
+      "ms": 30000,
+      "text": "1m"
+    },
+    {
+      "ms": 59999,
+      "text": "1m"
+    },
+    {
+      "ms": 60000,
+      "text": "1m"
+    },
+    {
+      "ms": 89999,
+      "text": "1m"
+    },
+    {
+      "ms": 90000,
+      "text": "2m"
+    },
+    {
+      "ms": 3599999,
+      "text": "60m"
+    },
+    {
+      "ms": 3600000,
+      "text": "1h 0m"
+    },
+    {
+      "ms": 5400000,
+      "text": "1h 30m"
+    },
+    {
+      "ms": 45296000,
+      "text": "12h 35m"
+    },
+    {
+      "ms": 86400000,
+      "text": "24h 0m"
+    },
+    {
+      "ms": 90061000,
+      "text": "25h 1m"
+    }
+  ]
+}

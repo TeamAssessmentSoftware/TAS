@@ -1,0 +1,1120 @@
+{
+  "_generator": "scripts/extract-vectors.mjs (scripts/vectors/gnss.mjs)",
+  "_source": "app/src/external-gnss.js: createExternalGnss, detectBaudRate",
+  "_note": "Each scenario drives the REAL createExternalGnss with a fake transport, clock and timer. Per step: what the subscriber was sent, which alerts fired, the state and lastFixAt after.",
+  "constants": {
+    "fixTimeoutMs": 12000,
+    "firstFixTimeoutMs": 45000,
+    "baudProbeMs": 2500,
+    "commonBaudRates": [
+      9600,
+      38400,
+      4800,
+      19200,
+      57600,
+      115200
+    ]
+  },
+  "feeds": [
+    {
+      "name": "a GGA-only receiver goes live, stamped on arrival",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+          "emitted": [
+            {
+              "timestamp": 1000,
+              "timestampSource": "received",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": 592.3,
+              "speed": null,
+              "heading": null,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 2000,
+          "do": "data",
+          "chunk": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+          "emitted": [
+            {
+              "timestamp": 2000,
+              "timestampSource": "received",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": 592.3,
+              "speed": null,
+              "heading": null,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 2000
+        }
+      ]
+    },
+    {
+      "name": "an epoch that fills in across RMC then GGA emits twice, the second with altitude",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426119000,
+              "timestampSource": "gnss",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": null,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "invalid",
+              "hdop": null
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 1010,
+          "do": "data",
+          "chunk": "$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426119000,
+              "timestampSource": "gnss",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": 592.3,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1010
+        }
+      ]
+    },
+    {
+      "name": "an unchanged fix is not re-emitted, so a dead cable cannot look live",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426119000,
+              "timestampSource": "gnss",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": null,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "invalid",
+              "hdop": null
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 1500,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n",
+          "emitted": [],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 2000,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n",
+          "emitted": [],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        }
+      ]
+    },
+    {
+      "name": "silence after a fix is stale once, and a new fix makes it live again",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426119000,
+              "timestampSource": "gnss",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": 592.3,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 2000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 13000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 13001,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [
+            {
+              "code": "EXTERNAL_GNSS_STALE",
+              "sinceMs": 12001
+            }
+          ],
+          "state": "stale",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 14000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "stale",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 16000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "stale",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 17000,
+          "do": "data",
+          "chunk": "$GPRMC,123520,A,4807.040,N,01131.002,E,022.4,084.4,230394,003.1,W*6D\r\n$GPGGA,123520,4807.040,N,01131.002,E,1,08,0.9,545.6,M,46.9,M,,*42\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426120000,
+              "timestampSource": "gnss",
+              "latitude": 48.117333333333335,
+              "longitude": 11.5167,
+              "altitude": 592.5,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 17000
+        },
+        {
+          "at": 18000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 17000
+        }
+      ]
+    },
+    {
+      "name": "a receiver with no sky never produces a fix and is called out after 45 s",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPGGA,123519,4807.038,N,01131.000,E,0,00,,,M,,M,,*52\r\n",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 44000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 45000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 45001,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [
+            {
+              "code": "EXTERNAL_GNSS_NO_FIX",
+              "sinceMs": 45001
+            }
+          ],
+          "state": "stale",
+          "lastFixAt": null
+        },
+        {
+          "at": 47000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "stale",
+          "lastFixAt": null
+        }
+      ]
+    },
+    {
+      "name": "losing sky after a fix is stale, not a frozen dot",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426119000,
+              "timestampSource": "gnss",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": 592.3,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 2000,
+          "do": "data",
+          "chunk": "$GPRMC,123521,V,4807.040,N,01131.002,E,,,230394,,*0C\r\n",
+          "emitted": [],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 10000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 14000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [
+            {
+              "code": "EXTERNAL_GNSS_STALE",
+              "sinceMs": 13000
+            }
+          ],
+          "state": "stale",
+          "lastFixAt": 1000
+        }
+      ]
+    },
+    {
+      "name": "garbage at the wrong baud rate is no fix, then no-fix",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 500,
+          "do": "data",
+          "chunk": "\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã\u0001Ã",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 46000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [
+            {
+              "code": "EXTERNAL_GNSS_NO_FIX",
+              "sinceMs": 46000
+            }
+          ],
+          "state": "stale",
+          "lastFixAt": null
+        }
+      ]
+    },
+    {
+      "name": "disconnect forgets the fix, and a reconnect starts the first-fix clock again",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426119000,
+              "timestampSource": "gnss",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": 592.3,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 2000,
+          "do": "disconnect",
+          "emitted": [],
+          "alerts": [],
+          "state": "idle",
+          "lastFixAt": null
+        },
+        {
+          "at": 2500,
+          "do": "subscribe",
+          "emitted": [],
+          "alerts": [],
+          "handedOnSubscribe": null,
+          "state": "idle",
+          "lastFixAt": null
+        },
+        {
+          "at": 3000,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 3100,
+          "do": "subscribe",
+          "emitted": [],
+          "alerts": [],
+          "handedOnSubscribe": null,
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 20000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 48001,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [
+            {
+              "code": "EXTERNAL_GNSS_NO_FIX",
+              "sinceMs": 45001
+            }
+          ],
+          "state": "stale",
+          "lastFixAt": null
+        }
+      ]
+    },
+    {
+      "name": "a late subscriber is handed the current fix at once",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426119000,
+              "timestampSource": "gnss",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": 592.3,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 1200,
+          "do": "subscribe",
+          "emitted": [],
+          "alerts": [],
+          "handedOnSubscribe": {
+            "timestamp": 764426119000,
+            "timestampSource": "gnss",
+            "latitude": 48.1173,
+            "longitude": 11.516666666666667,
+            "altitude": 592.3,
+            "speed": 11.523555555555555,
+            "heading": 84.4,
+            "quality": "gps",
+            "hdop": 0.9
+          },
+          "state": "live",
+          "lastFixAt": 1000
+        }
+      ]
+    },
+    {
+      "name": "a transport error is reported and does not stop the watchdog",
+      "steps": [
+        {
+          "at": 0,
+          "do": "connect",
+          "emitted": [],
+          "alerts": [],
+          "state": "connecting",
+          "lastFixAt": null
+        },
+        {
+          "at": 1000,
+          "do": "data",
+          "chunk": "$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A\r\n$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n",
+          "emitted": [
+            {
+              "timestamp": 764426119000,
+              "timestampSource": "gnss",
+              "latitude": 48.1173,
+              "longitude": 11.516666666666667,
+              "altitude": 592.3,
+              "speed": 11.523555555555555,
+              "heading": 84.4,
+              "quality": "gps",
+              "hdop": 0.9
+            }
+          ],
+          "alerts": [],
+          "state": "live",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 2000,
+          "do": "error",
+          "message": "device disconnected",
+          "emitted": [],
+          "alerts": [
+            {
+              "code": null,
+              "sinceMs": null
+            }
+          ],
+          "state": "error",
+          "lastFixAt": 1000
+        },
+        {
+          "at": 14000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [
+            {
+              "code": "EXTERNAL_GNSS_STALE",
+              "sinceMs": 13000
+            }
+          ],
+          "state": "stale",
+          "lastFixAt": 1000
+        }
+      ]
+    },
+    {
+      "name": "ticks before any connect do nothing",
+      "steps": [
+        {
+          "at": 0,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "idle",
+          "lastFixAt": null
+        },
+        {
+          "at": 100000,
+          "do": "tick",
+          "emitted": [],
+          "alerts": [],
+          "state": "idle",
+          "lastFixAt": null
+        }
+      ]
+    }
+  ],
+  "sweeps": [
+    {
+      "name": "found at the first rate",
+      "script": [
+        {
+          "rate": 9600,
+          "sentences": 3,
+          "bytes": 240
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 0
+        }
+      ],
+      "outcome": "found",
+      "rate": 9600,
+      "tried": [
+        {
+          "rate": 9600,
+          "sentences": 3,
+          "bytes": 240,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "name": "found at the third rate after garbage at the first two",
+      "script": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 900
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 300
+        },
+        {
+          "rate": 4800,
+          "sentences": 2,
+          "bytes": 150
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 0
+        }
+      ],
+      "outcome": "found",
+      "rate": 4800,
+      "tried": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 900,
+          "failed": false
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 300,
+          "failed": false
+        },
+        {
+          "rate": 4800,
+          "sentences": 2,
+          "bytes": 150,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "name": "bytes everywhere but no sentence is garbage",
+      "script": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 512
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 512
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 512
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 512
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 512
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 512
+        }
+      ],
+      "outcome": "garbage",
+      "rate": null,
+      "tried": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 512,
+          "failed": false
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 512,
+          "failed": false
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 512,
+          "failed": false
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 512,
+          "failed": false
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 512,
+          "failed": false
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 512,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "name": "nothing anywhere is silent",
+      "script": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 0
+        }
+      ],
+      "outcome": "silent",
+      "rate": null,
+      "tried": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "name": "a rate that cannot open is a data point, not the end",
+      "script": [
+        {
+          "rate": 9600,
+          "throws": true
+        },
+        {
+          "rate": 38400,
+          "sentences": 5,
+          "bytes": 400
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 0
+        }
+      ],
+      "outcome": "found",
+      "rate": 38400,
+      "tried": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": true
+        },
+        {
+          "rate": 38400,
+          "sentences": 5,
+          "bytes": 400,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "name": "every rate throws is silent",
+      "script": [
+        {
+          "rate": 9600,
+          "throws": true
+        },
+        {
+          "rate": 38400,
+          "throws": true
+        },
+        {
+          "rate": 4800,
+          "throws": true
+        },
+        {
+          "rate": 19200,
+          "throws": true
+        },
+        {
+          "rate": 57600,
+          "throws": true
+        },
+        {
+          "rate": 115200,
+          "throws": true
+        }
+      ],
+      "outcome": "silent",
+      "rate": null,
+      "tried": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": true
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": true
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": true
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": true
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": true
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": true
+        }
+      ]
+    },
+    {
+      "name": "garbage at one rate then silence is still garbage",
+      "script": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 12
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 0
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 0
+        }
+      ],
+      "outcome": "garbage",
+      "rate": null,
+      "tried": [
+        {
+          "rate": 9600,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 38400,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 4800,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 19200,
+          "sentences": 0,
+          "bytes": 12,
+          "failed": false
+        },
+        {
+          "rate": 57600,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        },
+        {
+          "rate": 115200,
+          "sentences": 0,
+          "bytes": 0,
+          "failed": false
+        }
+      ]
+    }
+  ]
+}

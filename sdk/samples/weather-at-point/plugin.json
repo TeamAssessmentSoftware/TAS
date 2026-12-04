@@ -1,0 +1,12 @@
+{
+  "$schema": "../../plugin.schema.json",
+  "id": "sample.weather",
+  "name": "Weather at a Point",
+  "version": "1.0.0",
+  "author": "Samples",
+  "description": "Pick a point and read the wind, gusts and temperature there now (Open-Meteo, free, no key).",
+  "main": "main.js",
+  "icon": "air",
+  "apiLevel": 1,
+  "hosts": ["api.open-meteo.com"]
+}

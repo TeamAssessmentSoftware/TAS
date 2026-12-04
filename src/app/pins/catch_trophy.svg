@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="88" viewBox="0 0 72 88" role="img" aria-label="Trophy marker, high visibility">
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="none" stroke="#0A0A0A" stroke-width="8.0" stroke-linejoin="round"/>
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linejoin="round"/>
+  <path d="M36 4 C19 4 7 17 7 34 C7 57 36 84 36 84 C36 84 65 57 65 34 C65 17 53 4 36 4 Z" fill="#0A0A0A"/>
+  <g><path d="M27 22 H45 V33 C45 40 41 44 36 44 C31 44 27 40 27 33 Z" fill="white"/><path d="M27 27 H20 C20 35 24 39 29 39" stroke="white" stroke-width="3.91" stroke-linecap="round" fill="none"/><path d="M45 27 H52 C52 35 48 39 43 39" stroke="white" stroke-width="3.91" stroke-linecap="round" fill="none"/><line x1="36" y1="44" x2="36" y2="51" stroke="white" stroke-width="4.14" stroke-linecap="round"/><line x1="29" y1="52" x2="43" y2="52" stroke="white" stroke-width="4.14" stroke-linecap="round"/></g>
+</svg>

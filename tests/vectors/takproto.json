@@ -1,0 +1,17 @@
+{
+  "source": "GolangTAKServer internal/takproto Marshal and MeshFrame (TAK-Backend 0d916e3)",
+  "cases": [
+    {
+      "name": "atak position",
+      "xml": "<event version=\"2.0\" uid=\"ANDROID-abc\" type=\"a-f-G-U-C\" how=\"m-g\" time=\"2026-01-02T03:04:05.123Z\" start=\"2026-01-02T03:04:05.123Z\" stale=\"2026-01-02T03:10:05.123Z\" access=\"Undefined\"><point lat=\"40.123456\" lon=\"-105.654321\" hae=\"1600.5\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><takv os=\"34\" version=\"5.4.0.16\" device=\"PIXEL\" platform=\"ATAK-CIV\"/><contact endpoint=\"*:-1:stcp\" callsign=\"ALPHA\"/><uid Droid=\"ALPHA\"/><precisionlocation altsrc=\"GPS\" geopointsrc=\"GPS\"/><__group role=\"Team Member\" name=\"Cyan\"/><status battery=\"88\"/><track course=\"123.4\" speed=\"1.5\"/></detail></event>",
+      "message_hex": "12f1010a09612d662d472d552d431209556e646566696e65642a0b414e44524f49442d61626330839aa6e5b73338839aa6e5b73340c396bce5b7334a036d2d67515b3ffd67cd0f44405981053065e0695ac061000000000002994069000000e0cf12634171000000e0cf1263417a84010a143c7569642044726f69643d22414c504841222f3e12120a092a3a2d313a737463701205414c5048411a130a044379616e120b5465616d204d656d626572220a0a0347505312034750532a020858321f0a05504958454c12084154414b2d4349561a0233342208352e342e302e31363a1209000000000000f83f119a99999999d95e40",
+      "mesh_hex": "bf01bf12f1010a09612d662d472d552d431209556e646566696e65642a0b414e44524f49442d61626330839aa6e5b73338839aa6e5b73340c396bce5b7334a036d2d67515b3ffd67cd0f44405981053065e0695ac061000000000002994069000000e0cf12634171000000e0cf1263417a84010a143c7569642044726f69643d22414c504841222f3e12120a092a3a2d313a737463701205414c5048411a130a044379616e120b5465616d204d656d626572220a0a0347505312034750532a020858321f0a05504958454c12084154414b2d4349561a0233342208352e342e302e31363a1209000000000000f83f119a99999999d95e40"
+    },
+    {
+      "name": "non-conforming detail",
+      "xml": "<event uid=\"u\" type=\"a-f-G\"><detail><contact callsign=\"A\" phone=\"123\"/><status battery=\"88\" readiness=\"true\"/><track speed=\"x\" course=\"1\"/><takv platform=\"WinTAK\"/></detail></event>",
+      "normalized_xml": "<event version=\"2.0\" uid=\"u\" type=\"a-f-G\" how=\"\" time=\"2026-10-14T09:07:35.495Z\" start=\"2026-10-14T09:07:35.495Z\" stale=\"2026-10-14T09:09:35.495Z\"><point lat=\"0.0\" lon=\"0.0\" hae=\"9999999.0\" ce=\"9999999.0\" le=\"9999999.0\"/><detail><contact callsign=\"A\" phone=\"123\"/><status battery=\"88\" readiness=\"true\"/><track speed=\"x\" course=\"1\"/><takv platform=\"WinTAK\"/></detail></event>",
+      "message_hex": "12c0010a05612d662d472a017530c78babcd933438c78babcd93344087b5b2cd933461000000e0cf12634169000000e0cf12634171000000e0cf1263417a83010a80013c636f6e746163742063616c6c7369676e3d2241222070686f6e653d22313233222f3e3c73746174757320626174746572793d223838222072656164696e6573733d2274727565222f3e3c747261636b2073706565643d22782220636f757273653d2231222f3e3c74616b7620706c6174666f726d3d2257696e54414b222f3e"
+    }
+  ]
+}

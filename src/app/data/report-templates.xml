@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reports>
+    <report type="Surveillance">
+        <section title="Observation" role="All">
+            <option required="true" type="dateTime" title="Time Observed"/>
+            <list required="true" title="How Long">
+                <option title="Brief"/>
+                <option title="Ongoing"/>
+                <section title="Measured">
+                    <option type="time" title="Duration"/>
+                </section>
+            </list>
+            <list title="Kind of Surveillance">
+                <option title="Open"/>
+                <option title="Covert"/>
+            </list>
+            <list title="How It Was Spotted" multiple="true">
+                <option title="Seen Repeatedly"/>
+                <option title="Followed"/>
+                <option title="Told by Someone"/>
+            </list>
+            <list title="Watcher">
+                <section title="Fixed Position">
+                    <option type="geometry" title="Position"/>
+                    <option type="rangeBearing" title="Range &amp; Bearing from You"/>
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="On Foot">
+                    <option type="geometry" title="Last Seen"/>
+                    <option type="rangeBearing" title="Range &amp; Bearing from You"/>
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Vehicle">
+                    <option type="geometry" title="Last Seen"/>
+                    <list title="Body">
+                        <option title="Car"/>
+                        <option title="SUV"/>
+                        <option title="Van"/>
+                        <option title="Pickup"/>
+                        <option title="Truck"/>
+                        <option title="Motorcycle"/>
+                        <option title="Other"/>
+                    </list>
+                    <list title="Colour">
+                        <option title="Black"/>
+                        <option title="White"/>
+                        <option title="Silver"/>
+                        <option title="Grey"/>
+                        <option title="Red"/>
+                        <option title="Blue"/>
+                        <option title="Green"/>
+                        <option title="Other"/>
+                    </list>
+                    <option type="string" title="Plate"/>
+                    <option type="number" title="People Inside"/>
+                </section>
+                <section title="Aircraft">
+                    <option type="geometry" title="Last Seen"/>
+                    <list title="Crew">
+                        <option title="Crewed"/>
+                        <option title="Uncrewed"/>
+                    </list>
+                    <option type="string" title="Description"/>
+                </section>
+            </list>
+            <option type="route" title="Route Taken"/>
+            <option type="string" title="Remarks"/>
+        </section>
+        <section title="Assessment" role="Admin">
+            <list title="Threat To" multiple="true">
+                <option title="People"/>
+                <option title="The Task"/>
+                <option title="Property"/>
+            </list>
+            <option type="string" title="Assessment Notes"/>
+        </section>
+    </report>
+    <report type="Collection">
+        <section title="Observation" role="All">
+            <option required="true" type="dateTime" title="Time Observed"/>
+            <list required="true" title="How Long">
+                <option title="Brief"/>
+                <option title="Ongoing"/>
+                <section title="Measured">
+                    <option type="time" title="Duration"/>
+                </section>
+            </list>
+            <list title="Method" multiple="true">
+                <section title="Technical">
+                    <list title="Means" multiple="true">
+                        <option title="Audio"/>
+                        <option title="Video"/>
+                        <option title="Signals"/>
+                        <option title="Network"/>
+                    </list>
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="In Person">
+                    <list title="Approach" multiple="true">
+                        <option title="Questioning"/>
+                        <option title="Flattery"/>
+                        <option title="Shared Interest"/>
+                        <option title="Pretext"/>
+                        <option title="Other"/>
+                    </list>
+                    <option type="string" title="Description"/>
+                </section>
+            </list>
+            <section title="Where">
+                <option type="geometry" title="Location"/>
+                <option type="rangeBearing" title="Range &amp; Bearing from You"/>
+                <option type="string" title="Location Description"/>
+            </section>
+            <option type="route" title="Route Taken"/>
+            <option type="string" title="Remarks"/>
+        </section>
+        <section title="Assessment" role="Admin">
+            <list title="Threat To" multiple="true">
+                <option title="People"/>
+                <option title="The Task"/>
+                <option title="Property"/>
+            </list>
+            <option type="string" title="Assessment Notes"/>
+        </section>
+    </report>
+    <report type="Suspicious Activity">
+        <section title="Observation" role="All">
+            <option required="true" type="dateTime" title="Time Observed"/>
+            <list required="true" title="How Long">
+                <option title="Brief"/>
+                <option title="Ongoing"/>
+                <section title="Measured">
+                    <option type="time" title="Duration"/>
+                </section>
+            </list>
+            <list title="Activity" multiple="true">
+                <section title="Loitering">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Photography">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Trespass">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Tampering">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Theft">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Cyber">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Other">
+                    <option type="string" title="Description"/>
+                </section>
+            </list>
+            <option type="geometry" title="Activity Location"/>
+            <option type="rangeBearing" title="Range &amp; Bearing from You"/>
+            <option type="string" title="Remarks"/>
+        </section>
+        <section title="Assessment" role="Admin">
+            <list title="Threat To" multiple="true">
+                <option title="People"/>
+                <option title="The Task"/>
+                <option title="Property"/>
+            </list>
+            <option type="string" title="Assessment Notes"/>
+        </section>
+    </report>
+    <report type="Atmospherics">
+        <section title="Observation" role="All">
+            <option required="true" type="dateTime" title="Time Observed"/>
+            <list required="true" title="Mood">
+                <option title="Calm"/>
+                <option title="Uneasy"/>
+                <option title="Tense"/>
+                <option title="Hostile"/>
+            </list>
+            <list title="Topic" multiple="true">
+                <section title="Security Forces">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Officials">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Crime">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Media">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Local People">
+                    <option type="string" title="Description"/>
+                </section>
+                <section title="Other">
+                    <option type="string" title="Description"/>
+                </section>
+            </list>
+            <section title="Where">
+                <option type="geometry" title="Location"/>
+                <option type="rangeBearing" title="Range &amp; Bearing from You"/>
+                <option type="string" title="Location Description"/>
+            </section>
+            <option type="string" title="Remarks"/>
+        </section>
+        <section title="Assessment" role="Admin">
+            <list title="Threat To" multiple="true">
+                <option title="People"/>
+                <option title="The Task"/>
+                <option title="Property"/>
+            </list>
+            <option type="string" title="Assessment Notes"/>
+        </section>
+    </report>
+    <report type="Other">
+        <section title="Observation" role="All">
+            <option required="true" type="dateTime" title="Time Observed"/>
+            <list required="true" title="How Long">
+                <option title="Brief"/>
+                <option title="Ongoing"/>
+                <section title="Measured">
+                    <option type="time" title="Duration"/>
+                </section>
+            </list>
+            <option type="geometry" title="Location"/>
+            <option type="rangeBearing" title="Range &amp; Bearing from You"/>
+            <option type="string" title="Location Description"/>
+            <option type="string" title="What Happened"/>
+            <option type="string" title="Remarks"/>
+        </section>
+        <section title="Assessment" role="Admin">
+            <list title="Threat To" multiple="true">
+                <option title="People"/>
+                <option title="The Task"/>
+                <option title="Property"/>
+            </list>
+            <option type="string" title="Assessment Notes"/>
+        </section>
+    </report>
+</reports>

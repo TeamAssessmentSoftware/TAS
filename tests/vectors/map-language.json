@@ -1,0 +1,328 @@
+{
+  "_source": "app/src/map-language.js",
+  "defaultLang": "local",
+  "languages": [
+    {
+      "code": "local",
+      "label": "Local names",
+      "native": "",
+      "shortbread": true
+    },
+    {
+      "code": "en",
+      "label": "English",
+      "native": "English",
+      "shortbread": true
+    },
+    {
+      "code": "de",
+      "label": "German",
+      "native": "Deutsch",
+      "shortbread": true
+    },
+    {
+      "code": "fr",
+      "label": "French",
+      "native": "Français",
+      "shortbread": false
+    },
+    {
+      "code": "es",
+      "label": "Spanish",
+      "native": "Español",
+      "shortbread": false
+    },
+    {
+      "code": "it",
+      "label": "Italian",
+      "native": "Italiano",
+      "shortbread": false
+    },
+    {
+      "code": "pt",
+      "label": "Portuguese",
+      "native": "Português",
+      "shortbread": false
+    },
+    {
+      "code": "nl",
+      "label": "Dutch",
+      "native": "Nederlands",
+      "shortbread": false
+    },
+    {
+      "code": "pl",
+      "label": "Polish",
+      "native": "Polski",
+      "shortbread": false
+    },
+    {
+      "code": "ru",
+      "label": "Russian",
+      "native": "Русский",
+      "shortbread": false
+    },
+    {
+      "code": "uk",
+      "label": "Ukrainian",
+      "native": "Українська",
+      "shortbread": false
+    }
+  ],
+  "textField": [
+    {
+      "code": "local",
+      "expression": [
+        "get",
+        "name"
+      ]
+    },
+    {
+      "code": "en",
+      "expression": [
+        "coalesce",
+        [
+          "get",
+          "name:en"
+        ],
+        [
+          "get",
+          "name_en"
+        ],
+        [
+          "get",
+          "name"
+        ]
+      ]
+    },
+    {
+      "code": "de",
+      "expression": [
+        "coalesce",
+        [
+          "get",
+          "name:de"
+        ],
+        [
+          "get",
+          "name_de"
+        ],
+        [
+          "get",
+          "name"
+        ]
+      ]
+    },
+    {
+      "code": "fr",
+      "expression": [
+        "coalesce",
+        [
+          "get",
+          "name:fr"
+        ],
+        [
+          "get",
+          "name_fr"
+        ],
+        [
+          "get",
+          "name"
+        ]
+      ]
+    },
+    {
+      "code": "ru",
+      "expression": [
+        "coalesce",
+        [
+          "get",
+          "name:ru"
+        ],
+        [
+          "get",
+          "name_ru"
+        ],
+        [
+          "get",
+          "name"
+        ]
+      ]
+    },
+    {
+      "code": "uk",
+      "expression": [
+        "coalesce",
+        [
+          "get",
+          "name:uk"
+        ],
+        [
+          "get",
+          "name_uk"
+        ],
+        [
+          "get",
+          "name"
+        ]
+      ]
+    },
+    {
+      "code": "xx",
+      "expression": [
+        "get",
+        "name"
+      ]
+    },
+    {
+      "code": null,
+      "expression": [
+        "get",
+        "name"
+      ]
+    }
+  ],
+  "autoLang": [
+    {
+      "preferred": [
+        "de-CH",
+        "en-US"
+      ],
+      "expected": "de"
+    },
+    {
+      "preferred": [
+        "en-GB"
+      ],
+      "expected": "en"
+    },
+    {
+      "preferred": [
+        "zh-Hans",
+        "ja"
+      ],
+      "expected": "local"
+    },
+    {
+      "preferred": [
+        "local"
+      ],
+      "expected": "local"
+    },
+    {
+      "preferred": [],
+      "expected": "local"
+    },
+    {
+      "preferred": [
+        "UK"
+      ],
+      "expected": "uk"
+    },
+    {
+      "preferred": [
+        "fr_CA"
+      ],
+      "expected": "fr"
+    }
+  ],
+  "referencesName": [
+    {
+      "expression": [
+        "get",
+        "name"
+      ],
+      "referencesName": true
+    },
+    {
+      "expression": [
+        "get",
+        "name:fr"
+      ],
+      "referencesName": true
+    },
+    {
+      "expression": [
+        "get",
+        "name_de"
+      ],
+      "referencesName": true
+    },
+    {
+      "expression": [
+        "get",
+        "name:zh-Hant"
+      ],
+      "referencesName": true
+    },
+    {
+      "expression": [
+        "get",
+        "name_status"
+      ],
+      "referencesName": false
+    },
+    {
+      "expression": [
+        "get",
+        "name_prefix"
+      ],
+      "referencesName": false
+    },
+    {
+      "expression": [
+        "get",
+        "ref"
+      ],
+      "referencesName": false
+    },
+    {
+      "expression": [
+        "get",
+        "ele"
+      ],
+      "referencesName": false
+    },
+    {
+      "expression": [
+        "coalesce",
+        [
+          "get",
+          "name:fr"
+        ],
+        [
+          "get",
+          "name"
+        ]
+      ],
+      "referencesName": true
+    },
+    {
+      "expression": [
+        "concat",
+        [
+          "get",
+          "ref"
+        ],
+        " ",
+        [
+          "get",
+          "name"
+        ]
+      ],
+      "referencesName": true
+    },
+    {
+      "expression": "{name}",
+      "referencesName": true
+    },
+    {
+      "expression": "{name:fr}",
+      "referencesName": true
+    },
+    {
+      "expression": "{ref}",
+      "referencesName": false
+    }
+  ]
+}

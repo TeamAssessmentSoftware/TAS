@@ -1,0 +1,661 @@
+{
+  "generator": "scripts/vectors/plugin-manifest.mjs (app/src/plugins/manifest.js)",
+  "apiLevel": 4,
+  "permissions": [
+    {
+      "name": "network",
+      "description": "Reach the internet and other computers"
+    },
+    {
+      "name": "cot",
+      "description": "Send and read TAK (CoT) messages with ATAK, WinTAK, iTAK and your TAK server"
+    },
+    {
+      "name": "location",
+      "description": "Read this device's position"
+    },
+    {
+      "name": "files",
+      "description": "Open and save files you choose"
+    },
+    {
+      "name": "items",
+      "description": "Read, add, change and delete your map items (markers, lines and areas)"
+    },
+    {
+      "name": "devices",
+      "description": "Connect to radios and other devices over USB, the network or Bluetooth"
+    }
+  ],
+  "cases": [
+    {
+      "text": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "manifest": {
+        "id": "com.example.weather",
+        "name": "Weather",
+        "version": "1.2.0",
+        "author": "",
+        "description": "",
+        "homepage": "",
+        "icon": "",
+        "main": "main.js",
+        "apiLevel": 1,
+        "permissions": [
+          "network"
+        ],
+        "hosts": [
+          "api.open-meteo.com"
+        ]
+      },
+      "consentKey": "com.example.weather|network,|api.open-meteo.com,"
+    },
+    {
+      "text": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": {
+        "id": "local.trail-notes",
+        "name": "Trail Notes",
+        "version": "0.0.0",
+        "author": "",
+        "description": "",
+        "homepage": "",
+        "icon": "",
+        "main": "main.js",
+        "apiLevel": 1,
+        "permissions": [],
+        "hosts": []
+      },
+      "consentKey": "local.trail-notes||"
+    },
+    {
+      "text": "{\"id\":\"x\",\"name\":\"Short\"}",
+      "ok": false,
+      "errors": [
+        "\"id\" must be 2 to 64 characters of a-z, 0-9, '.', '-' or '_', starting with a letter or digit, for example \"com.example.weather\""
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"Bad Id\",\"name\":\"Bad\"}",
+      "ok": false,
+      "errors": [
+        "\"id\" must be 2 to 64 characters of a-z, 0-9, '.', '-' or '_', starting with a letter or digit, for example \"com.example.weather\""
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"-dash\",\"name\":\"Dash first\"}",
+      "ok": false,
+      "errors": [
+        "\"id\" must be 2 to 64 characters of a-z, 0-9, '.', '-' or '_', starting with a letter or digit, for example \"com.example.weather\""
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"a..b\",\"name\":\"Double dot\"}",
+      "ok": false,
+      "errors": [
+        "\"id\" must be 2 to 64 characters of a-z, 0-9, '.', '-' or '_', starting with a letter or digit, for example \"com.example.weather\""
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"\"}",
+      "ok": false,
+      "errors": [
+        "\"name\" is required"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Main outside\",\"main\":\"../main.js\"}",
+      "ok": false,
+      "errors": [
+        "\"main\" must be a file inside the plugin's folder"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Main absolute\",\"main\":\"/etc/main.js\"}",
+      "ok": false,
+      "errors": [
+        "\"main\" must be a file inside the plugin's folder"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Main drive\",\"main\":\"C:main.js\"}",
+      "ok": false,
+      "errors": [
+        "\"main\" must be a file inside the plugin's folder"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Icon outside\",\"icon\":\"../icon.svg\"}",
+      "ok": false,
+      "errors": [
+        "\"icon\" must be a file inside the plugin's folder, or one of the app's icon names"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Icon name\",\"icon\":\"air\"}",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": {
+        "id": "ok.id",
+        "name": "Icon name",
+        "version": "0.0.0",
+        "author": "",
+        "description": "",
+        "homepage": "",
+        "icon": "air",
+        "main": "main.js",
+        "apiLevel": 1,
+        "permissions": [],
+        "hosts": []
+      },
+      "consentKey": "ok.id||"
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Level zero\",\"apiLevel\":0}",
+      "ok": false,
+      "errors": [
+        "\"apiLevel\" must be a whole number of 1 or more"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Level half\",\"apiLevel\":1.5}",
+      "ok": false,
+      "errors": [
+        "\"apiLevel\" must be a whole number of 1 or more"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Level text\",\"apiLevel\":\"2\"}",
+      "ok": false,
+      "errors": [
+        "\"apiLevel\" must be a whole number of 1 or more"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Level future\",\"apiLevel\":99}",
+      "ok": false,
+      "errors": [
+        "This plugin needs plugin API level 99; this app has level 4. Update the app to use it."
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Level two\",\"apiLevel\":2}",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": {
+        "id": "ok.id",
+        "name": "Level two",
+        "version": "0.0.0",
+        "author": "",
+        "description": "",
+        "homepage": "",
+        "icon": "",
+        "main": "main.js",
+        "apiLevel": 2,
+        "permissions": [],
+        "hosts": []
+      },
+      "consentKey": "ok.id||"
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Perms\",\"permissions\":[\"ITEMS\",\"cot\",\"files\",\"location\",\"teleport\",\"cot\"]}",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0",
+        "unknown permission \"teleport\" ignored"
+      ],
+      "manifest": {
+        "id": "ok.id",
+        "name": "Perms",
+        "version": "0.0.0",
+        "author": "",
+        "description": "",
+        "homepage": "",
+        "icon": "",
+        "main": "main.js",
+        "apiLevel": 1,
+        "permissions": [
+          "cot",
+          "location",
+          "files",
+          "items"
+        ],
+        "hosts": []
+      },
+      "consentKey": "ok.id|cot,location,files,items,|"
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Perms not list\",\"permissions\":\"network\"}",
+      "ok": false,
+      "errors": [
+        "\"permissions\" must be a list"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Perm not text\",\"permissions\":[7]}",
+      "ok": false,
+      "errors": [
+        "each permission must be a name in quotes"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": {
+        "id": "ok.id",
+        "name": "Hosts",
+        "version": "0.0.0",
+        "author": "",
+        "description": "",
+        "homepage": "",
+        "icon": "",
+        "main": "main.js",
+        "apiLevel": 1,
+        "permissions": [
+          "network"
+        ],
+        "hosts": [
+          "*.example.com",
+          "tiles.osm.org"
+        ]
+      },
+      "consentKey": "ok.id|network,|*.example.com,tiles.osm.org,"
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Hosts not list\",\"hosts\":\"example.com\"}",
+      "ok": false,
+      "errors": [
+        "\"hosts\" must be a list of host names"
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Bad host\",\"hosts\":[\"exa mple.com\",\".example.com\",\"*.\",\"good.example\"]}",
+      "ok": false,
+      "errors": [
+        "\"hosts\" entries must be host names such as \"api.example.com\" or \"*.example.com\"",
+        "\"hosts\" entries must be host names such as \"api.example.com\" or \"*.example.com\"",
+        "\"hosts\" entries must be host names such as \"api.example.com\" or \"*.example.com\""
+      ],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Everything\",\"version\":\"2.0.0\",\"author\":\"A\",\"description\":\"D\",\"homepage\":\"https://h\",\"icon\":\"icon.svg\",\"main\":\"lib/start.js\",\"apiLevel\":1,\"permissions\":[\"location\",\"network\",\"items\"],\"hosts\":[\"b.example\",\"a.example\"]}",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "manifest": {
+        "id": "ok.id",
+        "name": "Everything",
+        "version": "2.0.0",
+        "author": "A",
+        "description": "D",
+        "homepage": "https://h",
+        "icon": "icon.svg",
+        "main": "lib/start.js",
+        "apiLevel": 1,
+        "permissions": [
+          "network",
+          "location",
+          "items"
+        ],
+        "hosts": [
+          "b.example",
+          "a.example"
+        ]
+      },
+      "consentKey": "ok.id|network,location,items,|a.example,b.example,"
+    },
+    {
+      "text": "[]",
+      "ok": false,
+      "errors": [
+        "plugin.json must be a JSON object"
+      ],
+      "warnings": [],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "\"text\"",
+      "ok": false,
+      "errors": [
+        "plugin.json must be a JSON object"
+      ],
+      "warnings": [],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "null",
+      "ok": false,
+      "errors": [
+        "plugin.json must be a JSON object"
+      ],
+      "warnings": [],
+      "manifest": null,
+      "consentKey": null
+    },
+    {
+      "text": "{\"id\":\"ok.id\",\"name\":\"Number fields\",\"version\":3,\"author\":false}",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "\"version\" is missing; treated as 0.0.0"
+      ],
+      "manifest": {
+        "id": "ok.id",
+        "name": "Number fields",
+        "version": "0.0.0",
+        "author": "",
+        "description": "",
+        "homepage": "",
+        "icon": "",
+        "main": "main.js",
+        "apiLevel": 1,
+        "permissions": [],
+        "hosts": []
+      },
+      "consentKey": "ok.id||"
+    }
+  ],
+  "hostChecks": [
+    {
+      "manifest": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "host": "api.open-meteo.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "host": "API.OPEN-METEO.COM",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "host": "example.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "host": "a.example.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "host": "deep.a.example.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "host": "badexample.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "host": "tiles.osm.org",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"com.example.weather\",\"name\":\"Weather\",\"version\":\"1.2.0\",\"main\":\"main.js\",\"permissions\":[\"network\"],\"hosts\":[\"api.open-meteo.com\"]}",
+      "host": "evil.org",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "host": "api.open-meteo.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "host": "API.OPEN-METEO.COM",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "host": "example.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "host": "a.example.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "host": "deep.a.example.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "host": "badexample.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "host": "tiles.osm.org",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Hosts\",\"hosts\":[\"*.Example.com\",\"tiles.osm.org\"]}",
+      "host": "evil.org",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "host": "api.open-meteo.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "host": "API.OPEN-METEO.COM",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "host": "example.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "host": "a.example.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "host": "deep.a.example.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "host": "badexample.com",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "host": "tiles.osm.org",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"local.trail-notes\",\"name\":\"Trail Notes\"}",
+      "host": "evil.org",
+      "allowed": false
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Any\",\"permissions\":[\"network\"]}",
+      "host": "api.open-meteo.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Any\",\"permissions\":[\"network\"]}",
+      "host": "API.OPEN-METEO.COM",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Any\",\"permissions\":[\"network\"]}",
+      "host": "example.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Any\",\"permissions\":[\"network\"]}",
+      "host": "a.example.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Any\",\"permissions\":[\"network\"]}",
+      "host": "deep.a.example.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Any\",\"permissions\":[\"network\"]}",
+      "host": "badexample.com",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Any\",\"permissions\":[\"network\"]}",
+      "host": "tiles.osm.org",
+      "allowed": true
+    },
+    {
+      "manifest": "{\"id\":\"ok.id\",\"name\":\"Any\",\"permissions\":[\"network\"]}",
+      "host": "evil.org",
+      "allowed": true
+    }
+  ],
+  "versions": [
+    {
+      "a": "1.0.0",
+      "b": "1.0.0",
+      "result": 0
+    },
+    {
+      "a": "1.0.0",
+      "b": "1.0.1",
+      "result": -1
+    },
+    {
+      "a": "1.10",
+      "b": "1.9",
+      "result": 1
+    },
+    {
+      "a": "2",
+      "b": "1.99.99",
+      "result": 1
+    },
+    {
+      "a": "v1.2.3-beta",
+      "b": "1.2.3",
+      "result": 0
+    },
+    {
+      "a": "1.2.3.4",
+      "b": "1.2.3.5",
+      "result": -1
+    },
+    {
+      "a": "",
+      "b": "0",
+      "result": 0
+    }
+  ]
+}
